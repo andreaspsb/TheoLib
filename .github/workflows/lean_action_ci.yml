@@ -8,7 +8,20 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      MATHLIB_NO_CACHE_ON_UPDATE: "1"
 
     steps:
       - uses: actions/checkout@v5
       - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: true
+          build-args: "--wfail TheoLib theolib"
+          use-mathlib-cache: false
+      - name: Check public convenience import
+        run: lake env lean -DwarningAsError=true tests/PublicImports.lean
+      - name: Run demonstration
+        run: ./.lake/build/bin/theolib

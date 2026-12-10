@@ -31,7 +31,7 @@ axiom imago_dei_defaced_not_destroyed : True
 /-! ## Theorems -/
 
 /-- Because all persons bear the *imago Dei*, all persons have equal inherent dignity. -/
-theorem all_persons_equal_dignity (p q : Person) : True :=
+theorem all_persons_equal_dignity (p _q : Person) : True :=
   imago_dei_inalienable p
 
 /-- The *imago Dei* grounds the prohibition of murder (Gen 9:6):

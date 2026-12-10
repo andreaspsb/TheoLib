@@ -2,6 +2,8 @@
 
 Atualizado em 2026-12-10, com base no histórico do chat “Usar repositório TheoLib com Lean 4” (10/05/2026).
 
+Este handoff preserva o contexto anterior à migração. Para o estado técnico atual, consulte a [base técnica](base-tecnica.md) e o [README](../README.md). As decisões atuais de identidade e escopo estão nos [fundamentos](fundamentos.md).
+
 ## Contexto
 
 TheoLib é uma biblioteca em Lean 4 para formalizar teologia sistemática protestante clássica. A intenção é explicitar premissas como axiomas e derivar delas teoremas verificados pelo kernel do Lean. O projeto ainda está em estágio inicial: parte importante das afirmações doutrinárias está representada por `True` e não por proposições teológicas estruturadas.

@@ -20,7 +20,7 @@ namespace TheoLib
 
 /-- Sin is any want of conformity unto, or transgression of, the law of God
     (WSC Q.14). We model it as a `Prop` predicate over persons. -/
-def IsSinner (p : Person) : Prop := ScriptureAffirms True  -- placeholder affirming universality
+def IsSinner (_p : Person) : Prop := ScriptureAffirms True  -- placeholder affirming universality
 
 /-! ## Axioms of Hamartiology -/
 

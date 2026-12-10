@@ -29,6 +29,8 @@ Preparar um documento de fundamentos que estabeleça:
 
 ## 2. Estabilizar a base técnica existente
 
+**Estado em 10/12/2026: implementação e validação local concluídas.** `TheoLib.Basic` foi corrigido e incluído na compilação de todos os módulos da biblioteca; os quatro avisos foram tratados e o executável passou no WSL. O workflow foi atualizado para compilar biblioteca e executável, verificar a importação pública e executar a demonstração. Os mesmos comandos passaram localmente após limpeza dos artefatos do pacote. O [registro técnico](base-tecnica.md) documenta os alvos, comandos e limites da validação. A execução remota do workflow atualizado será conferida após a publicação das alterações.
+
 Corrigir os problemas identificados na avaliação inicial, preservando a organização aproveitável:
 
 - Resolver o erro de `Basic.lean` e esclarecer seu papel.

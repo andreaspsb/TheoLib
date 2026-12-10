@@ -49,7 +49,7 @@ axiom divine_unity : True  -- one divine essence
 
 /-- Each divine person fully possesses the one divine essence.
     This rules out partialism (dividing the essence among persons). -/
-axiom divine_essence_undivided : ∀ (p : DivinePerson), True
+axiom divine_essence_undivided : ∀ (_p : DivinePerson), True
 
 /-- The eternal generation of the Son: the Son is begotten of the Father, not created.
     (Nicene: "begotten, not made, of one being with the Father"). -/

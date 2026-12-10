@@ -26,6 +26,7 @@ A estrutura segue três camadas:
 
 ```
 TheoLib/
+├── Basic.lean              -- Importação de conveniência que reexporta TheoLib
 ├── Prolegomena/
 │   ├── Types.lean          -- Tipos primitivos: God, Person, Time, ScriptureAffirms
 │   └── Scripture.lean      -- Sola Scriptura: autoridade, suficiência, consistência
@@ -95,30 +96,51 @@ Para abrir este checkout no WSL, execute no PowerShell, ajustando o caminho quan
 wsl -d Ubuntu --cd "C:\Users\andre\Repositórios Git\TheoLib"
 ```
 
-No terminal Linux:
+Na primeira configuração do Linux, instale o elan:
 
 ```bash
 # Install elan on the first setup only
 curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
 source "$HOME/.elan/env"
+```
 
+Para um novo checkout, clone o projeto no Linux ou acesse uma pasta montada do Windows. No checkout existente desta sessão, os comandos de clone não são necessários:
+
+```bash
 # For a new checkout only
 git clone https://github.com/andreaspsb/TheoLib
 cd TheoLib
+```
 
+Em novos checkouts mantidos no Windows, o cache pode ficar no Linux. Execute o trecho abaixo no WSL, na raiz do projeto, antes do primeiro build. Ele cria a ligação apenas se `.lake` ainda não existir:
+
+```bash
+if [ ! -e .lake ] && [ ! -L .lake ]; then
+  mkdir -p "$HOME/.cache/theolib-wsl"
+  theolib_cache_dir=$(mktemp -d "$HOME/.cache/theolib-wsl/checkout.XXXXXX")
+  ln -s "$theolib_cache_dir" .lake
+fi
+```
+
+Para validar a biblioteca, todos os seus módulos públicos e o demonstrador:
+
+```bash
 # Use the revisions recorded in lake-manifest.json
-lake build TheoLib
-lake build theolib
+export MATHLIB_NO_CACHE_ON_UPDATE=1
+lake build --wfail TheoLib theolib
+lake env lean -DwarningAsError=true tests/PublicImports.lean
 ./.lake/build/bin/theolib
 ```
 
-Em um checkout existente, pule a instalação e o clone se já estiverem feitos. O elan seleciona a versão registrada em `lean-toolchain`; não é necessário configurar uma versão global.
+O elan seleciona a versão registrada em `lean-toolchain`; não é necessário configurar uma versão global. `lake build` sozinho mantém a biblioteca como alvo padrão. `lake build --wfail TheoLib` valida apenas a biblioteca, incluindo a raiz e todos os módulos sob `TheoLib`, conforme o glob configurado no Lake. `import TheoLib.Basic` é uma alternativa de conveniência a `import TheoLib`.
 
 Use `lake update` ao atualizar dependências intencionalmente e versione o `lake-manifest.json` resultante. Lean e Mathlib devem permanecer compatíveis: confira o `lean-toolchain` da tag da Mathlib antes de trocar suas versões.
 
 Neste checkout, `.lake` é uma ligação simbólica, usada pelo WSL, para um cache dedicado em `~/.cache/theolib-wsl/` no sistema de arquivos Linux. Os fontes continuam na pasta original do Windows; apenas dependências e artefatos de build ficam no Linux, para evitar a lentidão de muitos arquivos pequenos em `/mnt/c`. O cache Windows anterior foi preservado localmente em `.lake-windows-v4.29.1`, ignorado pelo Git. Execute os builds deste checkout pelo WSL.
 
-A atualização para 4.36.0 foi verificada com o build da biblioteca, o build e a execução do demonstrador e um exemplo isolado importando `Mathlib.Logic.OpClass` junto com `TheoLib`. Isso não equivale a compilar toda a Mathlib. Permanecem quatro avisos de variáveis não usadas nos módulos atuais.
+A [estabilização técnica](docs/base-tecnica.md) verificou uma reconstrução do pacote, a importação pública e a execução do demonstrador, sem avisos. Para repetir uma reconstrução dos artefatos do próprio projeto, execute `lake clean TheoLib` antes dos comandos de validação. O workflow executa os mesmos comandos em Ubuntu no GitHub; sua execução remota para as alterações da segunda etapa depende do próximo push.
+
+O cache completo da Mathlib não é necessário aos fontes atuais. Quando o projeto passar a importar seus módulos, reavalie o uso de `lake exe cache get` e a configuração de cache na CI. A atualização anterior para 4.36.0 também verificou um exemplo isolado com `Mathlib.Logic.OpClass`; isso não equivale a compilar toda a Mathlib.
 
 ## Fundação Teológica
 

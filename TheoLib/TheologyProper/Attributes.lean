@@ -17,7 +17,7 @@ namespace TheoLib
 /-! ## Incommunicable Attributes (unique to God) -/
 
 /-- God is eternal — He exists outside of and prior to all created time (Ps 90:2). -/
-axiom divine_eternity : ∀ (t : Time), True  -- God's existence is not bounded by t
+axiom divine_eternity : ∀ (_t : Time), True  -- God's existence is not bounded by t
 
 /-- God is omniscient — He knows all things, actual and possible (1 Jn 3:20; Ps 139). -/
 axiom divine_omniscience : ∀ (p : Prop), p ∨ ¬ p → True  -- placeholder structure
