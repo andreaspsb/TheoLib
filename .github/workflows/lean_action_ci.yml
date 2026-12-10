@@ -59,5 +59,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
       - name: Check interpreted Ephesians 4:25 example
         run: lake env lean -DwarningAsError=true tests/Ephesians425.lean
+      - name: Check salvation-imposition profiles
+        run: lake env lean -DwarningAsError=true tests/SalvationImposition.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

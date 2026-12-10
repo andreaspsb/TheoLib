@@ -13,6 +13,10 @@ import TheoLib.Basic
 #check TheoLib.Prolegomena.endorsed_of_scriptural_expression_of_conformity
 #check TheoLib.Profiles.BaptismContext
 #check TheoLib.Profiles.Comparison.admissibility_differs
+#check TheoLib.Profiles.Salvation.SalvationImpositionLimit
+#check TheoLib.Profiles.Anglican.SalvationImposition
+#check TheoLib.Profiles.MethodistArticles.SalvationImposition
+#check TheoLib.Profiles.Eub.SalvationImposition
 
 /-- error: Unknown identifier `TheoLib.Person` -/
 #guard_msgs in

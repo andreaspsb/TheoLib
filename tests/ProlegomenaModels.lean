@@ -192,6 +192,10 @@ theorem opposite_claims_not_both_affirmed (p : Prop) :
 
 end TheoLib.Tests.ProlegomenaModels
 
+/-- error: Unknown identifier `TheoLib.Profiles.Salvation.SalvationTeachingContext` -/
+#guard_msgs in
+#check TheoLib.Profiles.Salvation.SalvationTeachingContext
+
 /-- error: Unknown identifier `TheoLib.Examples.Ephesians425.CommunitySpeechContext` -/
 #guard_msgs in
 #check TheoLib.Examples.Ephesians425.CommunitySpeechContext

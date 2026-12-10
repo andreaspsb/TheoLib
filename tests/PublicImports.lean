@@ -30,6 +30,17 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Profiles.Westminster.BaptismRecipients
 #check TheoLib.Profiles.Bfm2000.BaptismRecipients
 #check TheoLib.Profiles.Comparison.admissibility_differs
+#check TheoLib.Profiles.Salvation.SalvationTeachingContext
+#check TheoLib.Profiles.Salvation.ArticlesGrounding.supported
+#check TheoLib.Profiles.Salvation.EubGrounding.supported
+#check TheoLib.Profiles.Salvation.SalvationImpositionNorm
+#check TheoLib.Profiles.Salvation.SalvationImpositionLimit
+#check TheoLib.Profiles.Salvation.ConformsToSalvationImpositionNorm
+#check TheoLib.Profiles.Salvation.forbidden_as_necessary_of_no_grounding
+#check TheoLib.Profiles.Salvation.not_imposed_as_necessary_of_conformity
+#check TheoLib.Profiles.Anglican.SalvationImposition
+#check TheoLib.Profiles.MethodistArticles.SalvationImposition
+#check TheoLib.Profiles.Eub.SalvationImposition
 
 /-- error: Unknown identifier `TheoLib.God` -/
 #guard_msgs in

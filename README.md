@@ -28,6 +28,8 @@ A etapa 6 desenvolve conteúdo teológico nos módulos atuais, usando o legado c
 
 O primeiro exemplo de aplicação a uma passagem real está em `TheoLib.Examples.Ephesians425`, sob importação explícita. O [contrato aprovado de Efésios 4:25](docs/contrato-efesios-4-25.md) e suas [fichas](docs/efesios-4-25-resultados.md) documentam fonte, interpretação comunitária, premissas e limites. O exemplo distingue dever de falar a verdade, endosso do ensinamento e prática efetiva. Passaram localmente build de 72 tarefas, doze arquivos de testes e demonstração; a CI remota não foi consultada.
 
+A [revisão documental da suficiência](docs/revisao-suficiencia-escrituras.md) compara o conteúdo necessário à salvação, os limites à imposição e as formulações amplas de fé e prática. O [recorte de imposição salvífica aprovado](docs/contrato-limites-imposicao-salvacao.md) está implementado nos perfis anglicano, dos Artigos metodistas e EUB, com premissas explícitas e [fichas próprias](docs/limites-imposicao-salvacao-resultados.md). Passaram no WSL o build de 84 tarefas, treze arquivos de testes e demonstração. Isso não formaliza toda a suficiência ou altera o núcleo comum; a CI remota não foi consultada.
+
 A estrutura segue três camadas:
 
 1. **Tipos e relações** — representação formal das entidades e dos conceitos teológicos
@@ -48,7 +50,11 @@ TheoLib/
 │   ├── Baptism.lean        -- Fatos fornecidos independentemente dos critérios
 │   ├── Westminster/Baptism.lean
 │   ├── Bfm2000/Baptism.lean
-│   └── Comparison/BaptismRecipients.lean
+│   ├── Comparison/BaptismRecipients.lean
+│   ├── Salvation.lean      -- Fundamentos, norma e conformidade separados
+│   ├── Anglican/Salvation.lean
+│   ├── MethodistArticles/Salvation.lean
+│   └── Eub/Salvation.lean
 ├── Core.lean               -- Agrega o núcleo
 ├── Core/
 │   ├── Ontology.lean       -- Pessoas, naturezas e relações
@@ -162,6 +168,7 @@ lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
 lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
 lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
 lake env lean -DwarningAsError=true tests/Ephesians425.lean
+lake env lean -DwarningAsError=true tests/SalvationImposition.lean
 ./.lake/build/bin/theolib
 ```
 

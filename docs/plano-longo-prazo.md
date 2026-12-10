@@ -116,6 +116,10 @@ Usar o legado como referência histórica das intenções anteriores e seleciona
 
 Não é necessário corrigir os placeholders dentro de `TheoLib.Legacy`, reproduzir todos os seus nomes ou estabelecer uma correspondência de um para um entre arquivos antigos e novos. O código legado poderá continuar preservado como histórico. Sua eventual remoção é uma decisão própria, separada do desenvolvimento das doutrinas atuais.
 
+**Continuação documental — suficiência:** a [revisão das fontes](revisao-suficiencia-escrituras.md) distingue o conteúdo necessário à salvação, os limites à imposição e o alcance mais amplo de fé e prática. A classificação como núcleo comum permanece em investigação; as condições e redações dos documentos são preservadas. A revisão motivou o recorte de imposição salvífica implementado abaixo, sem formalizar por isso toda a suficiência material ou as formulações amplas.
+
+**Imposição salvífica implementada:** o usuário aprovou o [contrato detalhado](contrato-limites-imposicao-salvacao.md), com fundamentos dos Artigos anglicanos VI, metodistas V e EUB IV. As [fichas dos resultados](limites-imposicao-salvacao-resultados.md) documentam os três registros, a separação de fundamento, necessidade, norma e prática e os dois teoremas condicionais. Passaram no WSL o build de 84 tarefas, treze arquivos de testes, vinte e sete controles novos com vinte e nove auditorias e o demonstrador, com avisos tratados como erros. O workflow mantém os filtros e inclui o novo teste. Não há novo consenso no núcleo comum; a sexta etapa permanece em andamento. O GitHub não foi consultado.
+
 Revisar os temas em uma sequência inicial de dependências:
 
 1. Escritura e fundamentos.
