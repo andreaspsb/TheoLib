@@ -3,8 +3,8 @@
 > **Uma biblioteca de teologia sistemática formalizada em Lean 4.**  
 > Análoga à Mathlib, mas para a teologia protestante clássica — axiomas bíblicos, teoremas doutrinários, verificados mecanicamente pelo kernel do Lean.
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.29.1-blue)](https://lean-lang.org)
-[![Mathlib](https://img.shields.io/badge/Mathlib-v4.29.1-green)](https://github.com/leanprover-community/mathlib4)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue)](https://lean-lang.org)
+[![Mathlib](https://img.shields.io/badge/Mathlib-v4.36.0-green)](https://github.com/leanprover-community/mathlib4)
 
 ---
 
@@ -78,23 +78,43 @@ axiom scripture_authority : ∀ (p : Prop), ScriptureAffirms p → Theologically
 
 | Dependência | Versão  | Uso |
 |-------------|---------|-----|
-| Lean 4      | v4.29.1 | Linguagem principal |
-| Mathlib4    | v4.29.1 | Táticas, `decide`, tipos auxiliares |
+| Lean 4      | v4.36.0 | Linguagem principal |
+| Mathlib4    | v4.36.0 | Dependência disponível para futuras formalizações; os módulos atuais usam apenas Lean |
 
 ## Build
 
-```bash
-# Instalar elan (gerenciador de toolchains Lean)
-curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+No Windows, o ambiente adotado é **Ubuntu no WSL 2**, com Lean e Lake instalados no Linux. Isso permite manter o Smart App Control ativo; a instalação nativa do Lean no Windows apresentou bloqueios de DLLs sem assinatura.
 
-# Clonar e construir
-git clone https://github.com/andreaspsb/TheoLib
-cd TheoLib
-lake update   # baixa Mathlib (~8000 oleans em cache)
-lake build TheoLib
+Para abrir este checkout no WSL, execute no PowerShell, ajustando o caminho quando necessário:
+
+```powershell
+wsl -d Ubuntu --cd "C:\Users\andre\Repositórios Git\TheoLib"
 ```
 
-Build esperado: `Build completed successfully (12 jobs)`.
+No terminal Linux:
+
+```bash
+# Install elan on the first setup only
+curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+source "$HOME/.elan/env"
+
+# For a new checkout only
+git clone https://github.com/andreaspsb/TheoLib
+cd TheoLib
+
+# Use the revisions recorded in lake-manifest.json
+lake build TheoLib
+lake build theolib
+./.lake/build/bin/theolib
+```
+
+Em um checkout existente, pule a instalação e o clone se já estiverem feitos. O elan seleciona a versão registrada em `lean-toolchain`; não é necessário configurar uma versão global.
+
+Use `lake update` ao atualizar dependências intencionalmente e versione o `lake-manifest.json` resultante. Lean e Mathlib devem permanecer compatíveis: confira o `lean-toolchain` da tag da Mathlib antes de trocar suas versões.
+
+Neste checkout, `.lake` é uma ligação simbólica, usada pelo WSL, para um cache dedicado em `~/.cache/theolib-wsl/` no sistema de arquivos Linux. Os fontes continuam na pasta original do Windows; apenas dependências e artefatos de build ficam no Linux, para evitar a lentidão de muitos arquivos pequenos em `/mnt/c`. O cache Windows anterior foi preservado localmente em `.lake-windows-v4.29.1`, ignorado pelo Git. Execute os builds deste checkout pelo WSL.
+
+A atualização para 4.36.0 foi verificada com o build da biblioteca, o build e a execução do demonstrador e um exemplo isolado importando `Mathlib.Logic.OpClass` junto com `TheoLib`. Isso não equivale a compilar toda a Mathlib. Permanecem quatro avisos de variáveis não usadas nos módulos atuais.
 
 ## Fundação Teológica
 

@@ -1,0 +1,178 @@
+# Plano de longo prazo do TheoLib
+
+Data: 10 de dezembro de 2026.
+
+Este documento registra o plano discutido para a evolução do projeto. As etapas são propostas de execução; sua presença neste documento não significa que já foram implementadas ou validadas.
+
+## Direção do projeto
+
+O TheoLib seguirá uma **base comum às tradições protestantes, com diferenças confessionais explicitadas**, conforme decisão do usuário. Cada conclusão deverá permitir identificar suas premissas e o escopo confessional em que elas são assumidas.
+
+A evolução será organizada por marcos, sem datas rígidas neste momento. Cada etapa termina quando atende a critérios verificáveis. A organização existente será aproveitada, com revisão progressiva da modelagem.
+
+## 1. Definir a identidade e os limites do projeto
+
+Preparar um documento de fundamentos que estabeleça:
+
+- O propósito: representar conceitos, explicitar pressupostos e verificar consequências lógicas.
+- A distinção entre texto bíblico, interpretação, axioma formal e teorema.
+- O significado operacional de “base comum”: quais tradições e documentos serão considerados.
+- A política para temas disputados, resultados incompletos e mudanças de interpretação.
+
+“Comum” não significa concordância presumida de todos os protestantes. Cada inclusão precisará de justificativa e fontes.
+
+**Entrega:** fundamentos do projeto e matriz inicial de convergências e diferenças.
+
+**Critério de conclusão:** conseguir justificar por que uma afirmação pertence ao núcleo comum ou a um perfil confessional.
+
+## 2. Estabilizar a base técnica existente
+
+Corrigir os problemas identificados na avaliação inicial, preservando a organização aproveitável:
+
+- Resolver o erro de `Basic.lean` e esclarecer seu papel.
+- Investigar separadamente a falha de compilação do executável.
+- Garantir que a CI cubra todos os módulos públicos.
+- Documentar instalação e validação no Windows.
+- Rever os quatro avisos de variáveis não utilizadas observados no build inicial.
+- Manter versões fixadas e atualizar dependências em mudanças próprias, com validação.
+
+O executável continuará secundário; a biblioteca e suas provas são o produto principal.
+
+**Entrega:** ambiente reproduzível e documentação coerente com o funcionamento observado.
+
+**Critério de conclusão:** todos os alvos mantidos possuem comandos de verificação documentados e resultados conhecidos.
+
+## 3. Reconstruir o núcleo conceitual
+
+Revisar `Person`, `Time`, natureza divina, pessoa divina, natureza humana e afirmação escriturística.
+
+Essa etapa deverá resolver problemas como a igualdade automática entre todas as pessoas no modelo inicial e a ausência de relações entre indivíduos e estados. Também definirá como representar:
+
+- Identidade e distinção.
+- Propriedades e relações.
+- Existência e unicidade.
+- Mudança temporal, quando necessária.
+- Afirmações bíblicas e suas interpretações formais.
+
+A complexidade será introduzida conforme a necessidade dos primeiros resultados.
+
+**Entrega:** núcleo pequeno, documentado e acompanhado de exemplos.
+
+**Critério de conclusão:** representar indivíduos distintos e relações relevantes, com verificações que detectem simplificações indesejadas.
+
+## 4. Concluir um primeiro módulo de referência
+
+Usar Prolegômenos como piloto: distinguir afirmação escriturística, autoria divina e veracidade; depois demonstrar consequências condicionais dessas premissas.
+
+O piloto deverá conter:
+
+- Conceitos com significado explícito.
+- Fontes e justificativas das premissas.
+- Teoremas cujo enunciado corresponda à explicação.
+- Inspeção de dependências com `#print axioms`.
+- Exemplos de aplicação e limites.
+
+A inerrância poderá ser estudada aqui, mas sua formulação e classificação confessional precisarão de análise própria. Não será incorporada automaticamente ao núcleo comum.
+
+**Entrega:** primeiro módulo que possa servir de modelo aos demais.
+
+**Critério de conclusão:** cada resultado representa conteúdo identificável e permite explicar exatamente o que foi assumido e demonstrado.
+
+## 5. Introduzir os perfis confessionais
+
+Separar três elementos:
+
+| Elemento | Responsabilidade |
+|---|---|
+| Núcleo compartilhado | Vocabulário e premissas justificadamente comuns |
+| Perfil confessional | Premissas adicionais ou interpretações próprias de uma tradição |
+| Resultado condicionado | Conclusão acompanhada das hipóteses necessárias |
+
+Como primeira comparação, recomenda-se escolher dois perfis, por exemplo luterano e reformado. A escolha definitiva e suas fontes serão uma decisão própria; não estão fixadas por este plano.
+
+Premissas alternativas deverão permanecer separadas. Importar diferentes perfis não poderá ativar silenciosamente todas as suas posições.
+
+**Entrega:** uma demonstração pequena de como hipóteses confessionais diferentes afetam os resultados.
+
+**Critério de conclusão:** identificar quais conclusões são compartilhadas, específicas ou ainda não estabelecidas.
+
+## 6. Substituir os placeholders dos módulos existentes
+
+Revisar os módulos em uma sequência inicial de dependências:
+
+1. Escritura e fundamentos.
+2. Atributos divinos.
+3. Trindade.
+4. Antropologia e pecado.
+5. Encarnação.
+6. Expiação.
+7. Justificação.
+
+Essa ordem poderá mudar conforme as necessidades de modelagem.
+
+Cada afirmação atual será classificada como definição, premissa, consequência demonstrável ou conteúdo ainda não formalizado. Um resultado excessivamente forte deverá ser reformulado; o objetivo não é preservar todos os nomes existentes.
+
+**Entrega:** módulos atuais com conteúdo formal substantivo.
+
+**Critério de conclusão:** ausência de placeholders doutrinários apresentados como resultados concluídos.
+
+## 7. Ampliar a cobertura teológica
+
+Depois de consolidar os módulos atuais, avançar para:
+
+- Santificação e glorificação.
+- Pneumatologia.
+- Eclesiologia e sacramentos.
+- Escatologia.
+
+Cada expansão começará por um levantamento das fontes, dos pontos compartilhados e das diferenças confessionais. Um módulo poderá possuir uma base comum pequena e desenvolvimentos confessionais mais extensos.
+
+**Entrega:** cobertura progressiva da teologia sistemática.
+
+**Critério de conclusão por módulo:** conceitos, fontes, hipóteses e provas revisados, com limites documentados.
+
+## 8. Tornar a biblioteca revisável por outras pessoas
+
+Construir documentação para dois públicos: quem conhece teologia e quem conhece Lean.
+
+Para cada resultado público, apresentar:
+
+- Enunciado em linguagem acessível.
+- Formulação formal.
+- Premissas utilizadas.
+- Fontes e escopo confessional.
+- Limitações conhecidas.
+
+Antes de uma versão considerada estável, buscar revisão teológica e revisão de formalização. Compilar comprova que uma prova é aceita pelo Lean sob as premissas usadas; não comprova, por si só, fidelidade interpretativa ou consistência global dos axiomas.
+
+**Entrega:** documentação navegável e processo de contribuição.
+
+**Critério de conclusão:** alguém externo consegue compreender, reproduzir e contestar uma formalização de maneira fundamentada.
+
+## Acompanhamento do progresso
+
+Acompanhar:
+
+- Redução de placeholders doutrinários.
+- Rastreabilidade das premissas.
+- Correspondência entre enunciados formais e comentários.
+- Cobertura da CI sobre os módulos e alvos mantidos.
+- Revisão das fontes e identificação do escopo confessional.
+
+A quantidade de teoremas, isoladamente, não será uma medida suficiente.
+
+## Primeiro ciclo de trabalho proposto
+
+1. Documentar a nova identidade.
+2. Estabilizar o build.
+3. Revisar os tipos fundamentais.
+4. Concluir o piloto de Prolegômenos.
+
+Esse ciclo dará evidência para estimar o esforço das fases seguintes e ajustar o plano sem comprometer sua direção.
+
+## Contexto relacionado
+
+- [Handoff do trabalho anterior](HANDOFF-CODEX.md).
+- [Visão geral do projeto](../README.md).
+
+O handoff e o README registram o contexto anterior, incluindo a orientação reformada inicial. A direção registrada neste plano passa a ser a referência para a evolução futura; a revisão dos demais documentos ainda deverá ser realizada.
