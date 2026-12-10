@@ -20,7 +20,7 @@ O [desenho do novo núcleo](docs/nucleo-conceitual.md) foi aprovado. Ele inclui 
 
 A terceira etapa, reconstruir o núcleo conceitual, foi concluída em 10/12/2026, com validação local no WSL e na [execução nº 6 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323). Passaram build, oito arquivos de testes e demonstração. O piloto teológico de Prolegômenos será tratado na etapa 4.
 
-A etapa 4 implementa o [contrato aprovado do piloto de Prolegômenos](docs/piloto-prolegomenos.md): atribuição divina e veracidade como duas premissas separadas. As [fichas dos resultados públicos](docs/prolegomenos-resultados.md) registram fontes, interpretação, escopo, hipóteses e limites. A classificação confessional das premissas permanece em investigação; sua aprovação para uso condicional não as incorpora ao núcleo comum.
+A etapa 4 foi concluída em 10/12/2026, com o [piloto de Prolegômenos](docs/piloto-prolegomenos.md) validado no WSL e na [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745). O piloto separa atribuição divina e veracidade em duas premissas explícitas. As [fichas dos resultados públicos](docs/prolegomenos-resultados.md) registram fontes, interpretação, escopo, hipóteses e limites. A classificação confessional das premissas permanece em investigação; sua aprovação para uso condicional não as incorpora ao núcleo comum.
 
 A estrutura segue três camadas:
 

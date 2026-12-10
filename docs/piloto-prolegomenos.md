@@ -2,7 +2,7 @@
 
 Data: 10 de dezembro de 2026.
 
-**Estado:** contrato aprovado pelo usuário em 10/12/2026, implementado e validado localmente. O build, os nove arquivos de testes e a demonstração passaram no WSL. As [fichas dos resultados](prolegomenos-resultados.md) registram fontes, interpretação, hipóteses e limites. A conferência remota após publicação continua pendente para encerrar integralmente a etapa 4. O documento segue os [fundamentos](fundamentos.md), os [limites aprovados de C1](revisao-nucleo-comum.md#c1--autoridade-das-escrituras) e o [plano](plano-longo-prazo.md#4-concluir-um-primeiro-módulo-de-referência).
+**Estado:** etapa 4 concluída em 10/12/2026. O contrato aprovado pelo usuário foi implementado e validado no WSL e na [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745), no commit `8c8a9d0aff77c63adc977364e2d841431e8d724e`. Passaram build, nove arquivos de testes e demonstração. As [fichas dos resultados](prolegomenos-resultados.md) registram fontes, interpretação, hipóteses e limites. O documento segue os [fundamentos](fundamentos.md), os [limites aprovados de C1](revisao-nucleo-comum.md#c1--autoridade-das-escrituras) e o [plano](plano-longo-prazo.md#4-concluir-um-primeiro-módulo-de-referência).
 
 ## Objetivo e limites
 
@@ -137,7 +137,9 @@ No WSL, passaram `lake build --wfail TheoLib theolib`, os nove arquivos de teste
 
 O primeiro teste foi escrito antes do módulo e falhou pela ausência de `TheoLib.Prolegomena`; passou após a implementação. A API pública expõe os resultados condicionais, o núcleo mínimo continua independente do piloto e o legado permanece sob importação explícita. As cinco provas da demonstração passaram nas auditorias de ausência de axiomas.
 
-A implementação, as fichas e a validação local estão concluídas. A etapa 4 permanece aberta apenas para a conferência da CI após publicação autorizada; nenhum resultado remoto anterior é atribuído a este piloto.
+## Validação remota e encerramento
+
+A [execução nº 8 da Lean Action CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745), no commit `8c8a9d0aff77c63adc977364e2d841431e8d724e`, passou no build, nos nove arquivos de testes e na execução do demonstrador. Com essa conferência, a implementação, as fichas e as validações local e remota estão concluídas, encerrando a etapa 4. A classificação confessional universal das premissas continua em investigação, como previsto no recorte aprovado.
 
 [TM]: https://www.bible.com/pt/bible/1840/2TI.3.16-17.NAA
 [PE]: https://www.bible.com/pt/bible/1840/2PE.1.19-21.NAA

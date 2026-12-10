@@ -4,7 +4,7 @@ Data: 10 de dezembro de 2026.
 
 O usuário aprovou o [contrato do piloto](piloto-prolegomenos.md), incluindo o sentido assertivo de autoria e o uso condicional das duas premissas. As fontes, edições, localizadores e escolhas interpretativas estão nesse contrato. C1–C5 conservam sua aprovação documental anterior; nenhuma hipótese adicional é promovida automaticamente ao núcleo comum.
 
-**Validação local concluída em 10/12/2026:** build completo de 52 tarefas, nove arquivos de testes e demonstração passaram no WSL, com avisos tratados como erros. Os três teoremas públicos e os nove controles do piloto passaram em doze asserções de ausência de axiomas. As definições estão implementadas e seus usos foram verificados; as consequências estão verificadas formalmente sob as hipóteses declaradas. A conferência remota da CI ainda não foi realizada para este piloto.
+**Validação local e remota concluída em 10/12/2026:** build completo de 52 tarefas, nove arquivos de testes e demonstração passaram no WSL, com avisos tratados como erros. As mesmas verificações passaram na [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745), no commit `8c8a9d0aff77c63adc977364e2d841431e8d724e`. Os três teoremas públicos e os nove controles do piloto passaram em doze asserções de ausência de axiomas. As definições estão implementadas e seus usos foram verificados; as consequências estão verificadas formalmente sob as hipóteses declaradas.
 
 ## Convenções e classificação
 
@@ -92,7 +92,7 @@ Os nove controles de [ProlegomenaModels](../tests/ProlegomenaModels.lean) inclue
 
 Além das asserções de `#print axioms`, inspecionar as assinaturas: A e B são hipóteses ordinárias, mesmo quando a lista de axiomas adicionais é vazia. Seus campos e os significados dos modelos foram revisados, evitando esconder a conclusão nas definições das premissas.
 
-Os comandos de build, os nove arquivos de testes e a execução do demonstrador estão no [README](../README.md#build). Lean e Mathlib permanecem fixados em `v4.36.0`. A verificação remota da CI dependerá de publicação autorizada; os resultados da etapa 3 não validam o piloto posterior.
+Os comandos de build, os nove arquivos de testes e a execução do demonstrador estão no [README](../README.md#build). Lean e Mathlib permanecem fixados em `v4.36.0`. A [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745) verifica este piloto; os resultados da etapa 3 permanecem registros históricos separados.
 
 [TM]: https://www.bible.com/pt/bible/1840/2TI.3.16-17.NAA
 [PE]: https://www.bible.com/pt/bible/1840/2PE.1.19-21.NAA
