@@ -54,4 +54,4 @@ Os 45 controles de modelos e as auditorias dos cinco teoremas gerais continuaram
 
 Antes da migração, o novo teste da raiz falhou porque o núcleo não estava exposto e os nomes antigos ainda estavam disponíveis. Depois da migração e da reconstrução, as mesmas verificações passaram.
 
-A nova execução remota da CI depende de publicação. Os resultados de CI da etapa 2 continuam registros históricos e não validam estas alterações.
+**Validação remota concluída em 10/12/2026:** a [execução nº 6 da Lean Action CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323), no commit `11aa96b9a055fa249a32e1e12719505b53e1e165`, passou no build, nos oito arquivos de testes e na execução do demonstrador. A implementação e a migração da etapa 3 estão concluídas e verificadas localmente e no GitHub. Os resultados de CI da etapa 2 permanecem registros históricos distintos.

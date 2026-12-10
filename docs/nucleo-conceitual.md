@@ -2,7 +2,7 @@
 
 Data: 10 de dezembro de 2026.
 
-**Estado:** desenho aprovado e seus cinco incrementos implementados e validados localmente em 10/12/2026, incluindo a migração autorizada pelo usuário. A execução remota da CI atualizada ainda depende de publicação; a conclusão integral da etapa 3 aguarda essa conferência. Os registros abaixo distinguem as validações de cada incremento.
+**Estado:** etapa 3 concluída em 10/12/2026. O desenho aprovado e seus cinco incrementos, incluindo a migração autorizada, foram implementados e validados no WSL e na [execução nº 6 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323), no commit `11aa96b9a055fa249a32e1e12719505b53e1e165`. Os registros abaixo distinguem as validações de cada incremento e o encerramento integral.
 
 Este desenho segue os [fundamentos](fundamentos.md), os limites de C1–C5 na [revisão documental](revisao-nucleo-comum.md) e a [terceira etapa do plano](plano-longo-prazo.md#3-reconstruir-o-núcleo-conceitual). A aprovação documental das cinco formulações permanece válida; este texto não lhes atribui uma formalização concluída.
 
@@ -27,9 +27,9 @@ lake env lean -DwarningAsError=true tests/PublicImports.lean
 
 **Validação local concluída em 10/12/2026:** os quatro comandos acima passaram no WSL, com build completo de 42 tarefas e avisos tratados como erros. Os treze controles passaram, incluindo as treze asserções de ausência de axiomas, e a importação pública e o demonstrador existentes continuaram funcionando. O primeiro teste, escrito antes da implementação, havia falhado pela ausência do módulo `TheoLib.Core`.
 
-O workflow passa a incluir `tests/CoreModels.lean`. A execução remota desta alteração ainda depende de publicação; os resultados locais não são apresentados como uma nova execução da CI. As mensagens doutrinárias do demonstrador antigo continuam sujeitas às limitações dos placeholders, até sua revisão no passo de migração.
+O workflow passou a incluir `tests/CoreModels.lean`. Na conclusão deste incremento, a execução remota ainda aguardava publicação; a conferência final está registrada no quinto incremento. As mensagens doutrinárias do demonstrador antigo permaneciam sujeitas às limitações dos placeholders, até a revisão no passo de migração.
 
-Esse registro descreve a entrega do primeiro incremento. A continuação temporal foi autorizada pelo usuário e está descrita abaixo. A terceira etapa permanece aberta.
+Esse registro descreve a entrega do primeiro incremento. A continuação temporal foi autorizada pelo usuário e está descrita abaixo. A terceira etapa permanecia aberta naquele momento.
 
 ## Segundo incremento: tempo e estados
 
@@ -57,7 +57,7 @@ lake env lean -DwarningAsError=true tests/PublicImports.lean
 
 **Validação local concluída em 10/12/2026:** os cinco comandos acima passaram no WSL, com build completo de 44 tarefas e avisos tratados como erros. Passaram os dez controles temporais, suas onze asserções de ausência de axiomas (incluindo o teorema geral), os treze controles de ontologia com suas auditorias, a importação pública e a execução do demonstrador existente. O teste temporal inicial, anterior à implementação, falhou pela ausência do módulo `TheoLib.Core.Temporal`.
 
-A verificação remota do workflow atualizado ainda depende de publicação. Esse registro descreve a validação do segundo incremento; a continuação escriturística autorizada pelo usuário está descrita abaixo. A terceira etapa continua aberta.
+Na conclusão deste incremento, a verificação remota ainda aguardava publicação. Esse registro descreve a validação do segundo incremento; a continuação escriturística autorizada pelo usuário está descrita abaixo. A etapa permanecia aberta naquele momento.
 
 ## Terceiro incremento: afirmação, interpretação e verdade
 
@@ -91,7 +91,7 @@ lake env lean -DwarningAsError=true tests/PublicImports.lean
 
 **Validação local concluída em 10/12/2026:** os seis comandos acima passaram no WSL, com build completo de 46 tarefas e avisos tratados como erros. Passaram os dez controles escriturísticos e suas onze asserções de ausência de axiomas, incluindo o teorema geral, além dos controles anteriores de ontologia e tempo, da importação pública e da execução do demonstrador existente. O teste inicial, escrito antes da implementação, falhou pela ausência do módulo `TheoLib.Core.Scripture`.
 
-A execução remota do workflow atualizado ainda depende de publicação. Esse registro descreve o terceiro incremento; a continuação com contextos foi autorizada pelo usuário e está descrita abaixo. A implementação deste contrato não conclui o piloto teológico de Prolegômenos da etapa 4.
+Na conclusão deste incremento, a execução remota ainda aguardava publicação. Esse registro descreve o terceiro incremento; a continuação com contextos foi autorizada pelo usuário e está descrita abaixo. A implementação deste contrato não conclui o piloto teológico de Prolegômenos da etapa 4.
 
 ## Quarto incremento: contextos, distinção e exaustividade
 
@@ -128,7 +128,7 @@ lake env lean -DwarningAsError=true tests/ContextModels.lean
 
 **Validação local concluída em 10/12/2026:** passaram no WSL o build completo de 48 tarefas, os doze controles de contextos e suas quinze asserções de ausência de axiomas, os três conjuntos anteriores de controles, a importação pública e a execução do demonstrador existente, com avisos tratados como erros. O primeiro teste, escrito antes da implementação, falhou pela ausência do módulo `TheoLib.Core.Contexts`.
 
-A execução remota do workflow atualizado ainda depende de publicação. Na conclusão do quarto incremento, a migração ainda estava pendente; sua entrega está registrada abaixo. Os resultados estruturais deste incremento não concluem a formalização doutrinária de C2 ou C3.
+Na conclusão do quarto incremento, a execução remota aguardava publicação e a migração ainda estava pendente; sua entrega está registrada abaixo. Os resultados estruturais deste incremento não concluem a formalização doutrinária de C2 ou C3.
 
 ## Quinto incremento: migração da API pública
 
@@ -140,7 +140,7 @@ Os testes de importação foram separados por entrada: raiz, conveniência, lega
 
 **Validação local:** após `lake clean TheoLib`, passaram o build completo de 46 tarefas, os oito arquivos de testes e a execução do novo demonstrador, sem avisos. A limpeza dos artefatos do pacote impediu que arquivos compilados nos caminhos antigos mascarassem falhas. O teste da raiz havia falhado antes da migração por falta de exposição do núcleo e presença dos nomes antigos; passou após a troca da entrada.
 
-O núcleo, seus exemplos e a migração estão implementados e verificados localmente. A conferência da CI após publicação continua pendente para encerrar integralmente a etapa 3. A substituição substantiva dos módulos legados pertence à etapa 6, e o piloto teológico de Prolegômenos permanece na etapa 4.
+**Validação remota e encerramento:** a [execução nº 6 da Lean Action CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323), no commit `11aa96b9a055fa249a32e1e12719505b53e1e165`, concluiu com sucesso o build, os oito arquivos de testes e o demonstrador. Com a validação local anterior e essa conferência, a etapa 3 está concluída. A substituição substantiva dos módulos legados pertence à etapa 6, e o piloto teológico de Prolegômenos permanece na etapa 4.
 
 ## Objetivo e fronteira da entrega
 
@@ -288,7 +288,7 @@ O histórico Git preservará a implementação anterior. Não criar uma segunda 
 
 ## 6. Controles de aceitação
 
-Os casos abaixo especificam o aceite da etapa completa. Os resultados dos incrementos estão registrados acima; os demais casos continuam pendentes:
+Os casos abaixo especificam o aceite da etapa completa e foram atendidos pelos controles e verificações registrados acima, no WSL e na CI:
 
 | Controle | Evidência exigida |
 |---|---|

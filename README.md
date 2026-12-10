@@ -18,6 +18,8 @@ A API atual fornece vocabulário e consequências condicionais sobre modelos exp
 
 O [desenho do novo núcleo](docs/nucleo-conceitual.md) foi aprovado. Ele inclui ontologia de pessoas e naturezas, tempo e estados, afirmações escriturísticas interpretadas e contextos com nomes. `import TheoLib`, `import TheoLib.Basic` e `import TheoLib.Core` expõem esse núcleo sem importar o legado. A [migração da API](docs/migracao-api.md) documenta as mudanças de caminhos, nomes e significado.
 
+A terceira etapa, reconstruir o núcleo conceitual, foi concluída em 10/12/2026, com validação local no WSL e na [execução nº 6 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323). Passaram build, oito arquivos de testes e demonstração. O piloto teológico de Prolegômenos será tratado na etapa 4.
+
 A estrutura segue três camadas:
 
 1. **Tipos e relações** — representação formal das entidades e dos conceitos teológicos
