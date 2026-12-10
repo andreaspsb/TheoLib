@@ -1,7 +1,7 @@
 # TheoLib
 
 > **Uma biblioteca de teologia sistemática formalizada em Lean 4.**  
-> Análoga à Mathlib, mas para a teologia protestante clássica — axiomas bíblicos, teoremas doutrinários, verificados mecanicamente pelo kernel do Lean.
+> Teologia sistemática com premissas explícitas, provas verificadas pelo Lean e diferenças confessionais identificadas.
 
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue)](https://lean-lang.org)
 [![Mathlib](https://img.shields.io/badge/Mathlib-v4.36.0-green)](https://github.com/leanprover-community/mathlib4)
@@ -10,12 +10,16 @@
 
 ## Visão Geral
 
-TheoLib formaliza a teologia sistemática protestante clássica (Confissão de Westminster, Credos Niceno e Calcedônio) usando teoria de tipos dependentes e prova interativa.
+TheoLib tem como objetivo formalizar uma base comum às tradições protestantes, com diferenças confessionais explicitadas, usando teoria de tipos dependentes e prova interativa. A comparação inicial incluirá as famílias luterana, reformada/presbiteriana, anglicana, batista, wesleyana/metodista e pentecostal, a partir de documentos identificados.
+
+A primeira etapa do plano, **definir a identidade e os limites**, foi concluída e aprovada pelo usuário em 10/12/2026. Os [fundamentos](docs/fundamentos.md) e a [matriz confessional inicial](docs/matriz-confessional.md) registram as seis famílias, as fontes, o recorte pentecostal trinitário, o critério de inclusão, as cinco formulações iniciais e as seis regras editoriais aprovados. A [revisão documental](docs/revisao-nucleo-comum.md) apresenta os limites das formulações; sua modelagem formal ainda não foi implementada. A [conferência direta da fonte nacional pentecostal](docs/conferencia-fonte-pentecostal.md) também foi concluída.
+
+A formalização atual é inicial: muitos axiomas e teoremas usam `True` como placeholder. Suas provas não devem ser interpretadas como demonstrações substantivas das doutrinas indicadas apenas pelos nomes e comentários.
 
 A estrutura segue três camadas:
 
-1. **Tipos opacos** — entidades ontológicas primitivas (`God`, `Person`, `Time`)
-2. **Axiomas** — postulados bíblicos (`axiom`) que não são provados, apenas declarados
+1. **Tipos e relações** — representação formal das entidades e dos conceitos teológicos
+2. **Premissas** — afirmações assumidas, com interpretação, fonte e escopo confessional explícitos
 3. **Teoremas** — doutrinas derivadas (`theorem`) verificadas pelo kernel do Lean
 
 ## Estrutura de Módulos
@@ -118,12 +122,11 @@ A atualização para 4.36.0 foi verificada com o build da biblioteca, o build e 
 
 ## Fundação Teológica
 
-TheoLib segue a tradição protestante clássica conforme:
+A Escritura é a referência teológica fundacional do projeto. A passagem do texto bíblico à proposição formal exige interpretação documentada; o Lean verifica as consequências das premissas adotadas, sem validar automaticamente essa interpretação.
 
-- **Sola Scriptura** — a Bíblia como norma epistêmica suprema (axioma fundacional)
-- **Credo Niceno-Constantinopolitano (381)** — Trindade consubstancial
-- **Definição de Calcedônia (451)** — duas naturezas, uma pessoa em Cristo
-- **Confissão de Westminster (1646)** — sumário doutrinário reformado
+O núcleo comum será delimitado por comparação documental. Westminster permanece uma fonte do perfil reformado/presbiteriano, sem funcionar como norma geral das seis famílias. A recepção de formulações trinitárias e cristológicas, assim como as divergências sacramentais e soteriológicas, será identificada nas fontes de cada perfil.
+
+Consulte os [fundamentos](docs/fundamentos.md), a [matriz de convergências e diferenças](docs/matriz-confessional.md) e o [plano de longo prazo](docs/plano-longo-prazo.md).
 
 ## Roteiro (Roadmap)
 

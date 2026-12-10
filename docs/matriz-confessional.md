@@ -1,0 +1,106 @@
+# Matriz inicial de convergências e diferenças confessionais
+
+Data de consulta: 10 de dezembro de 2026.
+
+Status: corpus inicial, recorte pentecostal trinitário, critério de inclusão no núcleo e cinco formulações C1–C5 aprovados pelo usuário em 10/12/2026. A [revisão documental](revisao-nucleo-comum.md) registra seus limites. A matriz compara esses documentos, sem representar todas as correntes de cada família.
+
+Os critérios de classificação estão nos [fundamentos](fundamentos.md). As sínteses em português são paráfrases de trabalho; os textos vinculados permitem conferir seu alcance.
+
+## Corpus inicial aprovado
+
+| Família | Documento e edição consultada | Alcance inicial |
+|---|---|---|
+| Luterana | Confissão de Augsburgo, artigos indicados abaixo, e Fórmula de Concórdia, Epítome, Regra e Norma, em tradução inglesa publicada por BookOfConcord.org | Formulações desses documentos; ampliar o Livro de Concórdia conforme o tema |
+| Reformada/presbiteriana | [Confissão de Westminster, texto publicado pela OPC][R] | Registrar a edição da OPC; não presumir identidade de todas as revisões de Westminster |
+| Anglicana | [Trinta e Nove Artigos, edição do Book of Common Prayer publicada pela Church of England][A] | Formulação do documento; não generalizar sua recepção a todo o anglicanismo |
+| Batista | [Baptist Faith and Message 2000, texto publicado pela SBC][B] | Perfil dessa declaração; a página registra emenda de 2023 no artigo VI |
+| Wesleyana/metodista | [Artigos de Religião, página da UMC identificada como 2020/2024][M1], e [Confissão de Fé da Evangelical United Brethren, página da UMC identificada como 2016][M2] | Comparação documental inicial; não equiparar automaticamente todas as igrejas wesleyanas |
+| Pentecostal | [Statement of Fundamental Truths, artigo V da Constitution and Bylaws de 2025 do General Council of the Assemblies of God, EUA][P] | Perfil assembleiano trinitário dessa declaração; não representa todo o pentecostalismo |
+
+A declaração nacional foi conferida diretamente no artigo V da edição de 2025. A [conferência](conferencia-fonte-pentecostal.md) registra páginas, identificação do arquivo e o cotejo dos trechos relevantes com a [reprodução da New Creation][PC] inicialmente consultada. As referências pentecostais desta matriz passam a usar a edição nacional, disponível em endereço de distribuição distinto do [portal original][P0].
+
+O corpus privilegia documentos disponíveis em inglês. Textos brasileiros e outras fontes dentro de cada família poderão ser acrescentados, sem presumir equivalência entre denominações de países diferentes. Ainda não foi escolhida uma tradução bíblica normativa para o projeto.
+
+## Formulações iniciais aprovadas para o núcleo comum
+
+As referências em cada coluna identificam apoio documental, não equivalência integral de todas as doutrinas do artigo. A aprovação de C1–C5 é documental, com o significado e os limites registrados na revisão; sua modelagem formal ainda não foi implementada.
+
+| Formulação candidata | Luterana | Reformada | Anglicana | Wesleyana/metodista | Batista | Pentecostal |
+|---|---|---|---|---|---|---|
+| C1 — As Escrituras do Antigo e do Novo Testamento constituem norma para a fé e o ensino cristãos | [Regra e Norma, §1][LN] | [I.10][R] | [VI e XX][A] | [V][M1]; [IV][M2] | [I][B] | [Introdução e §1][P] |
+| C2 — Há um único Deus; Pai, Filho e Espírito Santo são três pessoas distintas da única divindade | [AC I][L1] | [II.3][R] | [I][A] | [I][M1] | [II][B] | [§2.a–d][P] |
+| C3 — Jesus Cristo é uma só pessoa, verdadeiramente Deus e verdadeiramente humano | [AC III][L3] | [VIII.2][R] | [II][A] | [II][M1] | [II.B][B] | [§2.f–g][P] |
+| C4 — Jesus Cristo, que foi crucificado e morreu, verdadeiramente ressuscitou corporalmente dentre os mortos | [AC III, §§1–4, leitura contextual][L3] | [VIII.4][R] | [IV][A] | [III][M1] | [II.B][B] | [§3][P] |
+| C5 — A justificação é dom da graça de Deus, recebida mediante a fé em Jesus Cristo | [AC IV][L4] | [XI.1–2][R] | [XI][A] | [IX][M1]; [IX][M2] | [IV.B][B] | [§5][P] |
+
+Em C4, o apoio de Augsburgo é uma leitura contextual da humanidade inseparavelmente unida ao mesmo Cristo que morreu e verdadeiramente ressuscitou; não uma citação literal da palavra corporalmente. Essa interpretação e os limites das cinco formulações aprovadas estão na [revisão](revisao-nucleo-comum.md).
+
+**C6 — Vocabulário compartilhado:** o reconhecimento do batismo e da Ceia foi retirado da lista de axiomas doutrinários candidatos. Apoio: [AC IX][L9] e [X][L10], [Westminster XXVII.4][R], [Artigos anglicanos XXV][A], [Artigos metodistas XVI][M1], [BFM VII][B] e [Declaração §6][P]. O compartilhamento desses assuntos não estabelece eficácia, destinatários ou identidade de significado entre sacramento e ordenança.
+
+## Batismo
+
+| Fonte do perfil | Síntese do ponto relevante | Destinação proposta |
+|---|---|---|
+| [AC IX][L9] | Inclui crianças e afirma oferta da graça de Deus por meio do batismo | Perfil luterano; não reduzir a mero símbolo |
+| [Westminster XXVIII.1–6][R] | Sinal e selo; inclui filhos de crentes; não identifica todo batizado com alguém regenerado | Perfil Westminster |
+| [Artigos XXVII][A] | Sinal de regeneração e incorporação; conserva o batismo infantil | Perfil dos Artigos |
+| [Artigos XVII][M1]; [Confissão VI][M2] | Conserva o batismo de crianças; a Confissão o relaciona à comunidade e à futura profissão de fé | Perfis dos documentos metodistas |
+| [BFM VII][B] | Imersão de quem crê; ato de obediência com significado simbólico | Perfil BFM |
+| [Declaração §6][P] | Imersão de quem se arrepende e crê | Perfil assembleiano consultado |
+
+Decisão de modelagem proposta: manter destinatários, modo e eficácia como questões distintas. O reconhecimento de batismo não basta para derivar batismo infantil nem regeneração batismal como regra compartilhada.
+
+## Ceia do Senhor
+
+| Fonte do perfil | Síntese do ponto relevante |
+|---|---|
+| [AC X][L10] | Corpo e sangue de Cristo verdadeiramente presentes e distribuídos aos que comem |
+| [Westminster XXIX.7–8][R] | Recepção real, espiritual e pela fé; distinguir elementos externos da realidade recebida |
+| [Artigos XXVIII–XXIX][A] | Participação celestial e espiritual pela fé; distingue a recepção por quem não tem fé viva |
+| [Artigos XVIII][M1]; [Confissão VI][M2] | Participação espiritual no corpo e sangue de Cristo pela fé |
+| [BFM VII][B] | Ato simbólico de obediência e memória da morte de Cristo |
+| [Declaração §6][P] | Símbolo de participação, memorial e anúncio da volta de Cristo |
+
+Decisão de modelagem proposta: não traduzir automaticamente presença, memorial, participação e recepção como um único predicado com o mesmo significado. O contraste inicial não esgota a doutrina sacramental de nenhuma família.
+
+## Outros pontos que precisam de perfis ou investigação própria
+
+| Tema | Evidência documental inicial | Consequência para o projeto |
+|---|---|---|
+| Perseverança e afastamento da graça | [Westminster XVII.1][R] e [BFM V][B] afirmam perseverança; [Confissão EUB IX][M2] admite afastamento da graça | Não adotar perseverança indefectível como axioma comum; examinar separadamente o sentido de afastamento e de perda final |
+| Santificação inteira | [Confissão EUB XI][M2] apresenta santificação inteira nesta vida, distinguindo-a de ausência de limitações humanas ou impossibilidade de pecar | Preservar a formulação nesse perfil; comparar as demais fontes antes de buscar uma proposição compartilhada |
+| Batismo no Espírito e línguas | [Declaração §§7–8][P] distingue a experiência do novo nascimento e identifica línguas como evidência física inicial | Perfil assembleiano consultado; não atribuir essa exigência a todos os pentecostais nem inferir que as outras fontes a negam por silêncio |
+| Inspiração, inerrância e suficiência | [BFM I][B] e [Declaração §1][P] têm formulações explícitas; [Artigos VI][A] e [Artigos metodistas V][M1] destacam suficiência para salvação | A candidata sobre autoridade não estabelece equivalência entre essas noções; requer estudo e formulações próprias |
+
+Eleição, liberdade, extensão da expiação, pecado original, dupla imputação, governo da Igreja e cronologias escatológicas ainda não foram comparados sistematicamente nesta matriz. Nenhuma posição desses temas será promovida a comum por ausência de uma linha de comparação.
+
+## Exemplos de aplicação dos critérios
+
+- A distinção entre Pai, Filho e Espírito possui apoio nas seis colunas, mas a proposição formal ainda precisa representar o conteúdo pretendido, além de distinguir nomes de construtores.
+- Batismo infantil possui apoio em parte do corpus e destinatários distintos nos perfis BFM e assembleiano: será tratado em perfis, sem escolha por maioria.
+- A relação entre justificação e graça possui apoio compartilhado; uma formulação completa de dupla imputação não está demonstrada por essa linha e permanece sob investigação.
+- Um tema não abordado por uma fonte será marcado como não estabelecido por aquela consulta, sem converter silêncio em negação.
+
+## Revisão necessária
+
+1. Conferência direta da declaração pentecostal concluída em 10/12/2026; preservar a edição e os localizadores registrados na conferência.
+2. Preservar as redações e os limites de C1–C5 aprovados pelo usuário, incluindo a interpretação contextual de Augsburgo em C4.
+3. Aplicar o critério já aprovado a futuras inclusões ou revisões do núcleo.
+4. Especificar a modelagem formal das formulações aprovadas na etapa apropriada do plano.
+
+O conjunto aprovado será usado como ponto de partida, sem exigir fontes adicionais nesta etapa. Novos documentos e fontes brasileiras poderão ser acrescentados por decisões posteriores.
+
+[L1]: https://bookofconcord.org/augsburg-confession/of-god/
+[L3]: https://bookofconcord.org/augsburg-confession/son-of-god/
+[L4]: https://bookofconcord.org/augsburg-confession/of-justification/
+[L9]: https://bookofconcord.org/augsburg-confession/of-baptism/
+[L10]: https://bookofconcord.org/augsburg-confession/of-the-lords-supper/
+[LN]: https://bookofconcord.org/epitome/rule-and-norm/
+[R]: https://www.opc.org/wcf.html
+[A]: https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion
+[M1]: https://www.umc.org/en/content/articles-of-religion
+[M2]: https://www.umc.org/en/content/confession-of-faith
+[B]: https://bfm.sbc.net/bfm2000/
+[P0]: https://ag.org/Beliefs/Statement-of-Fundamental-Truths
+[P]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=11
+[PC]: https://ncagvb.org/what-we-believe/

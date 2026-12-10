@@ -12,6 +12,8 @@ A evolução será organizada por marcos, sem datas rígidas neste momento. Cada
 
 ## 1. Definir a identidade e os limites do projeto
 
+**Estado em 10/12/2026: concluída e aprovada pelo usuário.** Foram aprovados as seis famílias, as fontes iniciais, o recorte pentecostal trinitário, o critério de inclusão, C1–C5 com seus limites e as seis regras editoriais dos [fundamentos](fundamentos.md). A [matriz inicial](matriz-confessional.md), a [revisão das formulações](revisao-nucleo-comum.md) e a [conferência direta da fonte pentecostal](conferencia-fonte-pentecostal.md) completam a entrega. O critério de conclusão foi atendido: os documentos permitem justificar a inclusão de uma afirmação no núcleo comum, em um perfil ou como questão em investigação. A conclusão é documental; a implementação e os desenvolvimentos dos perfis pertencem às etapas seguintes.
+
 Preparar um documento de fundamentos que estabeleça:
 
 - O propósito: representar conceitos, explicitar pressupostos e verificar consequências lógicas.
