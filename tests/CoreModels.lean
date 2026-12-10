@@ -173,3 +173,7 @@ theorem divine_and_human_not_forced_disjoint :
 #print axioms divine_and_human_not_forced_disjoint
 
 end TheoLib.Tests.CoreModels
+
+/-- error: Unknown identifier `TheoLib.Prolegomena.DivineAffirmationModel` -/
+#guard_msgs in
+#check TheoLib.Prolegomena.DivineAffirmationModel

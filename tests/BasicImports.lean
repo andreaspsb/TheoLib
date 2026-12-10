@@ -7,6 +7,8 @@ import TheoLib.Basic
 #check TheoLib.ScriptureModel
 #check TheoLib.TrinityContext
 #check TheoLib.ChristologyContext
+#check TheoLib.Prolegomena.DivineAffirmationModel
+#check TheoLib.Prolegomena.scriptural_claim_holds
 
 /-- error: Unknown identifier `TheoLib.Person` -/
 #guard_msgs in

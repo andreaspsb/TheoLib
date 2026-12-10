@@ -6,6 +6,14 @@ import Main
 #guard_msgs in
 #print axioms TheoLib.Demo.distinct_people
 
+/-- info: 'TheoLib.Demo.authorship' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Demo.authorship
+
+/-- info: 'TheoLib.Demo.divine_truthfulness' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Demo.divine_truthfulness
+
 /-- info: 'TheoLib.Demo.truthfulness' does not depend on any axioms -/
 #guard_msgs in
 #print axioms TheoLib.Demo.truthfulness

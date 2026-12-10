@@ -68,6 +68,8 @@ A complexidade será introduzida conforme a necessidade dos primeiros resultados
 
 ## 4. Concluir um primeiro módulo de referência
 
+**Estado em 10/12/2026: contrato aprovado, piloto implementado e validado localmente; conferência da CI pendente.** O [piloto de Prolegômenos](piloto-prolegomenos.md) separa atribuição divina e veracidade em duas premissas explícitas e demonstra três consequências condicionais. As [fichas dos resultados](prolegomenos-resultados.md) documentam as fontes, interpretações, escopo, enunciados, hipóteses e limites de cada declaração pública. Passaram no WSL o build completo de 52 tarefas, os nove arquivos de testes, os nove controles novos com doze asserções de ausência de axiomas e a demonstração atualizada. A classificação confessional de A e B permanece em investigação; sua formulação aprovada para uso condicional não foi incorporada a C1 ou ao núcleo comum. A implementação e a validação local estão concluídas; a etapa aguarda conferência remota da CI após publicação autorizada.
+
 Usar Prolegômenos como piloto: distinguir afirmação escriturística, autoria divina e veracidade; depois demonstrar consequências condicionais dessas premissas.
 
 O piloto deverá conter:

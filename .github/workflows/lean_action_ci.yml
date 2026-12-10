@@ -37,5 +37,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ScriptureModels.lean
       - name: Check named contexts
         run: lake env lean -DwarningAsError=true tests/ContextModels.lean
+      - name: Check Prolegomena pilot
+        run: lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

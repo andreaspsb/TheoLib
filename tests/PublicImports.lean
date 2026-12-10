@@ -12,6 +12,12 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.TrinityContext
 #check TheoLib.ChristologyContext
 #check TheoLib.affirmed_claim_holds
+#check TheoLib.Prolegomena.DivineAffirmationModel
+#check TheoLib.Prolegomena.ScripturalAffirmationsAreDivine
+#check TheoLib.Prolegomena.DivineTruthfulness
+#check TheoLib.Prolegomena.scripture_truthfulness_of_divine_affirmations
+#check TheoLib.Prolegomena.scriptural_claim_holds
+#check TheoLib.Prolegomena.incompatible_scriptural_claims_not_both_affirmed
 
 /-- error: Unknown identifier `TheoLib.God` -/
 #guard_msgs in

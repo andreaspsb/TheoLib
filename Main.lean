@@ -4,8 +4,8 @@ import TheoLib
 # Demonstration of the public core
 
 The artificial claim below concerns distinct elements of a supplied model.
-Its truthfulness premise is constructed explicitly; no biblical interpretation
-or theological doctrine is established by this example.
+Its attribution and divine-truthfulness premises are constructed separately;
+no biblical interpretation or theological doctrine is established by this example.
 -/
 
 namespace TheoLib.Demo
@@ -31,11 +31,23 @@ def scripture : ScriptureModel where
   meaning _ := (ExamplePerson.first : ontology.Person) ≠ ExamplePerson.second
   affirmed _ := True
 
-theorem truthfulness : ScriptureTruthfulness scripture where
+def divineAffirmations : Prolegomena.DivineAffirmationModel scripture where
+  affirms _ := True
+
+theorem authorship :
+    Prolegomena.ScripturalAffirmationsAreDivine scripture divineAffirmations where
+  toDivine _ _ := True.intro
+
+theorem divine_truthfulness : Prolegomena.DivineTruthfulness scripture divineAffirmations where
   sound _ _ := distinct_people
 
+theorem truthfulness : ScriptureTruthfulness scripture :=
+  Prolegomena.scripture_truthfulness_of_divine_affirmations
+    scripture divineAffirmations authorship divine_truthfulness
+
 theorem affirmed_distinction : scripture.meaning () :=
-  affirmed_claim_holds scripture truthfulness () True.intro
+  Prolegomena.scriptural_claim_holds
+    scripture divineAffirmations authorship divine_truthfulness () True.intro
 
 end TheoLib.Demo
 
@@ -44,6 +56,7 @@ def main : IO Unit := do
   IO.println "TheoLib — núcleo de modelos explícitos (Lean 4)"
   IO.println "Modelo artificial: duas pessoas distintas."
   IO.println "Afirmação sintética interpretada: essas duas pessoas são distintas."
-  IO.println "Premissa fornecida: as afirmações atribuídas neste modelo têm significado válido."
-  IO.println "Resultado condicional: a afirmação atribuída vale sob essa premissa."
+  IO.println "Premissa A, neste modelo: as afirmações escriturísticas são atribuídas a Deus."
+  IO.println "Premissa B, neste modelo: as afirmações divinas têm significado válido."
+  IO.println "Resultado condicional: a afirmação atribuída vale sob essas duas premissas."
   IO.println "Os exemplos não constituem provas de doutrinas ou da inspiração bíblica."

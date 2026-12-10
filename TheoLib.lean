@@ -1,4 +1,5 @@
 import TheoLib.Core
+import TheoLib.Prolegomena
 
 /-!
 # TheoLib

@@ -16,9 +16,11 @@ A primeira etapa do plano, **definir a identidade e os limites**, foi concluída
 
 A API atual fornece vocabulário e consequências condicionais sobre modelos explícitos. Os módulos antigos, com axiomas globais e placeholders doutrinários, estão preservados em `TheoLib.Legacy` para revisão posterior.
 
-O [desenho do novo núcleo](docs/nucleo-conceitual.md) foi aprovado. Ele inclui ontologia de pessoas e naturezas, tempo e estados, afirmações escriturísticas interpretadas e contextos com nomes. `import TheoLib`, `import TheoLib.Basic` e `import TheoLib.Core` expõem esse núcleo sem importar o legado. A [migração da API](docs/migracao-api.md) documenta as mudanças de caminhos, nomes e significado.
+O [desenho do novo núcleo](docs/nucleo-conceitual.md) foi aprovado. Ele inclui ontologia de pessoas e naturezas, tempo e estados, afirmações escriturísticas interpretadas e contextos com nomes, acessíveis por `import TheoLib.Core`. As entradas `import TheoLib` e `import TheoLib.Basic` agregam também o piloto de Prolegômenos, sem importar o legado. A [migração da API](docs/migracao-api.md) documenta as mudanças de caminhos, nomes e significado.
 
 A terceira etapa, reconstruir o núcleo conceitual, foi concluída em 10/12/2026, com validação local no WSL e na [execução nº 6 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323). Passaram build, oito arquivos de testes e demonstração. O piloto teológico de Prolegômenos será tratado na etapa 4.
+
+A etapa 4 implementa o [contrato aprovado do piloto de Prolegômenos](docs/piloto-prolegomenos.md): atribuição divina e veracidade como duas premissas separadas. As [fichas dos resultados públicos](docs/prolegomenos-resultados.md) registram fontes, interpretação, escopo, hipóteses e limites. A classificação confessional das premissas permanece em investigação; sua aprovação para uso condicional não as incorpora ao núcleo comum.
 
 A estrutura segue três camadas:
 
@@ -31,6 +33,9 @@ A estrutura segue três camadas:
 ```
 TheoLib/
 ├── Basic.lean              -- Reexporta a API atual
+├── Prolegomena.lean        -- Agrega o piloto de referência
+├── Prolegomena/
+│   └── Scripture.lean      -- Atribuição divina, veracidade e consequências condicionais
 ├── Core.lean               -- Agrega o núcleo
 ├── Core/
 │   ├── Ontology.lean       -- Pessoas, naturezas e relações
@@ -136,6 +141,7 @@ lake env lean -DwarningAsError=true tests/CoreModels.lean
 lake env lean -DwarningAsError=true tests/TemporalModels.lean
 lake env lean -DwarningAsError=true tests/ScriptureModels.lean
 lake env lean -DwarningAsError=true tests/ContextModels.lean
+lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
 ./.lake/build/bin/theolib
 ```
 
@@ -147,7 +153,7 @@ Neste checkout, `.lake` é uma ligação simbólica, usada pelo WSL, para um cac
 
 A [estabilização técnica](docs/base-tecnica.md) registra a validação da etapa 2, anterior à migração, inclusive a [execução nº 4 da CI no GitHub](https://github.com/andreaspsb/TheoLib/actions/runs/48608285268). Os comandos e testes atuais estão registrados na [migração](docs/migracao-api.md). Para reconstruir os artefatos do próprio pacote, execute `lake clean TheoLib` antes dos comandos de validação; as dependências são preservadas.
 
-O demonstrador usa a entrada pública e apresenta um modelo artificial com duas pessoas distintas e uma afirmação sintética, cuja premissa de veracidade é construída explicitamente. Suas provas são auditadas em `tests/DemoImports.lean`; sua execução não anuncia doutrinas ainda não formalizadas como demonstradas.
+O demonstrador usa a entrada pública e apresenta um modelo artificial com duas pessoas distintas e uma afirmação sintética. Ele fornece separadamente as premissas de atribuição divina e veracidade e demonstra suas consequências pelo piloto. Suas cinco provas são auditadas em `tests/DemoImports.lean`; sua execução não anuncia doutrinas ainda não formalizadas como demonstradas.
 
 O cache completo da Mathlib não é necessário aos fontes atuais. Quando o projeto passar a importar seus módulos, reavalie o uso de `lake exe cache get` e a configuração de cache na CI. A atualização anterior para 4.36.0 também verificou um exemplo isolado com `Mathlib.Logic.OpClass`; isso não equivale a compilar toda a Mathlib.
 
