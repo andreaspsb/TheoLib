@@ -50,7 +50,7 @@ Esses anúncios não contam como formalizações anteriores que devam ser migrad
 | Tema | Situação atual | Trabalho necessário antes de alegar sua formalização |
 |---|---|---|
 | Autoridade normativa — C1 | [Recorte operacional aprovado e implementado](contrato-autoridade-normativa.md), com quatro teoremas condicionais e quinze controles | Primeiro recorte validado localmente; aplicações a fontes reais e extensões exigem documentação própria. Veracidade e suficiência permanecem distintas |
-| Aplicação a uma passagem real | Há discussão documental de passagens e modelos artificiais verificados | Escolher um exemplo pequeno, documentar texto, tradução, contexto e interpretação, fornecer o significado e as hipóteses e limitar exatamente a conclusão |
+| Aplicação a uma passagem real | [Recorte de Efésios 4:25 aprovado e implementado](contrato-efesios-4-25.md), com quatro consequências condicionais e dezoito controles | Primeiro exemplo validado localmente; fonte, escolhas interpretativas e limites nas [fichas](efesios-4-25-resultados.md). Outras passagens e ampliações exigem revisão própria |
 | Inspiração/autoria em extensão maior que o piloto | Ponte assertiva A disponível como hipótese condicional | Definir o conteúdo adicional desejado, suas fontes e sua relação com texto, autores humanos ou transmissão; introduzir estrutura somente quando o caso exigir |
 | Suficiência | Ainda sem representação substantiva | Distinguir suficiência para salvação de formulações mais amplas; definir o domínio do que é necessário e o escopo confessional adotado |
 | Clareza/perspicuidade | Ainda sem representação substantiva | Delimitar o que é compreensível, para quem, em quais assuntos e condições; conferir fontes e diferenças antes de formular premissas |
@@ -75,6 +75,8 @@ O [contrato operacional](contrato-autoridade-normativa.md), elaborado após esta
 Suficiência e clareza ficam como temas próprios de desenvolvimento, não como campos adicionais preenchidos com `True`. A eventual conjunção de resultados permanece uma conveniência a avaliar conforme os exemplos precisarem dela.
 
 ## 6. Resultado e limites desta revisão
+
+**Continuação após C1:** o usuário aprovou o [contrato interpretativo detalhado de Efésios 4:25](contrato-efesios-4-25.md) e autorizou sua implementação. O exemplo separa dever, prática e endosso, usa negação exata e exige importação explícita. Passaram localmente o build de 72 tarefas, os doze arquivos de testes, as vinte e duas auditorias novas e a demonstração; ver [fichas dos resultados](efesios-4-25-resultados.md). Suficiência e clareza permanecem temas posteriores próprios.
 
 O inventário mostra três situações diferentes: necessidades estruturais já atendidas, conteúdo condicional já implementado e temas teológicos ainda sem representação substantiva. Também identifica nomes ou formas antigas que não precisam ser preservados.
 

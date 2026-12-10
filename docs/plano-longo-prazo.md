@@ -112,6 +112,8 @@ Premissas alternativas deverão permanecer separadas. Importar diferentes perfis
 
 Usar o legado como referência histórica das intenções anteriores e selecionar o conteúdo teológico que merece desenvolvimento na biblioteca atual. As novas definições, premissas explícitas e provas serão implementadas nos módulos atuais, aproveitando o núcleo, Prolegômenos e os perfis já construídos.
 
+**Continuação implementada:** o [contrato interpretativo de Efésios 4:25](contrato-efesios-4-25.md), NAA, foi aprovado pelo usuário e implementado sob importação explícita. As [fichas dos resultados](efesios-4-25-resultados.md) documentam fonte, contexto de 4:17–32, escopo comunitário, significados, atribuição e vínculos. Quatro consequências condicionais reutilizam C1; dezoito controles distinguem dever, endosso, prática, escopo e proveniência. Passaram no WSL o build de 72 tarefas, os doze arquivos de testes, as vinte e duas auditorias novas e a demonstração, com avisos tratados como erros. O workflow preserva os filtros e inclui o novo teste. O GitHub não foi consultado. A etapa permanece em andamento; suficiência, clareza e os demais temas do inventário não foram formalizados por este exemplo.
+
 Não é necessário corrigir os placeholders dentro de `TheoLib.Legacy`, reproduzir todos os seus nomes ou estabelecer uma correspondência de um para um entre arquivos antigos e novos. O código legado poderá continuar preservado como histórico. Sua eventual remoção é uma decisão própria, separada do desenvolvimento das doutrinas atuais.
 
 Revisar os temas em uma sequência inicial de dependências:

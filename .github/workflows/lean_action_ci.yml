@@ -57,5 +57,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
       - name: Check C1 normative authority
         run: lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
+      - name: Check interpreted Ephesians 4:25 example
+        run: lake env lean -DwarningAsError=true tests/Ephesians425.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

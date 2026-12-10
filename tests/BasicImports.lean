@@ -21,3 +21,7 @@ import TheoLib.Basic
 /-- error: Unknown identifier `TheoLib.Legacy.Person` -/
 #guard_msgs in
 #check TheoLib.Legacy.Person
+
+/-- error: Unknown identifier `TheoLib.Examples.Ephesians425.CommunitySpeechContext` -/
+#guard_msgs in
+#check TheoLib.Examples.Ephesians425.CommunitySpeechContext

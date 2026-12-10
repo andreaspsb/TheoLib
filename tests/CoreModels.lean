@@ -185,3 +185,7 @@ end TheoLib.Tests.CoreModels
 /-- error: Unknown identifier `TheoLib.Profiles.BaptismContext` -/
 #guard_msgs in
 #check TheoLib.Profiles.BaptismContext
+
+/-- error: Unknown identifier `TheoLib.Examples.Ephesians425.CommunitySpeechContext` -/
+#guard_msgs in
+#check TheoLib.Examples.Ephesians425.CommunitySpeechContext

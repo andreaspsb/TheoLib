@@ -26,6 +26,8 @@ A etapa 5 implementa o [contrato restrito aprovado dos perfis Westminster e BFM 
 
 A etapa 6 desenvolve conteúdo teológico nos módulos atuais, usando o legado como referência histórica. A [revisão de Escritura e fundamentos](docs/revisao-escritura-fundamentos.md) registra o que já foi atendido e o que ainda falta formular. O primeiro recorte de [autoridade normativa de C1](docs/contrato-autoridade-normativa.md) foi aprovado e implementado, com quatro consequências condicionais e quinze controles. As [fichas dos resultados](docs/autoridade-normativa-resultados.md) distinguem interpretação, norma, conformidade e verdade. Passaram localmente o build de 70 tarefas, os onze arquivos de testes e a demonstração no WSL, sem avisos. A etapa 6 permanece em andamento; o GitHub não foi consultado.
 
+O primeiro exemplo de aplicação a uma passagem real está em `TheoLib.Examples.Ephesians425`, sob importação explícita. O [contrato aprovado de Efésios 4:25](docs/contrato-efesios-4-25.md) e suas [fichas](docs/efesios-4-25-resultados.md) documentam fonte, interpretação comunitária, premissas e limites. O exemplo distingue dever de falar a verdade, endosso do ensinamento e prática efetiva. Passaram localmente build de 72 tarefas, doze arquivos de testes e demonstração; a CI remota não foi consultada.
+
 A estrutura segue três camadas:
 
 1. **Tipos e relações** — representação formal das entidades e dos conceitos teológicos
@@ -53,6 +55,8 @@ TheoLib/
 │   ├── Temporal.lean       -- Momentos, existência e estados
 │   ├── Scripture.lean      -- Afirmação, interpretação e premissa de veracidade
 │   └── Contexts.lean       -- Designadores e premissas de distinção e exaustividade
+├── Examples/
+│   └── Ephesians425.lean   -- Aplicação interpretativa de C1, com importação explícita
 ├── Legacy.lean             -- Entrada histórica, com importação explícita
 └── Legacy/                 -- Nove módulos anteriores em TheoLib.Legacy
     ├── Prolegomena/
@@ -157,6 +161,7 @@ lake env lean -DwarningAsError=true tests/ContextModels.lean
 lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
 lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
 lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
+lake env lean -DwarningAsError=true tests/Ephesians425.lean
 ./.lake/build/bin/theolib
 ```
 
