@@ -8,6 +8,8 @@ Data: 10 de dezembro de 2026. Migração autorizada pelo usuário como continua�
 
 **Continuação na etapa 4:** `TheoLib` e `TheoLib.Basic` agregam também `TheoLib.Prolegomena`; `TheoLib.Core` mantém apenas o vocabulário mínimo da etapa 3. O novo piloto reutiliza o caminho `TheoLib.Prolegomena.Scripture` com uma API e significado novos, documentados no [contrato](piloto-prolegomenos.md) e nas [fichas dos resultados](prolegomenos-resultados.md). O antigo módulo continua em `TheoLib.Legacy.Prolegomena.Scripture`. O reaproveitamento do caminho não constitui compatibilidade com a API antiga.
 
+**Continuação na etapa 5:** as duas entradas públicas agregam também `TheoLib.Profiles`, com os contratos parciais de Westminster e BFM 2000. Os fatos e critérios de admissibilidade são fornecidos separadamente; importar os módulos não fornece instâncias de suas premissas. `TheoLib.Core` permanece independente dos perfis, e o legado continua sob importação explícita. Ver [contrato](perfis-confessionais.md) e [fichas dos resultados](perfis-confessionais-resultados.md).
+
 Os nove módulos anteriores foram movidos para `TheoLib/Legacy/`, conservando sua hierarquia. Para consulta histórica, use `import TheoLib.Legacy` ou uma importação específica, como `import TheoLib.Legacy.Prolegomena.Scripture`. Suas declarações agora pertencem ao namespace `TheoLib.Legacy`.
 
 Não há arquivos de compatibilidade nos caminhos antigos. Um uso de `TheoLib.Prolegomena.Types`, por exemplo, precisa escolher entre a nova modelagem e a importação histórica explícita. Importar o legado admite os axiomas antigos naquele ambiente; isso não muda as premissas dos teoremas do núcleo.

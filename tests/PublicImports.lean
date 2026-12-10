@@ -18,6 +18,10 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Prolegomena.scripture_truthfulness_of_divine_affirmations
 #check TheoLib.Prolegomena.scriptural_claim_holds
 #check TheoLib.Prolegomena.incompatible_scriptural_claims_not_both_affirmed
+#check TheoLib.Profiles.BaptismContext
+#check TheoLib.Profiles.Westminster.BaptismRecipients
+#check TheoLib.Profiles.Bfm2000.BaptismRecipients
+#check TheoLib.Profiles.Comparison.admissibility_differs
 
 /-- error: Unknown identifier `TheoLib.God` -/
 #guard_msgs in

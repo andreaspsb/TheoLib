@@ -53,5 +53,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ContextModels.lean
       - name: Check Prolegomena pilot
         run: lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
+      - name: Check confessional profiles
+        run: lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

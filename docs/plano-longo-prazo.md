@@ -88,6 +88,8 @@ A inerrância poderá ser estudada aqui, mas sua formulação e classificação 
 
 ## 5. Introduzir os perfis confessionais
 
+**Estado em 10/12/2026: entrega restrita aprovada, implementada e validada localmente.** A primeira comparação é Westminster × BFM 2000, sobre destinatários do batismo. O [contrato aprovado](perfis-confessionais.md) e as [fichas dos resultados](perfis-confessionais-resultados.md) documentam fontes, vocabulário, premissas parciais, quatro consequências condicionais e seus limites. Passaram no WSL o build de 67 tarefas, dez arquivos de testes, quinze controles novos com dezenove asserções de ausência de axiomas e o demonstrador. Foram verificados critérios separados sobre os mesmos fatos, um caso de divergência e outro de compatibilidade, além dos limites das implicações. A entrega atende ao critério desta etapa: distinguir vocabulário compartilhado, consequências específicas e conclusões não estabelecidas. As seis famílias e o núcleo comum permanecem preservados. O workflow inclui o novo teste e mantém os filtros de caminhos. A CI remota não foi consultada; seu resultado poderá ser acompanhado pelo usuário no VS Code.
+
 Separar três elementos:
 
 | Elemento | Responsabilidade |
@@ -96,7 +98,7 @@ Separar três elementos:
 | Perfil confessional | Premissas adicionais ou interpretações próprias de uma tradição |
 | Resultado condicionado | Conclusão acompanhada das hipóteses necessárias |
 
-Como primeira comparação, recomenda-se escolher dois perfis, por exemplo luterano e reformado. A escolha definitiva e suas fontes serão uma decisão própria; não estão fixadas por este plano.
+Na execução desta etapa, o usuário escolheu Westminster e BFM 2000 para o primeiro recorte de comparação. A sugestão inicial de um par luterano e reformado era exemplificativa e foi substituída por essa escolha. As fontes e os limites constam do contrato acima.
 
 Premissas alternativas deverão permanecer separadas. Importar diferentes perfis não poderá ativar silenciosamente todas as suas posições.
 

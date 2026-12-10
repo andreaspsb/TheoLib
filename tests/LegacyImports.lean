@@ -9,6 +9,7 @@ Its declarations remain historical; these checks do not endorse their semantics.
 #check TheoLib.Ontology
 #check TheoLib.ScriptureModel
 #check TheoLib.Prolegomena.DivineAffirmationModel
+#check TheoLib.Profiles.BaptismContext
 #check TheoLib.Legacy.God
 #check TheoLib.Legacy.Person
 #check TheoLib.Legacy.Time

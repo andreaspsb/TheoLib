@@ -16,11 +16,13 @@ A primeira etapa do plano, **definir a identidade e os limites**, foi concluída
 
 A API atual fornece vocabulário e consequências condicionais sobre modelos explícitos. Os módulos antigos, com axiomas globais e placeholders doutrinários, estão preservados em `TheoLib.Legacy` para revisão posterior.
 
-O [desenho do novo núcleo](docs/nucleo-conceitual.md) foi aprovado. Ele inclui ontologia de pessoas e naturezas, tempo e estados, afirmações escriturísticas interpretadas e contextos com nomes, acessíveis por `import TheoLib.Core`. As entradas `import TheoLib` e `import TheoLib.Basic` agregam também o piloto de Prolegômenos, sem importar o legado. A [migração da API](docs/migracao-api.md) documenta as mudanças de caminhos, nomes e significado.
+O [desenho do novo núcleo](docs/nucleo-conceitual.md) foi aprovado. Ele inclui ontologia de pessoas e naturezas, tempo e estados, afirmações escriturísticas interpretadas e contextos com nomes, acessíveis por `import TheoLib.Core`. As entradas `import TheoLib` e `import TheoLib.Basic` agregam também Prolegômenos e os perfis confessionais parciais, sem importar o legado ou fornecer suas premissas automaticamente. A [migração da API](docs/migracao-api.md) documenta as mudanças de caminhos, nomes e significado.
 
 A terceira etapa, reconstruir o núcleo conceitual, foi concluída em 10/12/2026, com validação local no WSL e na [execução nº 6 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323). Passaram build, oito arquivos de testes e demonstração. O piloto teológico de Prolegômenos será tratado na etapa 4.
 
 A etapa 4 foi concluída em 10/12/2026, com o [piloto de Prolegômenos](docs/piloto-prolegomenos.md) validado no WSL e na [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745). O piloto separa atribuição divina e veracidade em duas premissas explícitas. As [fichas dos resultados públicos](docs/prolegomenos-resultados.md) registram fontes, interpretação, escopo, hipóteses e limites. A classificação confessional das premissas permanece em investigação; sua aprovação para uso condicional não as incorpora ao núcleo comum.
+
+A etapa 5 implementa o [contrato restrito aprovado dos perfis Westminster e BFM 2000](docs/perfis-confessionais.md), sobre destinatários do batismo. As [fichas dos resultados](docs/perfis-confessionais-resultados.md) documentam os critérios separados, a comparação condicional e seus limites. O novo módulo pode ser importado por `TheoLib.Profiles`; seu uso não seleciona uma confissão global.
 
 A estrutura segue três camadas:
 
@@ -36,6 +38,12 @@ TheoLib/
 ├── Prolegomena.lean        -- Agrega o piloto de referência
 ├── Prolegomena/
 │   └── Scripture.lean      -- Atribuição divina, veracidade e consequências condicionais
+├── Profiles.lean           -- Agrega os contratos confessionais parciais
+├── Profiles/
+│   ├── Baptism.lean        -- Fatos fornecidos independentemente dos critérios
+│   ├── Westminster/Baptism.lean
+│   ├── Bfm2000/Baptism.lean
+│   └── Comparison/BaptismRecipients.lean
 ├── Core.lean               -- Agrega o núcleo
 ├── Core/
 │   ├── Ontology.lean       -- Pessoas, naturezas e relações
@@ -144,6 +152,7 @@ lake env lean -DwarningAsError=true tests/TemporalModels.lean
 lake env lean -DwarningAsError=true tests/ScriptureModels.lean
 lake env lean -DwarningAsError=true tests/ContextModels.lean
 lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
+lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
 ./.lake/build/bin/theolib
 ```
 

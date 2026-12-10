@@ -9,6 +9,8 @@ import TheoLib.Basic
 #check TheoLib.ChristologyContext
 #check TheoLib.Prolegomena.DivineAffirmationModel
 #check TheoLib.Prolegomena.scriptural_claim_holds
+#check TheoLib.Profiles.BaptismContext
+#check TheoLib.Profiles.Comparison.admissibility_differs
 
 /-- error: Unknown identifier `TheoLib.Person` -/
 #guard_msgs in
