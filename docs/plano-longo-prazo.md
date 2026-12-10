@@ -29,7 +29,7 @@ Preparar um documento de fundamentos que estabeleça:
 
 ## 2. Estabilizar a base técnica existente
 
-**Estado em 10/12/2026: implementação e validação local concluídas.** `TheoLib.Basic` foi corrigido e incluído na compilação de todos os módulos da biblioteca; os quatro avisos foram tratados e o executável passou no WSL. O workflow foi atualizado para compilar biblioteca e executável, verificar a importação pública e executar a demonstração. Os mesmos comandos passaram localmente após limpeza dos artefatos do pacote. O [registro técnico](base-tecnica.md) documenta os alvos, comandos e limites da validação. A execução remota do workflow atualizado será conferida após a publicação das alterações.
+**Estado em 10/12/2026: concluída, com validação local e na CI do GitHub.** `TheoLib.Basic` foi corrigido e incluído na compilação de todos os módulos da biblioteca; os quatro avisos foram tratados e o executável passou no WSL. Os comandos passaram localmente após limpeza dos artefatos do pacote e na [execução nº 4 da Lean Action CI](https://github.com/andreaspsb/TheoLib/actions/runs/48608285268), no commit `984176d908b0b68975136609fb2ed67d75b30962`. Foram validados build, importação pública e demonstração. O [registro técnico](base-tecnica.md) documenta os alvos, comandos e limites. O critério de conclusão foi atendido: os alvos mantidos possuem comandos documentados e resultados conhecidos.
 
 Corrigir os problemas identificados na avaliação inicial, preservando a organização aproveitável:
 

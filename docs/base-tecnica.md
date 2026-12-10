@@ -2,7 +2,7 @@
 
 Verificação local: 10 de dezembro de 2026.
 
-A segunda etapa estabilizou os alvos existentes no Ubuntu/WSL 2, com Lean e Mathlib fixados em `v4.36.0`. A biblioteca, sua importação de conveniência e o executável passaram nas verificações locais, incluindo uma reconstrução dos artefatos do pacote. O workflow foi atualizado para executar os mesmos comandos no GitHub; sua execução remota para essas alterações depende de publicação posterior.
+A segunda etapa estabilizou os alvos existentes no Ubuntu/WSL 2, com Lean e Mathlib fixados em `v4.36.0`. A biblioteca, sua importação de conveniência e o executável passaram nas verificações locais, incluindo uma reconstrução dos artefatos do pacote. O workflow executou os mesmos comandos com sucesso no GitHub em 10/12/2026, no commit `984176d908b0b68975136609fb2ed67d75b30962`.
 
 ## Alvos mantidos
 
@@ -61,7 +61,7 @@ O workflow em `.github/workflows/lean_action_ci.yml` mantém execução em push,
 
 Os inputs de build e cache foram conferidos na [documentação de lean-action][CI]. O download automático do cache completo da Mathlib está desabilitado, pois os módulos atuais não a importam. A dependência continua fixada no manifesto; essa escolha de cache deverá ser reavaliada quando forem usados módulos da Mathlib.
 
-Os comandos do workflow passaram localmente. A preparação do runner e a integração da action não foram executadas remotamente nesta alteração; esse resultado deverá ser observado após o push.
+Os comandos passaram localmente e na [execução nº 4 da Lean Action CI](https://github.com/andreaspsb/TheoLib/actions/runs/48608285268), concluída com sucesso no commit `984176d908b0b68975136609fb2ed67d75b30962`. Foram confirmados os passos de build, importação pública e demonstração no runner Ubuntu do GitHub.
 
 ## Atualizações futuras
 

@@ -138,7 +138,7 @@ Use `lake update` ao atualizar dependências intencionalmente e versione o `lake
 
 Neste checkout, `.lake` é uma ligação simbólica, usada pelo WSL, para um cache dedicado em `~/.cache/theolib-wsl/` no sistema de arquivos Linux. Os fontes continuam na pasta original do Windows; apenas dependências e artefatos de build ficam no Linux, para evitar a lentidão de muitos arquivos pequenos em `/mnt/c`. O cache Windows anterior foi preservado localmente em `.lake-windows-v4.29.1`, ignorado pelo Git. Execute os builds deste checkout pelo WSL.
 
-A [estabilização técnica](docs/base-tecnica.md) verificou uma reconstrução do pacote, a importação pública e a execução do demonstrador, sem avisos. Para repetir uma reconstrução dos artefatos do próprio projeto, execute `lake clean TheoLib` antes dos comandos de validação. O workflow executa os mesmos comandos em Ubuntu no GitHub; sua execução remota para as alterações da segunda etapa depende do próximo push.
+A [estabilização técnica](docs/base-tecnica.md) verificou uma reconstrução do pacote, a importação pública e a execução do demonstrador, sem avisos. Para repetir uma reconstrução dos artefatos do próprio projeto, execute `lake clean TheoLib` antes dos comandos de validação. Os mesmos comandos passaram em Ubuntu na [execução nº 4 da CI no GitHub](https://github.com/andreaspsb/TheoLib/actions/runs/48608285268), concluindo a segunda etapa.
 
 O cache completo da Mathlib não é necessário aos fontes atuais. Quando o projeto passar a importar seus módulos, reavalie o uso de `lake exe cache get` e a configuração de cache na CI. A atualização anterior para 4.36.0 também verificou um exemplo isolado com `Mathlib.Logic.OpClass`; isso não equivale a compilar toda a Mathlib.
 
