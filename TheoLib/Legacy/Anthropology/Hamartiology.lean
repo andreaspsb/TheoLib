@@ -1,7 +1,10 @@
-import TheoLib.Anthropology.ImageDei
+import TheoLib.Legacy.Anthropology.ImageDei
 
 /-!
-# TheoLib.Anthropology.Hamartiology
+# TheoLib.Legacy.Anthropology.Hamartiology
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 The doctrine of sin (*hamartia*, ἁμαρτία).
 
@@ -14,7 +17,7 @@ The doctrine of sin (*hamartia*, ἁμαρτία).
 - Sin's universality creates the *need* for atonement (see `Christology.Atonement`).
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Definition of Sin -/
 
@@ -49,4 +52,4 @@ theorem no_person_self_righteous : ∀ (p : Person), IsSinner p :=
 theorem all_under_condemnation : True := by
   exact sin_penalty_is_death
 
-end TheoLib
+end TheoLib.Legacy

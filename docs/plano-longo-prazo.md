@@ -48,6 +48,8 @@ O executável continuará secundário; a biblioteca e suas provas são o produto
 
 ## 3. Reconstruir o núcleo conceitual
 
+**Estado em 10/12/2026: implementação e migração validadas localmente; conferência da CI pendente.** Os cinco incrementos do [desenho aprovado](nucleo-conceitual.md) estão implementados: ontologia, tempo, afirmações interpretadas, contextos com nomes e [migração da API](migracao-api.md). A raiz e a entrada de conveniência expõem o novo núcleo; os nove módulos anteriores permanecem somente sob importação explícita de `TheoLib.Legacy`. Após limpeza dos artefatos do pacote, passaram no WSL o build completo de 46 tarefas, os oito arquivos de testes, os 45 controles de modelos, as auditorias de dependências e a nova demonstração. A API pública e o demonstrador não importam o legado. O workflow inclui todas essas verificações; sua execução remota após publicação ainda não foi realizada. A conclusão integral da etapa 3 aguarda essa conferência. A formalização completa de C2 e C3, o piloto de Prolegômenos da etapa 4 e a substituição dos módulos legados da etapa 6 permanecem separados.
+
 Revisar `Person`, `Time`, natureza divina, pessoa divina, natureza humana e afirmação escriturística.
 
 Essa etapa deverá resolver problemas como a igualdade automática entre todas as pessoas no modelo inicial e a ausência de relações entre indivíduos e estados. Também definirá como representar:

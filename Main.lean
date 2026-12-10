@@ -1,28 +1,49 @@
 import TheoLib
 
-open TheoLib
+/-!
+# Demonstration of the public core
 
-/-- Entry point: demonstrates key theorems at startup. -/
+The artificial claim below concerns distinct elements of a supplied model.
+Its truthfulness premise is constructed explicitly; no biblical interpretation
+or theological doctrine is established by this example.
+-/
+
+namespace TheoLib.Demo
+
+inductive ExamplePerson where
+  | first
+  | second
+
+def ontology : Ontology where
+  Person := ExamplePerson
+  Nature := Empty
+  hasNature _ _ := False
+  isDivineNature _ := False
+  isHumanNature _ := False
+
+theorem distinct_people :
+    (ExamplePerson.first : ontology.Person) ≠ ExamplePerson.second := by
+  intro h
+  cases h
+
+def scripture : ScriptureModel where
+  Claim := Unit
+  meaning _ := (ExamplePerson.first : ontology.Person) ≠ ExamplePerson.second
+  affirmed _ := True
+
+theorem truthfulness : ScriptureTruthfulness scripture where
+  sound _ _ := distinct_people
+
+theorem affirmed_distinction : scripture.meaning () :=
+  affirmed_claim_holds scripture truthfulness () True.intro
+
+end TheoLib.Demo
+
+/-- Explain the checked examples and their explicit scope. -/
 def main : IO Unit := do
-  IO.println "TheoLib — Formal Biblical-Theological Theorems (Lean 4)"
-  IO.println ""
-  IO.println "Prolegomena:"
-  IO.println "  ✓ scripture_affirmed_is_true  — whatever Scripture affirms is true"
-  IO.println "  ✓ scripture_affirmed_conjunction — two scriptural truths hold jointly"
-  IO.println ""
-  IO.println "Theology Proper:"
-  IO.println "  ✓ exactly_three_persons        — the Trinity has exactly 3 persons"
-  IO.println "  ✓ anti_modalism               — the persons are not mere modes"
-  IO.println "  ✓ all_persons_distinct        — Father ≠ Son ≠ Spirit"
-  IO.println ""
-  IO.println "Anthropology:"
-  IO.println "  ✓ no_person_self_righteous     — all humans are sinners (Rom 3:23)"
-  IO.println "  ✓ all_persons_equal_dignity    — all image-bearers are equally dignified"
-  IO.println ""
-  IO.println "Christology:"
-  IO.println "  ✓ anti_docetism               — Christ's humanity is real, not apparent"
-  IO.println "  ✓ resurrection_vindicates_atonement"
-  IO.println ""
-  IO.println "Soteriology:"
-  IO.println "  ✓ justified_ne_condemned       — justified ≠ condemned (Rom 8:1)"
-  IO.println "  ✓ double_imputation            — our sin to Christ, His righteousness to us"
+  IO.println "TheoLib — núcleo de modelos explícitos (Lean 4)"
+  IO.println "Modelo artificial: duas pessoas distintas."
+  IO.println "Afirmação sintética interpretada: essas duas pessoas são distintas."
+  IO.println "Premissa fornecida: as afirmações atribuídas neste modelo têm significado válido."
+  IO.println "Resultado condicional: a afirmação atribuída vale sob essa premissa."
+  IO.println "Os exemplos não constituem provas de doutrinas ou da inspiração bíblica."

@@ -1,9 +1,66 @@
-import TheoLib.Basic
+import TheoLib
 
 /-!
-Check that the convenience import exposes declarations across the public library.
+Check the root API and reject implicit imports of the historical implementation.
 -/
 
-#check TheoLib.scripture_affirmed_is_true
-#check TheoLib.all_persons_distinct
+#check TheoLib.Ontology
+#check TheoLib.TemporalModel
+#check TheoLib.StateModel
+#check TheoLib.ScriptureModel
+#check TheoLib.ScriptureTruthfulness
+#check TheoLib.TrinityContext
+#check TheoLib.ChristologyContext
+#check TheoLib.affirmed_claim_holds
+
+/-- error: Unknown identifier `TheoLib.God` -/
+#guard_msgs in
+#check TheoLib.God
+
+/-- error: Unknown identifier `TheoLib.Person` -/
+#guard_msgs in
+#check TheoLib.Person
+
+/-- error: Unknown identifier `TheoLib.Time` -/
+#guard_msgs in
+#check TheoLib.Time
+
+/-- error: Unknown identifier `TheoLib.HumanNature` -/
+#guard_msgs in
+#check TheoLib.HumanNature
+
+/-- error: Unknown identifier `TheoLib.HypostaticUnion` -/
+#guard_msgs in
+#check TheoLib.HypostaticUnion
+
+/-- error: Unknown identifier `TheoLib.ScriptureAffirms` -/
+#guard_msgs in
+#check TheoLib.ScriptureAffirms
+
+/-- error: Unknown identifier `TheoLib.TheologicallyTrue` -/
+#guard_msgs in
+#check TheoLib.TheologicallyTrue
+
+/-- error: Unknown identifier `TheoLib.DivinePerson` -/
+#guard_msgs in
+#check TheoLib.DivinePerson
+
+/-- error: Unknown identifier `TheoLib.ForensicStatus` -/
+#guard_msgs in
 #check TheoLib.ForensicStatus
+
+/-- error: Unknown identifier `TheoLib.scripture_affirmed_is_true` -/
+#guard_msgs in
+#check TheoLib.scripture_affirmed_is_true
+
+/-- error: Unknown identifier `TheoLib.exactly_three_persons` -/
+#guard_msgs in
+#check TheoLib.exactly_three_persons
+
+/-- error: Unknown identifier `TheoLib.double_imputation` -/
+#guard_msgs in
+#check TheoLib.double_imputation
+
+/-- error: Unknown identifier `TheoLib.Legacy.Person` -/
+#guard_msgs in
+#check TheoLib.Legacy.Person

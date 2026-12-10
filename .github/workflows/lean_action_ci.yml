@@ -21,7 +21,21 @@ jobs:
           build: true
           build-args: "--wfail TheoLib theolib"
           use-mathlib-cache: false
-      - name: Check public convenience import
+      - name: Check public root import
         run: lake env lean -DwarningAsError=true tests/PublicImports.lean
+      - name: Check convenience import
+        run: lake env lean -DwarningAsError=true tests/BasicImports.lean
+      - name: Check explicit legacy import
+        run: lake env lean -DwarningAsError=true tests/LegacyImports.lean
+      - name: Check demonstration proofs
+        run: lake env lean -DwarningAsError=true tests/DemoImports.lean
+      - name: Check core models
+        run: lake env lean -DwarningAsError=true tests/CoreModels.lean
+      - name: Check temporal models
+        run: lake env lean -DwarningAsError=true tests/TemporalModels.lean
+      - name: Check scripture models
+        run: lake env lean -DwarningAsError=true tests/ScriptureModels.lean
+      - name: Check named contexts
+        run: lake env lean -DwarningAsError=true tests/ContextModels.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

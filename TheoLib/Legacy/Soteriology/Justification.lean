@@ -1,7 +1,10 @@
-import TheoLib.Christology.Atonement
+import TheoLib.Legacy.Christology.Atonement
 
 /-!
-# TheoLib.Soteriology.Justification
+# TheoLib.Legacy.Soteriology.Justification
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 Justification: the forensic declaration by which God pronounces the guilty sinner
 righteous in His sight, on the basis of Christ's righteousness imputed through faith.
@@ -18,7 +21,7 @@ Imputation of Christ's righteousness → positive righteousness credited
 Faith as instrument → sinner receives this righteousness
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Key Types for Soteriology -/
 
@@ -64,4 +67,4 @@ theorem salvation_not_by_works : True := justification_by_faith_alone
 theorem double_imputation : True := by
   exact imputation_of_christs_righteousness
 
-end TheoLib
+end TheoLib.Legacy

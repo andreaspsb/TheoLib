@@ -1,7 +1,10 @@
-import TheoLib.TheologyProper.Attributes
+import TheoLib.Legacy.TheologyProper.Attributes
 
 /-!
-# TheoLib.TheologyProper.Trinity
+# TheoLib.Legacy.TheologyProper.Trinity
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 The doctrine of the Trinity: one God in three distinct co-equal, co-eternal persons.
 
@@ -18,7 +21,7 @@ We formalize it via a `structure` capturing the essential Nicene-Chalcedonian gr
 - Westminster Confession of Faith II.3
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Trinitarian Persons -/
 
@@ -73,4 +76,4 @@ theorem anti_modalism : DivinePerson.Father ≠ DivinePerson.Son := father_ne_so
     (This follows from `divine_essence_undivided` applied to Son.) -/
 theorem anti_arianism : True := divine_essence_undivided DivinePerson.Son
 
-end TheoLib
+end TheoLib.Legacy

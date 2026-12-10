@@ -14,69 +14,67 @@ TheoLib tem como objetivo formalizar uma base comum às tradições protestantes
 
 A primeira etapa do plano, **definir a identidade e os limites**, foi concluída e aprovada pelo usuário em 10/12/2026. Os [fundamentos](docs/fundamentos.md) e a [matriz confessional inicial](docs/matriz-confessional.md) registram as seis famílias, as fontes, o recorte pentecostal trinitário, o critério de inclusão, as cinco formulações iniciais e as seis regras editoriais aprovados. A [revisão documental](docs/revisao-nucleo-comum.md) apresenta os limites das formulações; sua modelagem formal ainda não foi implementada. A [conferência direta da fonte nacional pentecostal](docs/conferencia-fonte-pentecostal.md) também foi concluída.
 
-A formalização atual é inicial: muitos axiomas e teoremas usam `True` como placeholder. Suas provas não devem ser interpretadas como demonstrações substantivas das doutrinas indicadas apenas pelos nomes e comentários.
+A API atual fornece vocabulário e consequências condicionais sobre modelos explícitos. Os módulos antigos, com axiomas globais e placeholders doutrinários, estão preservados em `TheoLib.Legacy` para revisão posterior.
+
+O [desenho do novo núcleo](docs/nucleo-conceitual.md) foi aprovado. Ele inclui ontologia de pessoas e naturezas, tempo e estados, afirmações escriturísticas interpretadas e contextos com nomes. `import TheoLib`, `import TheoLib.Basic` e `import TheoLib.Core` expõem esse núcleo sem importar o legado. A [migração da API](docs/migracao-api.md) documenta as mudanças de caminhos, nomes e significado.
 
 A estrutura segue três camadas:
 
 1. **Tipos e relações** — representação formal das entidades e dos conceitos teológicos
 2. **Premissas** — afirmações assumidas, com interpretação, fonte e escopo confessional explícitos
-3. **Teoremas** — doutrinas derivadas (`theorem`) verificadas pelo kernel do Lean
+3. **Teoremas** — consequências das premissas fornecidas, verificadas pelo kernel do Lean
 
 ## Estrutura de Módulos
 
 ```
 TheoLib/
-├── Basic.lean              -- Importação de conveniência que reexporta TheoLib
-├── Prolegomena/
-│   ├── Types.lean          -- Tipos primitivos: God, Person, Time, ScriptureAffirms
-│   └── Scripture.lean      -- Sola Scriptura: autoridade, suficiência, consistência
-├── TheologyProper/
-│   ├── Attributes.lean     -- Atributos divinos: onisciência, santidade, imutabilidade, eternidade
-│   └── Trinity.lean        -- Trindade: DivinePerson (Father | Son | Spirit), theoremas de distinção
-├── Anthropology/
-│   ├── ImageDei.lean       -- Imago Dei: dignidade inalienável, igualdade entre pessoas
-│   └── Hamartiology.lean   -- Doutrina do pecado: universalidade, pecado original, depravação total
-├── Christology/
-│   ├── Incarnation.lean    -- União Hipostática: HumanNature, HypostaticUnion, Calcedônia
-│   └── Atonement.lean      -- Expiação: substituição penal, propiciação, ressurreição
-└── Soteriology/
-    └── Justification.lean  -- Justificação: ForensicStatus, sola fide, dupla imputação
+├── Basic.lean              -- Reexporta a API atual
+├── Core.lean               -- Agrega o núcleo
+├── Core/
+│   ├── Ontology.lean       -- Pessoas, naturezas e relações
+│   ├── Temporal.lean       -- Momentos, existência e estados
+│   ├── Scripture.lean      -- Afirmação, interpretação e premissa de veracidade
+│   └── Contexts.lean       -- Designadores e premissas de distinção e exaustividade
+├── Legacy.lean             -- Entrada histórica, com importação explícita
+└── Legacy/                 -- Nove módulos anteriores em TheoLib.Legacy
+    ├── Prolegomena/
+    ├── TheologyProper/
+    ├── Anthropology/
+    ├── Christology/
+    └── Soteriology/
 ```
 
 ## Exemplos de Código
 
-### Trindade — distinção de pessoas provada por `decide`
+### Uma pessoa possui uma natureza classificada como divina
 
 ```lean
-inductive DivinePerson : Type
-  | Father : DivinePerson
-  | Son    : DivinePerson
-  | Spirit : DivinePerson
-  deriving DecidableEq, Repr
+import TheoLib
 
-theorem father_ne_son : DivinePerson.Father ≠ DivinePerson.Son := by decide
-theorem anti_modalism : DivinePerson.Father ≠ DivinePerson.Son := father_ne_son
-theorem exactly_three_persons :
-    [DivinePerson.Father, DivinePerson.Son, DivinePerson.Spirit].length = 3 := by rfl
+example (O : TheoLib.Ontology) (p : O.Person) (n : O.Nature)
+    (hRelation : O.hasNature p n) (hClassification : O.isDivineNature n) :
+    O.IsDivinePerson p :=
+  ⟨n, hRelation, hClassification⟩
 ```
 
-### Justificação — status forense verificado mecanicamente
+### Aplicar uma premissa explícita a uma afirmação interpretada
 
 ```lean
-inductive ForensicStatus
-  | Condemned : ForensicStatus
-  | Justified  : ForensicStatus
-  deriving DecidableEq
+import TheoLib
 
-theorem justified_ne_condemned : ForensicStatus.Justified ≠ ForensicStatus.Condemned := by decide
+example (S : TheoLib.ScriptureModel) (h : TheoLib.ScriptureTruthfulness S)
+    (c : S.Claim) (hc : S.affirmed c) : S.meaning c :=
+  TheoLib.affirmed_claim_holds S h c hc
 ```
 
-### Axioma bíblico (Sola Scriptura)
+Esse resultado aplica a hipótese fornecida. Ele não demonstra inspiração, veracidade bíblica ou fidelidade da interpretação formal.
+
+### Consultar material histórico
 
 ```lean
-/-- Scripture, as the Word of God, carries divine authority in all that it affirms.
-    (2 Tim 3:16-17; 2 Pet 1:20-21) -/
-axiom scripture_authority : ∀ (p : Prop), ScriptureAffirms p → TheologicallyTrue p
+import TheoLib.Legacy
+
+#check TheoLib.Legacy.scripture_affirmed_is_true
 ```
 
 ## Dependências
@@ -122,23 +120,32 @@ if [ ! -e .lake ] && [ ! -L .lake ]; then
 fi
 ```
 
-Para validar a biblioteca, todos os seus módulos públicos e o demonstrador:
+Para validar a biblioteca, incluindo os módulos legados, as importações e o demonstrador:
 
 ```bash
 # Use the revisions recorded in lake-manifest.json
 export MATHLIB_NO_CACHE_ON_UPDATE=1
 lake build --wfail TheoLib theolib
 lake env lean -DwarningAsError=true tests/PublicImports.lean
+lake env lean -DwarningAsError=true tests/BasicImports.lean
+lake env lean -DwarningAsError=true tests/LegacyImports.lean
+lake env lean -DwarningAsError=true tests/DemoImports.lean
+lake env lean -DwarningAsError=true tests/CoreModels.lean
+lake env lean -DwarningAsError=true tests/TemporalModels.lean
+lake env lean -DwarningAsError=true tests/ScriptureModels.lean
+lake env lean -DwarningAsError=true tests/ContextModels.lean
 ./.lake/build/bin/theolib
 ```
 
-O elan seleciona a versão registrada em `lean-toolchain`; não é necessário configurar uma versão global. `lake build` sozinho mantém a biblioteca como alvo padrão. `lake build --wfail TheoLib` valida apenas a biblioteca, incluindo a raiz e todos os módulos sob `TheoLib`, conforme o glob configurado no Lake. `import TheoLib.Basic` é uma alternativa de conveniência a `import TheoLib`.
+O elan seleciona a versão registrada em `lean-toolchain`; não é necessário configurar uma versão global. `lake build` sozinho mantém a biblioteca como alvo padrão. `lake build --wfail TheoLib` valida apenas a biblioteca, incluindo a raiz, o núcleo e os módulos legados, conforme o glob configurado no Lake. Compilar o legado não o importa na API principal. `import TheoLib.Basic` é uma alternativa de conveniência a `import TheoLib`.
 
 Use `lake update` ao atualizar dependências intencionalmente e versione o `lake-manifest.json` resultante. Lean e Mathlib devem permanecer compatíveis: confira o `lean-toolchain` da tag da Mathlib antes de trocar suas versões.
 
 Neste checkout, `.lake` é uma ligação simbólica, usada pelo WSL, para um cache dedicado em `~/.cache/theolib-wsl/` no sistema de arquivos Linux. Os fontes continuam na pasta original do Windows; apenas dependências e artefatos de build ficam no Linux, para evitar a lentidão de muitos arquivos pequenos em `/mnt/c`. O cache Windows anterior foi preservado localmente em `.lake-windows-v4.29.1`, ignorado pelo Git. Execute os builds deste checkout pelo WSL.
 
-A [estabilização técnica](docs/base-tecnica.md) verificou uma reconstrução do pacote, a importação pública e a execução do demonstrador, sem avisos. Para repetir uma reconstrução dos artefatos do próprio projeto, execute `lake clean TheoLib` antes dos comandos de validação. Os mesmos comandos passaram em Ubuntu na [execução nº 4 da CI no GitHub](https://github.com/andreaspsb/TheoLib/actions/runs/48608285268), concluindo a segunda etapa.
+A [estabilização técnica](docs/base-tecnica.md) registra a validação da etapa 2, anterior à migração, inclusive a [execução nº 4 da CI no GitHub](https://github.com/andreaspsb/TheoLib/actions/runs/48608285268). Os comandos e testes atuais estão registrados na [migração](docs/migracao-api.md). Para reconstruir os artefatos do próprio pacote, execute `lake clean TheoLib` antes dos comandos de validação; as dependências são preservadas.
+
+O demonstrador usa a entrada pública e apresenta um modelo artificial com duas pessoas distintas e uma afirmação sintética, cuja premissa de veracidade é construída explicitamente. Suas provas são auditadas em `tests/DemoImports.lean`; sua execução não anuncia doutrinas ainda não formalizadas como demonstradas.
 
 O cache completo da Mathlib não é necessário aos fontes atuais. Quando o projeto passar a importar seus módulos, reavalie o uso de `lake exe cache get` e a configuração de cache na CI. A atualização anterior para 4.36.0 também verificou um exemplo isolado com `Mathlib.Logic.OpClass`; isso não equivale a compilar toda a Mathlib.
 
@@ -157,7 +164,7 @@ Consulte os [fundamentos](docs/fundamentos.md), a [matriz de convergências e di
 - [ ] `Eschatology` — ressurreição, julgamento, vida eterna
 - [ ] `Ecclesiology` — doutrina da Igreja, sacramentos
 - [ ] `Pneumatology` — doutrina do Espírito Santo
-- [ ] Substituir axiomas-placeholder (`True`) por proposições ricas com tipos expressivos
+- [ ] Substituir os módulos legados por formalizações substantivas, com fontes e premissas explícitas
 - [ ] Integrar com Mathlib `Order`, `Set`, `Logic` para modelagem mais sofisticada
 
 ## Licença

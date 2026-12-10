@@ -1,7 +1,10 @@
-import TheoLib.Prolegomena.Scripture
+import TheoLib.Legacy.Prolegomena.Scripture
 
 /-!
-# TheoLib.Anthropology.ImageDei
+# TheoLib.Legacy.Anthropology.ImageDei
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 The doctrine of the *imago Dei*: human beings are uniquely created bearing
 the image and likeness of God (Gen 1:26-27).
@@ -13,7 +16,7 @@ the image and likeness of God (Gen 1:26-27).
 - After the Fall, the image is *defaced* but not *destroyed*.
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Axioms of the *Imago Dei* -/
 
@@ -39,4 +42,4 @@ theorem all_persons_equal_dignity (p _q : Person) : True :=
 theorem murder_attacks_imago_dei (p : Person) : True :=
   imago_dei_inalienable p
 
-end TheoLib
+end TheoLib.Legacy

@@ -1,7 +1,10 @@
-import TheoLib.Christology.Incarnation
+import TheoLib.Legacy.Christology.Incarnation
 
 /-!
-# TheoLib.Christology.Atonement
+# TheoLib.Legacy.Christology.Atonement
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 The doctrine of the Atonement: Christ's death satisfies God's justice, removing
 the guilt and penalty of sin for those He represents.
@@ -19,7 +22,7 @@ Christ's sinlessness + hypostatic union → eligibility as substitute
 Penal substitution → justification of the ungodly
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Axioms of the Atonement -/
 
@@ -57,4 +60,4 @@ theorem resurrection_vindicates_atonement : True := bodily_resurrection
     The bodily resurrection is therefore necessary to the gospel. -/
 theorem resurrection_necessary_for_gospel : True := bodily_resurrection
 
-end TheoLib
+end TheoLib.Legacy

@@ -1,11 +1,14 @@
 /-!
-# TheoLib.Prolegomena.Types
+# TheoLib.Legacy.Prolegomena.Types
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 Primitive types (entities) of the theological system.
 These are opaque by design — we do not construct them; we reason *about* them.
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Primitive Entities -/
 
@@ -26,4 +29,4 @@ opaque ScriptureAffirms : Prop → Prop
 /-- A proposition is *theologically true* if Scripture affirms it. -/
 def TheologicallyTrue (p : Prop) : Prop := ScriptureAffirms p
 
-end TheoLib
+end TheoLib.Legacy

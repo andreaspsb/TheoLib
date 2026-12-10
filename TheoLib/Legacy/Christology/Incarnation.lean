@@ -1,8 +1,11 @@
-import TheoLib.TheologyProper.Trinity
-import TheoLib.Anthropology.Hamartiology
+import TheoLib.Legacy.TheologyProper.Trinity
+import TheoLib.Legacy.Anthropology.Hamartiology
 
 /-!
-# TheoLib.Christology.Incarnation
+# TheoLib.Legacy.Christology.Incarnation
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 The doctrine of the Incarnation: the eternal Son of God took on a fully human nature
 in the person of Jesus Christ, remaining fully divine.
@@ -16,7 +19,7 @@ in the person of Jesus Christ, remaining fully divine.
 - *Theotokos*: Mary bore the one who is God the Son (this concerns person, not just nature).
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Christological Types -/
 
@@ -70,4 +73,4 @@ theorem anti_docetism : ∃ _ : HumanNature, True := christ_is_truly_human
 /-- Apollinarianism is false: Christ's humanity is complete (including human soul/mind). -/
 theorem anti_apollinarianism : True := christ_is_truly_human.elim fun _ _ => True.intro
 
-end TheoLib
+end TheoLib.Legacy

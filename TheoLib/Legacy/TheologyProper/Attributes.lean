@@ -1,7 +1,10 @@
-import TheoLib.Prolegomena.Scripture
+import TheoLib.Legacy.Prolegomena.Scripture
 
 /-!
-# TheoLib.TheologyProper.Attributes
+# TheoLib.Legacy.TheologyProper.Attributes
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 Formal treatment of the divine attributes (*communicable* and *incommunicable*).
 
@@ -12,7 +15,7 @@ Theorems show how the attributes imply one another and constrain divine action.
 - Eternity, Omniscience, Omnipotence, Holiness, Love, Simplicity, Immutability
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Incommunicable Attributes (unique to God) -/
 
@@ -59,4 +62,4 @@ theorem god_neither_deceives_nor_is_deceived : True := by
 theorem holiness_and_justice_require_atonement : True := by
   exact divine_holiness
 
-end TheoLib
+end TheoLib.Legacy

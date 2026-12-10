@@ -1,7 +1,10 @@
-import TheoLib.Prolegomena.Types
+import TheoLib.Legacy.Prolegomena.Types
 
 /-!
-# TheoLib.Prolegomena.Scripture
+# TheoLib.Legacy.Prolegomena.Scripture
+
+Historical implementation with placeholders and known modeling limitations.
+Preserved for reference; not part of the current core API.
 
 The formal epistemological foundation of TheoLib.
 
@@ -16,7 +19,7 @@ as the starting point, exactly as Euclid's postulates are received in geometry.
 - `scripture_clarity` — Scripture's essential teaching is perspicuous.
 -/
 
-namespace TheoLib
+namespace TheoLib.Legacy
 
 /-! ## Axioms of Scripture -/
 
@@ -52,4 +55,4 @@ theorem scripture_affirmed_conjunction (p q : Prop)
     (hp : ScriptureAffirms p) (hq : ScriptureAffirms q) : p ∧ q :=
   ⟨god_cannot_lie p hp, god_cannot_lie q hq⟩
 
-end TheoLib
+end TheoLib.Legacy

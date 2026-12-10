@@ -4,7 +4,9 @@ Verificação local: 10 de dezembro de 2026.
 
 A segunda etapa estabilizou os alvos existentes no Ubuntu/WSL 2, com Lean e Mathlib fixados em `v4.36.0`. A biblioteca, sua importação de conveniência e o executável passaram nas verificações locais, incluindo uma reconstrução dos artefatos do pacote. O workflow executou os mesmos comandos com sucesso no GitHub em 10/12/2026, no commit `984176d908b0b68975136609fb2ed67d75b30962`.
 
-## Alvos mantidos
+**Este documento preserva o registro da etapa 2.** A etapa 3 posteriormente migrou a API e a demonstração, acrescentou testes e isolou os módulos antigos em `TheoLib.Legacy`. Para os comandos e resultados atuais, consulte o [README](../README.md) e a [migração da API](migracao-api.md). A CI citada acima não é uma validação da migração posterior.
+
+## Alvos mantidos na etapa 2
 
 | Alvo ou arquivo | Papel | Validação |
 |---|---|---|
@@ -26,7 +28,7 @@ O build agora falha diante de avisos (`--wfail`); a verificação de importaçã
 
 A execução do demonstrador verifica que o programa funciona. Suas mensagens não são evidência de que os placeholders atuais representam provas substantivas das doutrinas anunciadas. A modelagem teológica permanece sujeita aos [fundamentos](fundamentos.md).
 
-## Verificação local realizada
+## Verificação local realizada na etapa 2
 
 No terminal Ubuntu/WSL, a partir da raiz do checkout:
 
@@ -53,7 +55,7 @@ A falha nativa anterior foi associada a bloqueios de DLLs sem assinatura pelo Sm
 
 ## Integração contínua
 
-O workflow em `.github/workflows/lean_action_ci.yml` mantém execução em push, pull request e disparo manual. Ele configura explicitamente:
+O workflow em `.github/workflows/lean_action_ci.yml` mantém execução em push, pull request e disparo manual. Na etapa 2, configurava explicitamente:
 
 1. Build da biblioteca completa e do executável, com avisos tratados como erro.
 2. Verificação de importação de `TheoLib.Basic`.
@@ -67,6 +69,6 @@ Os comandos passaram localmente e na [execução nº 4 da Lean Action CI](https:
 
 Lean é fixado em `lean-toolchain`; a tag da Mathlib fica em `lakefile.toml` e suas revisões transitivas, em `lake-manifest.json`. Uma atualização deverá conferir a compatibilidade com a tag da Mathlib, regenerar o manifesto intencionalmente e executar as verificações acima antes de ser considerada validada.
 
-A próxima etapa do plano tratará dos tipos fundamentais e das relações teológicas, incluindo as limitações atuais de `Person`, `Time`, `HumanNature` e dos placeholders.
+A reconstrução posterior dos tipos fundamentais e a separação dos placeholders estão registradas no [desenho do núcleo](nucleo-conceitual.md) e na [migração da API](migracao-api.md).
 
 [CI]: https://github.com/leanprover/lean-action/tree/v1
