@@ -127,6 +127,8 @@ if [ ! -e .lake ] && [ ! -L .lake ]; then
 fi
 ```
 
+A CI automática em push e pull request executa quando mudam arquivos Lean, arquivos em `tests/`, configuração ou manifesto do Lake, `lean-toolchain` ou o próprio workflow. Alterações apenas no README e em `docs/` não disparam o build. O disparo manual continua disponível.
+
 Para validar a biblioteca, incluindo os módulos legados, as importações e o demonstrador:
 
 ```bash
