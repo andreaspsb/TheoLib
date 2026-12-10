@@ -18,6 +18,14 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Prolegomena.scripture_truthfulness_of_divine_affirmations
 #check TheoLib.Prolegomena.scriptural_claim_holds
 #check TheoLib.Prolegomena.incompatible_scriptural_claims_not_both_affirmed
+#check TheoLib.Prolegomena.TeachingContext
+#check TheoLib.Prolegomena.TeachingNorm
+#check TheoLib.Prolegomena.ScriptureNormativeAuthority
+#check TheoLib.Prolegomena.ConformsToTeachingNorm
+#check TheoLib.Prolegomena.endorsement_required_of_scriptural_expression
+#check TheoLib.Prolegomena.endorsement_forbidden_of_scriptural_denial
+#check TheoLib.Prolegomena.endorsed_of_scriptural_expression_of_conformity
+#check TheoLib.Prolegomena.not_endorsed_of_scriptural_denial_of_conformity
 #check TheoLib.Profiles.BaptismContext
 #check TheoLib.Profiles.Westminster.BaptismRecipients
 #check TheoLib.Profiles.Bfm2000.BaptismRecipients

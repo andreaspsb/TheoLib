@@ -55,5 +55,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
       - name: Check confessional profiles
         run: lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
+      - name: Check C1 normative authority
+        run: lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

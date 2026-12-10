@@ -140,7 +140,7 @@ Os testes de importação foram separados por entrada: raiz, conveniência, lega
 
 **Validação local:** após `lake clean TheoLib`, passaram o build completo de 46 tarefas, os oito arquivos de testes e a execução do novo demonstrador, sem avisos. A limpeza dos artefatos do pacote impediu que arquivos compilados nos caminhos antigos mascarassem falhas. O teste da raiz havia falhado antes da migração por falta de exposição do núcleo e presença dos nomes antigos; passou após a troca da entrada.
 
-**Validação remota e encerramento:** a [execução nº 6 da Lean Action CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323), no commit `11aa96b9a055fa249a32e1e12719505b53e1e165`, concluiu com sucesso o build, os oito arquivos de testes e o demonstrador. Com a validação local anterior e essa conferência, a etapa 3 está concluída. A substituição substantiva dos módulos legados pertence à etapa 6, e o piloto teológico de Prolegômenos permanece na etapa 4.
+**Validação remota e encerramento:** a [execução nº 6 da Lean Action CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323), no commit `11aa96b9a055fa249a32e1e12719505b53e1e165`, concluiu com sucesso o build, os oito arquivos de testes e o demonstrador. Com a validação local anterior e essa conferência, a etapa 3 está concluída. O desenvolvimento dos conteúdos teológicos nos módulos atuais pertence à etapa 6, usando o legado como referência histórica; o piloto teológico de Prolegômenos pertence à etapa 4.
 
 ## Objetivo e fronteira da entrega
 
@@ -148,7 +148,7 @@ Construir uma linguagem formal pequena para representar indivíduos, suas relaç
 
 O núcleo precisa permitir pessoas distintas, uma pessoa relacionada a naturezas distintas e estados diferentes em momentos diferentes. Também precisa permitir modelos que não satisfaçam uma premissa teológica: isso possibilita verificar se uma conclusão foi introduzida indevidamente pela própria definição.
 
-Nesta etapa serão implementados vocabulário, consequências estruturais pequenas e modelos de controle. A fundamentação teológica das pontes entre autoria divina, veracidade e afirmação escriturística pertence ao piloto da etapa 4. A substituição substantiva de todos os placeholders doutrinários permanece na etapa 6.
+Nesta etapa serão implementados vocabulário, consequências estruturais pequenas e modelos de controle. A fundamentação teológica das pontes entre autoria divina, veracidade e afirmação escriturística pertence ao piloto da etapa 4. O desenvolvimento substantivo dos demais conteúdos selecionados para os módulos atuais permanece na etapa 6, com o legado como referência histórica.
 
 ## Decisão arquitetural e alternativas
 
@@ -284,7 +284,7 @@ Esta será uma mudança de API documentada. Não há compromisso de preservar no
 4. Atualizar `Main.lean`, exemplos do README e `tests/PublicImports.lean` para demonstrar o núcleo real. A demonstração deverá identificar controles estruturais e resultados condicionais, sem anunciar doutrinas ainda não formalizadas como provadas.
 5. Incluir os controles na CI, documentar a quebra de API e registrar o resultado dos comandos de validação. A configuração que compila todos os módulos deverá continuar cobrindo também o legado enquanto ele existir.
 
-O histórico Git preservará a implementação anterior. Não criar uma segunda cópia do repositório nem uma camada de compatibilidade que esconda o contexto assumido. Na etapa 6, cada módulo legado será substituído por conteúdo substantivo ou retirado com justificativa.
+O histórico Git preservará a implementação anterior. Não criar uma segunda cópia do repositório nem uma camada de compatibilidade que esconda o contexto assumido. Na etapa 6, o legado servirá de inventário para desenvolver o conteúdo selecionado nos módulos atuais. Sua preservação ou eventual remoção não exige reimplementar ou corrigir cada arquivo histórico.
 
 ## 6. Controles de aceitação
 

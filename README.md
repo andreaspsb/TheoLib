@@ -12,7 +12,7 @@
 
 TheoLib tem como objetivo formalizar uma base comum às tradições protestantes, com diferenças confessionais explicitadas, usando teoria de tipos dependentes e prova interativa. A comparação inicial incluirá as famílias luterana, reformada/presbiteriana, anglicana, batista, wesleyana/metodista e pentecostal, a partir de documentos identificados.
 
-A primeira etapa do plano, **definir a identidade e os limites**, foi concluída e aprovada pelo usuário em 10/12/2026. Os [fundamentos](docs/fundamentos.md) e a [matriz confessional inicial](docs/matriz-confessional.md) registram as seis famílias, as fontes, o recorte pentecostal trinitário, o critério de inclusão, as cinco formulações iniciais e as seis regras editoriais aprovados. A [revisão documental](docs/revisao-nucleo-comum.md) apresenta os limites das formulações; sua modelagem formal ainda não foi implementada. A [conferência direta da fonte nacional pentecostal](docs/conferencia-fonte-pentecostal.md) também foi concluída.
+A primeira etapa do plano, **definir a identidade e os limites**, foi concluída e aprovada pelo usuário em 10/12/2026. Os [fundamentos](docs/fundamentos.md) e a [matriz confessional inicial](docs/matriz-confessional.md) registram as seis famílias, as fontes, o recorte pentecostal trinitário, o critério de inclusão, as cinco formulações iniciais e as seis regras editoriais aprovados. A [revisão documental](docs/revisao-nucleo-comum.md) apresenta os limites das formulações; sua implementação avança por recortes aprovados, como o primeiro recorte normativo de C1 descrito abaixo. A [conferência direta da fonte nacional pentecostal](docs/conferencia-fonte-pentecostal.md) também foi concluída.
 
 A API atual fornece vocabulário e consequências condicionais sobre modelos explícitos. Os módulos antigos, com axiomas globais e placeholders doutrinários, estão preservados em `TheoLib.Legacy` para revisão posterior.
 
@@ -23,6 +23,8 @@ A terceira etapa, reconstruir o núcleo conceitual, foi concluída em 10/12/2026
 A etapa 4 foi concluída em 10/12/2026, com o [piloto de Prolegômenos](docs/piloto-prolegomenos.md) validado no WSL e na [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745). O piloto separa atribuição divina e veracidade em duas premissas explícitas. As [fichas dos resultados públicos](docs/prolegomenos-resultados.md) registram fontes, interpretação, escopo, hipóteses e limites. A classificação confessional das premissas permanece em investigação; sua aprovação para uso condicional não as incorpora ao núcleo comum.
 
 A etapa 5 implementa o [contrato restrito aprovado dos perfis Westminster e BFM 2000](docs/perfis-confessionais.md), sobre destinatários do batismo. As [fichas dos resultados](docs/perfis-confessionais-resultados.md) documentam os critérios separados, a comparação condicional e seus limites. O novo módulo pode ser importado por `TheoLib.Profiles`; seu uso não seleciona uma confissão global.
+
+A etapa 6 desenvolve conteúdo teológico nos módulos atuais, usando o legado como referência histórica. A [revisão de Escritura e fundamentos](docs/revisao-escritura-fundamentos.md) registra o que já foi atendido e o que ainda falta formular. O primeiro recorte de [autoridade normativa de C1](docs/contrato-autoridade-normativa.md) foi aprovado e implementado, com quatro consequências condicionais e quinze controles. As [fichas dos resultados](docs/autoridade-normativa-resultados.md) distinguem interpretação, norma, conformidade e verdade. Passaram localmente o build de 70 tarefas, os onze arquivos de testes e a demonstração no WSL, sem avisos. A etapa 6 permanece em andamento; o GitHub não foi consultado.
 
 A estrutura segue três camadas:
 
@@ -35,9 +37,10 @@ A estrutura segue três camadas:
 ```
 TheoLib/
 ├── Basic.lean              -- Reexporta a API atual
-├── Prolegomena.lean        -- Agrega o piloto de referência
+├── Prolegomena.lean        -- Agrega veracidade e autoridade normativa
 ├── Prolegomena/
-│   └── Scripture.lean      -- Atribuição divina, veracidade e consequências condicionais
+│   ├── Scripture.lean      -- Atribuição divina, veracidade e consequências condicionais
+│   └── Authority.lean      -- Norma, vínculos interpretativos e conformidade explícita
 ├── Profiles.lean           -- Agrega os contratos confessionais parciais
 ├── Profiles/
 │   ├── Baptism.lean        -- Fatos fornecidos independentemente dos critérios
@@ -153,6 +156,7 @@ lake env lean -DwarningAsError=true tests/ScriptureModels.lean
 lake env lean -DwarningAsError=true tests/ContextModels.lean
 lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
 lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
+lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
 ./.lake/build/bin/theolib
 ```
 
@@ -183,7 +187,7 @@ Consulte os [fundamentos](docs/fundamentos.md), a [matriz de convergências e di
 - [ ] `Eschatology` — ressurreição, julgamento, vida eterna
 - [ ] `Ecclesiology` — doutrina da Igreja, sacramentos
 - [ ] `Pneumatology` — doutrina do Espírito Santo
-- [ ] Substituir os módulos legados por formalizações substantivas, com fontes e premissas explícitas
+- [ ] Desenvolver conteúdo teológico substantivo nos módulos atuais, com fontes e premissas explícitas, usando o legado como referência histórica
 - [ ] Integrar com Mathlib `Order`, `Set`, `Logic` para modelagem mais sofisticada
 
 ## Licença

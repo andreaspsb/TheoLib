@@ -106,9 +106,15 @@ Premissas alternativas deverão permanecer separadas. Importar diferentes perfis
 
 **Critério de conclusão:** identificar quais conclusões são compartilhadas, específicas ou ainda não estabelecidas.
 
-## 6. Substituir os placeholders dos módulos existentes
+## 6. Desenvolver o conteúdo teológico dos módulos atuais
 
-Revisar os módulos em uma sequência inicial de dependências:
+**Estado em 10/12/2026: em andamento, com o primeiro recorte de C1 implementado e validado localmente.** O [inventário de Escritura e fundamentos](revisao-escritura-fundamentos.md) distingue necessidades já atendidas, temas ainda sem representação substantiva e nomes antigos que não precisam ser recriados. O [contrato aprovado de autoridade normativa](contrato-autoridade-normativa.md) separa vínculos interpretativos, exigência de acolhimento, proibição de endosso, conformidade efetiva e veracidade. As [fichas dos resultados](autoridade-normativa-resultados.md) documentam oito declarações públicas e seus limites. Passaram no WSL o build de 70 tarefas, os onze arquivos de testes e a demonstração; os quinze controles novos e quatro teoremas públicos passaram em dezenove asserções de ausência de axiomas. O workflow inclui o novo teste e conserva os filtros de caminhos. O GitHub não foi consultado. Suficiência, clareza, aplicações a passagens reais e as demais revisões permanecem pendentes; o legado não foi alterado.
+
+Usar o legado como referência histórica das intenções anteriores e selecionar o conteúdo teológico que merece desenvolvimento na biblioteca atual. As novas definições, premissas explícitas e provas serão implementadas nos módulos atuais, aproveitando o núcleo, Prolegômenos e os perfis já construídos.
+
+Não é necessário corrigir os placeholders dentro de `TheoLib.Legacy`, reproduzir todos os seus nomes ou estabelecer uma correspondência de um para um entre arquivos antigos e novos. O código legado poderá continuar preservado como histórico. Sua eventual remoção é uma decisão própria, separada do desenvolvimento das doutrinas atuais.
+
+Revisar os temas em uma sequência inicial de dependências:
 
 1. Escritura e fundamentos.
 2. Atributos divinos.
@@ -120,11 +126,11 @@ Revisar os módulos em uma sequência inicial de dependências:
 
 Essa ordem poderá mudar conforme as necessidades de modelagem.
 
-Cada afirmação atual será classificada como definição, premissa, consequência demonstrável ou conteúdo ainda não formalizado. Um resultado excessivamente forte deverá ser reformulado; o objetivo não é preservar todos os nomes existentes.
+Para cada tema selecionado, identificar o que já foi atendido e classificar o desenvolvimento necessário como definição, premissa, consequência demonstrável ou conteúdo ainda em investigação. Formular e fundamentar o conteúdo nas fontes, com o escopo confessional explícito. Nomes e enunciados antigos poderão ser reformulados ou abandonados quando não corresponderem ao conteúdo pretendido.
 
-**Entrega:** módulos atuais com conteúdo formal substantivo.
+**Entrega:** desenvolvimento progressivo de conteúdo formal substantivo nos módulos atuais, acompanhado de fontes, contratos, exemplos e provas, com as lacunas restantes identificadas.
 
-**Critério de conclusão:** ausência de placeholders doutrinários apresentados como resultados concluídos.
+**Critério de conclusão:** os conteúdos selecionados possuem definições e enunciados fiéis às formulações documentadas, premissas explícitas, provas verificadas quando aplicáveis e limites registrados. Placeholders históricos não são apresentados como resultados atuais nem sua edição serve como medida de progresso.
 
 ## 7. Ampliar a cobertura teológica
 
@@ -163,7 +169,7 @@ Antes de uma versão considerada estável, buscar revisão teológica e revisão
 
 Acompanhar:
 
-- Redução de placeholders doutrinários.
+- Cobertura substantiva dos temas selecionados nos módulos atuais, distinguindo hipóteses, resultados e lacunas. A quantidade de placeholders preservados no arquivo histórico não será uma medida de progresso.
 - Rastreabilidade das premissas.
 - Correspondência entre enunciados formais e comentários.
 - Cobertura da CI sobre os módulos e alvos mantidos.

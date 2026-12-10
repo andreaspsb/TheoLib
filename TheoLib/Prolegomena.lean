@@ -1,3 +1,4 @@
 import TheoLib.Prolegomena.Scripture
+import TheoLib.Prolegomena.Authority
 
-/-! Reference pilot with explicit divine-attribution and truthfulness premises. -/
+/-! Prolegomena with explicit truthfulness and normative-authority premises. -/

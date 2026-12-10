@@ -9,6 +9,8 @@ import TheoLib.Basic
 #check TheoLib.ChristologyContext
 #check TheoLib.Prolegomena.DivineAffirmationModel
 #check TheoLib.Prolegomena.scriptural_claim_holds
+#check TheoLib.Prolegomena.ScriptureNormativeAuthority
+#check TheoLib.Prolegomena.endorsed_of_scriptural_expression_of_conformity
 #check TheoLib.Profiles.BaptismContext
 #check TheoLib.Profiles.Comparison.admissibility_differs
 

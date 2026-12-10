@@ -1,0 +1,83 @@
+# Sexta etapa: revisão de Escritura e fundamentos
+
+Data: 10 de dezembro de 2026.
+
+**Estado:** inventário inicial concluído por inspeção do código e da documentação existentes. Após a revisão, o usuário aprovou o recorte operacional de C1, agora implementado e validado localmente; ver [contrato](contrato-autoridade-normativa.md) e [fichas](autoridade-normativa-resultados.md). A sexta etapa permanece em andamento.
+
+## Finalidade da revisão
+
+Identificar quais necessidades teológicas já são atendidas pela biblioteca atual e quais ainda merecem desenvolvimento. O legado serve como inventário histórico das intenções anteriores; seu conteúdo não obriga a manter nomes, repetir formulações ou corrigir o arquivo histórico.
+
+O desenvolvimento ocorrerá nos módulos atuais, apoiado no núcleo e nos perfis documentais. `TheoLib.Legacy` continua separado e pode conservar os placeholders como parte desse histórico. Uma eventual remoção do legado será uma decisão própria, não um requisito para desenvolver Escritura e fundamentos.
+
+Foram examinados os dois arquivos de [Prolegômenos legados](../TheoLib/Legacy/Prolegomena/Scripture.lean), os [tipos antigos](../TheoLib/Legacy/Prolegomena/Types.lean), os módulos atuais de [ontologia](../TheoLib/Core/Ontology.lean), [tempo](../TheoLib/Core/Temporal.lean), [afirmações interpretadas](../TheoLib/Core/Scripture.lean) e [Prolegômenos](../TheoLib/Prolegomena/Scripture.lean). A interpretação do conteúdo atual segue as [fichas do piloto](prolegomenos-resultados.md) e os [limites aprovados de C1](revisao-nucleo-comum.md#c1--autoridade-das-escrituras).
+
+## 1. O que a estrutura atual já atende
+
+| Item histórico em `TheoLib.Legacy.Prolegomena.Types` | Situação na biblioteca atual | Encaminhamento |
+|---|---|---|
+| `God : Type`, descrito como natureza divina | `Ontology` distingue pessoas, naturezas, classificações e relações. O núcleo não demonstra, por isso só, existência ou unicidade de Deus | Não restaurar o tipo antigo como solução. A ontologia e os atributos de Deus pertencem às respectivas revisões posteriores |
+| `Person`, estrutura vazia | `O.Person` é fornecido pelo modelo; os controles representam indivíduos distintos | Necessidade estrutural atendida. Imago Dei e uma antropologia completa não decorrem desse domínio |
+| `Time`, estrutura vazia | `TemporalModel` fornece momentos e existência temporal; `StateModel` permite estados variáveis | Necessidade estrutural atendida. Não equivale a formalizar eternidade ou imutabilidade divinas |
+| `ScriptureAffirms : Prop → Prop` | `ScriptureModel` separa identificadores, significado formal e atribuição à Escritura | Vocabulário atendido. A escolha e justificação de interpretações de passagens reais continuam sendo trabalho documental e de aplicação |
+| `TheologicallyTrue p := ScriptureAffirms p` | Significado e atribuição permanecem distintos; a passagem de uma afirmação a seu significado exige hipótese explícita | A antiga identificação foi abandonada. Restaurar esse sinônimo não é uma pendência teológica |
+
+A biblioteca atual oferece a linguagem e os mecanismos para formular posições teológicas. Esses recursos não representam, isoladamente, a formalização completa das doutrinas mencionadas nos comentários antigos.
+
+## 2. Revisão das sete declarações de Escritura no legado
+
+| Declaração histórica | O que seu enunciado efetivamente expressa | O que já existe ou ainda falta |
+|---|---|---|
+| `scripture_is_word_of_god : True` | Um placeholder que não representa autoria, texto ou revelação | O piloto trata autoria em sentido assertivo por uma premissa explícita. Uma doutrina mais ampla de inspiração, composição ou transmissão não está formalizada |
+| `god_cannot_lie : ∀ p, ScriptureAffirms p → p` | Assume diretamente a passagem de afirmação escriturística para verdade; não distingue os dois passos que seu nome sugere | O piloto separa `ScripturalAffirmationsAreDivine` e `DivineTruthfulness` e deriva `ScriptureTruthfulness`. Essa necessidade de raciocínio condicional está atendida; uma teoria completa do atributo divino não foi demonstrada |
+| `scripture_authority : ∀ p, ScriptureAffirms p → TheologicallyTrue p` | Pela definição antiga, equivale a passar de uma proposição a ela mesma | O primeiro recorte normativo de C1 está implementado em `Prolegomena.Authority`, com vínculos, escopo e conformidade explícitos. O piloto de veracidade permanece distinto |
+| `scripture_sufficiency` | Seu enunciado termina em `True`; não representa o que é necessário à salvação ou à fé e prática | Conteúdo ainda não formalizado nos módulos atuais. Requer distinguir alcance, domínio e fonte de cada formulação |
+| `scripture_consistency` | Assume a ausência de afirmações contraditórias, como axioma global no contexto antigo | O piloto já deriva que interpretações formalmente incompatíveis não podem ser ambas afirmadas sob A e B. A necessidade condicional está atendida; não se transporta o axioma antigo nem se alega consistência global da Bíblia real |
+| `scripture_affirmed_is_true` | Aplica a ponte que já havia sido assumida | `TheoLib.affirmed_claim_holds` e `TheoLib.Prolegomena.scriptural_claim_holds` oferecem aplicações condicionais com hipóteses documentadas. Não é necessário restaurar o nome antigo |
+| `scripture_affirmed_conjunction` | Reúne duas consequências da mesma hipótese de veracidade | A composição lógica está disponível: duas aplicações dos resultados atuais e o construtor de conjunção. Não há um resultado público específico com o mesmo nome; acrescentá-lo só se houver um uso que o justifique |
+
+O último item é uma eventual conveniência de API, não uma nova doutrina a fundamentar. Nomes antigos não serão usados como lista obrigatória de funções a recriar.
+
+## 3. Conteúdo anunciado apenas nos comentários
+
+- **Clareza/perspicuidade:** `scripture_clarity` aparece na apresentação de `Legacy.Prolegomena.Scripture`, mas não há uma declaração desse nome no arquivo. Também não há um contrato atual para clareza, leitores, assuntos ou condições de compreensão. O tema requer formulação e comparação documental próprias.
+- **Cânon de 66 livros:** é anunciado no comentário do módulo antigo; esse arquivo não define livros ou uma prova de cardinalidade do cânon. `S.Claim` também não fixa um catálogo de livros. A formulação de C1 aprovada não resolve automaticamente todos os estatutos de livros e usos litúrgicos.
+
+Esses anúncios não contam como formalizações anteriores que devam ser migradas. O primeiro passo é decidir seu alcance e utilidade para os módulos atuais.
+
+## 4. Pendências de desenvolvimento
+
+| Tema | Situação atual | Trabalho necessário antes de alegar sua formalização |
+|---|---|---|
+| Autoridade normativa — C1 | [Recorte operacional aprovado e implementado](contrato-autoridade-normativa.md), com quatro teoremas condicionais e quinze controles | Primeiro recorte validado localmente; aplicações a fontes reais e extensões exigem documentação própria. Veracidade e suficiência permanecem distintas |
+| Aplicação a uma passagem real | Há discussão documental de passagens e modelos artificiais verificados | Escolher um exemplo pequeno, documentar texto, tradução, contexto e interpretação, fornecer o significado e as hipóteses e limitar exatamente a conclusão |
+| Inspiração/autoria em extensão maior que o piloto | Ponte assertiva A disponível como hipótese condicional | Definir o conteúdo adicional desejado, suas fontes e sua relação com texto, autores humanos ou transmissão; introduzir estrutura somente quando o caso exigir |
+| Suficiência | Ainda sem representação substantiva | Distinguir suficiência para salvação de formulações mais amplas; definir o domínio do que é necessário e o escopo confessional adotado |
+| Clareza/perspicuidade | Ainda sem representação substantiva | Delimitar o que é compreensível, para quem, em quais assuntos e condições; conferir fontes e diferenças antes de formular premissas |
+| Cânon, passagens e identificação textual | `Claim` abstrato e referências documentais; sem catálogo formal de livros | Modelar apenas o necessário ao exemplo ou comparação escolhidos. A documentação de proveniência não exige, por si só, um processamento integral da Bíblia |
+| Inerrância | Não incorporada automaticamente ao núcleo; o piloto tem consequências condicionais sobre significados | Análise própria de formulação, interpretação, alcance e classificação confessional, caso o tema seja selecionado |
+
+Essas pendências não significam que as premissas do piloto devam virar axiomas globais. A aprovação de A e B foi para uso condicional; sua classificação confessional universal continua em investigação.
+
+## 5. Primeiro desenvolvimento recomendado
+
+**Começar pela autoridade normativa de C1.** É uma formulação já aprovada documentalmente e uma lacuna efetiva da biblioteca atual; não depende de reconstruir o arquivo histórico nem de acrescentar primeiro uma teoria completa de inspiração, cânon ou linguagem bíblica.
+
+O [contrato operacional](contrato-autoridade-normativa.md), elaborado após esta revisão, foi aprovado e implementado. Os pontos abaixo orientaram a especificação:
+
+1. Reutilizar a redação e as fontes de C1 já aprovadas, com seus limites.
+2. Fixar o sentido operacional de norma para fé e ensino, sem identificá-lo automaticamente a verdade de toda interpretação ou suficiência para todo assunto.
+3. Distinguir o conteúdo atribuído à Escritura das decisões ou afirmações de ensino que serão avaliadas no modelo.
+4. Explicitar a ponte interpretativa adotada e as hipóteses necessárias às consequências.
+5. Escolher um exemplo pequeno e controles que distingam seguir uma norma, atribuir uma proposição e provar seu significado.
+6. Distinguir a aprovação documental de C1 da aprovação adicional de seu recorte operacional formal.
+
+Suficiência e clareza ficam como temas próprios de desenvolvimento, não como campos adicionais preenchidos com `True`. A eventual conjunção de resultados permanece uma conveniência a avaliar conforme os exemplos precisarem dela.
+
+## 6. Resultado e limites desta revisão
+
+O inventário mostra três situações diferentes: necessidades estruturais já atendidas, conteúdo condicional já implementado e temas teológicos ainda sem representação substantiva. Também identifica nomes ou formas antigas que não precisam ser preservados.
+
+O inventário inicial foi documental e não alterou o legado ou a classificação confessional. O desenvolvimento posterior de C1 acrescentou código nos módulos atuais e controles sintéticos: passaram localmente o build de 70 tarefas, onze arquivos de testes e a demonstração, com avisos tratados como erros. Os detalhes e limites dessa validação estão nas [fichas de C1](autoridade-normativa-resultados.md). Os resultados anteriores permanecem registrados separadamente nas respectivas fichas.
+
+A revisão cobre apenas Escritura e fundamentos. Atributos divinos, Trindade, antropologia, encarnação, expiação e justificação terão inventários próprios conforme a sequência do plano. O GitHub não foi consultado.

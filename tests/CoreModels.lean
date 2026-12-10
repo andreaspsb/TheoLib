@@ -178,6 +178,10 @@ end TheoLib.Tests.CoreModels
 #guard_msgs in
 #check TheoLib.Prolegomena.DivineAffirmationModel
 
+/-- error: Unknown identifier `TheoLib.Prolegomena.TeachingContext` -/
+#guard_msgs in
+#check TheoLib.Prolegomena.TeachingContext
+
 /-- error: Unknown identifier `TheoLib.Profiles.BaptismContext` -/
 #guard_msgs in
 #check TheoLib.Profiles.BaptismContext

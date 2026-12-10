@@ -10,11 +10,13 @@ Data: 10 de dezembro de 2026. Migração autorizada pelo usuário como continua�
 
 **Continuação na etapa 5:** as duas entradas públicas agregam também `TheoLib.Profiles`, com os contratos parciais de Westminster e BFM 2000. Os fatos e critérios de admissibilidade são fornecidos separadamente; importar os módulos não fornece instâncias de suas premissas. `TheoLib.Core` permanece independente dos perfis, e o legado continua sob importação explícita. Ver [contrato](perfis-confessionais.md) e [fichas dos resultados](perfis-confessionais-resultados.md).
 
+**Continuação na etapa 6:** `TheoLib.Prolegomena.Authority` acrescenta o recorte operacional aprovado de C1, também reexportado por Prolegômenos e pelas duas entradas públicas. Autoridade normativa, vínculos interpretativos e conformidade são explícitos e independentes de veracidade. Não há recuperação do antigo significado tautológico de `scripture_authority`. O núcleo e o legado permanecem independentes deste módulo. Ver [contrato](contrato-autoridade-normativa.md) e [fichas](autoridade-normativa-resultados.md), incluindo a validação atual de onze arquivos de testes.
+
 Os nove módulos anteriores foram movidos para `TheoLib/Legacy/`, conservando sua hierarquia. Para consulta histórica, use `import TheoLib.Legacy` ou uma importação específica, como `import TheoLib.Legacy.Prolegomena.Scripture`. Suas declarações agora pertencem ao namespace `TheoLib.Legacy`.
 
 Não há arquivos de compatibilidade nos caminhos antigos. Um uso de `TheoLib.Prolegomena.Types`, por exemplo, precisa escolher entre a nova modelagem e a importação histórica explícita. Importar o legado admite os axiomas antigos naquele ambiente; isso não muda as premissas dos teoremas do núcleo.
 
-Os corpos das declarações dos nove arquivos foram comparados ao commit anterior e preservados integralmente, normalizando apenas quebras de linha para a comparação. As alterações nesses arquivos são caminhos de importação, namespace e aviso documental de material histórico. Os placeholders e limitações continuam existentes, identificados para revisão na etapa 6. A migração não os transforma em premissas válidas para todo modelo novo.
+Os corpos das declarações dos nove arquivos foram comparados ao commit anterior e preservados integralmente, normalizando apenas quebras de linha para a comparação. As alterações nesses arquivos são caminhos de importação, namespace e aviso documental de material histórico. Os placeholders e limitações continuam existentes. Na etapa 6, servem de inventário para desenvolver os conteúdos selecionados nos módulos atuais; não há obrigação de corrigir o arquivo histórico. A migração não os transforma em premissas válidas para todo modelo novo.
 
 ## Mudanças de API e significado
 
