@@ -69,5 +69,9 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ScriptureClarity.lean
       - name: Check shared minimal Scripture clarity
         run: lake env lean -DwarningAsError=true tests/SharedScriptureClarity.lean
+      - name: Check canon vocabulary import boundary
+        run: lake env lean -DwarningAsError=true tests/CanonVocabularyImports.lean
+      - name: Check documentary canon and reading policies
+        run: lake env lean -DwarningAsError=true tests/CanonUses.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

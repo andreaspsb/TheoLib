@@ -36,6 +36,10 @@ O corpus privilegia documentos disponíveis em inglês. Textos brasileiros e out
 
 CL mínima e suas pontes foram aprovadas como compartilhadas na mesma decisão. O [contrato formal](../specs/clareza-compartilhada/spec.md) também foi aprovado e implementado em Prolegômenos; as [fichas](../prolegomenos/clareza-compartilhada-resultados.md) registram a ponte e a validação local.
 
+## Cânon e usos: pesquisa em andamento
+
+**Cotejo de cânon e usos, em 11/12/2026:** a [revisão das seis famílias](../perfis/escritura/revisao-canon-estatuto-livros.md) registra listas, contagens, regras de uso e lacunas. Os novos localizadores de 1689 I.2–3, UMC ¶105 e da posição AG de 2015 foram cotejados para este tema; a notícia LCMS/CPH de 2012 é fonte editorial auxiliar. Isso não incorpora silenciosamente uma lista de 66 a C1 nem transforma uma notícia ou um documento de orientação em norma confessional equivalente. O usuário aprovou o encaminhamento para desenho: o [contrato comparativo](../specs/canon-usos-comparados/spec.md) também foi aprovado e implementado, com [fichas próprias](../perfis/escritura/canon-usos-resultados.md). Novos fundamentos e extensões de escopo permanecem decisões próprias.
+
 ## Formulações iniciais aprovadas para o núcleo comum
 
 As referências em cada coluna identificam apoio documental, não equivalência integral de todas as doutrinas do artigo. A aprovação inicial de C1–C5 é documental, com o significado e os limites registrados na revisão. A implementação avança por contratos próprios: o [recorte normativo de C1](../prolegomenos/autoridade-normativa-resultados.md) já foi validado; isso não formaliza integralmente C1–C5. A ampliação S1 possui registro separado abaixo.

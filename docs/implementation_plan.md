@@ -33,3 +33,19 @@ Sequência autorizada e executada conforme o contrato:
 6. Registrar fichas com fontes, quantificação, limites, controles e validação efetivamente obtida. Atualizar o acompanhamento com a aprovação formal e a implementação efetivamente verificadas.
 
 As seis atividades foram concluídas. Passaram no WSL o build de 99 tarefas, os dezessete arquivos de testes e a demonstração, com avisos tratados como erros. Os trinta e um controles novos e as trinta e quatro auditorias passaram sem dependência de axiomas; a API dos perfis foi preservada. Sem consulta ao GitHub, commit, push ou delegação nesta execução.
+
+## Reconhecimento canônico, autoridade e leitura
+
+**Estado em 11/12/2026:** encaminhamento e [contrato formal comparativo](specs/canon-usos-comparados/spec.md) aprovados; implementação concluída, com validação nas [fichas](perfis/escritura/canon-usos-resultados.md). O recorte contempla Westminster I.3 e Artigos anglicanos VI, sem uma lista comum de 66 ou conclusão das demais famílias.
+
+Sequência autorizada e executada conforme o contrato:
+
+1. Criar os controles semânticos em `tests/CanonUses.lean` e a fronteira de importação em `tests/CanonVocabularyImports.lean`; confirmar que a API prevista ainda não existe. Preservar os dezessete testes atuais.
+2. Implementar `Profiles/Canon.lean` com os três juízos independentes sobre unidades textuais fornecidas. Não embutir catálogo, equivalência de nomes ou classificação global de todo texto não canônico.
+3. Implementar `Westminster/Canon.lean` e `Anglican/Canon.lean`, com categorias documentais e políticas explícitas. Manter a permissão humana ordinária separada e a leitura Westminster aberta quando as premissas não a determinarem.
+4. Implementar `Comparison/CanonUses.lean` com as exclusões de ambos os perfis e leitura anglicana positiva, sem concluir uma proibição Westminster ou divergência necessária. Exportar os quatro módulos pelo agregador de perfis.
+5. Verificar os modelos de leitura compatível e de subdeterminação, a hipótese negativa de permissão ordinária, classificações não exaustivas, livro/parte, vacuidade e universos genéricos. Preservar as APIs atuais e as fronteiras de Core e Prolegômenos.
+6. Incluir os dois testes na CI, preservando os filtros. Rodar no WSL os dezessete arquivos existentes e os dois novos, build de biblioteca e demonstração com avisos tratados como erros; auditar os cinco teoremas públicos e os novos controles.
+7. Publicar fichas com fontes, escolhas operacionais parciais, limites e validação efetiva; atualizar plano e índice com o estado real.
+
+As sete atividades foram concluídas. Passaram no WSL o build de 111 tarefas, os dezenove arquivos de testes e a demonstração, com avisos tratados como erros. Os vinte e sete controles semânticos e as trinta e duas auditorias passaram sem dependência de axiomas; fronteiras de imports e API anterior foram preservadas. Sem consulta ao GitHub, commit, push ou delegação. A validação de conformidade prevista corresponde ao escopo de `$squad-quality`.

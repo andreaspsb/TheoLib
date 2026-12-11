@@ -9,5 +9,9 @@ import TheoLib.Profiles.Eub.Salvation
 import TheoLib.Profiles.Clarity
 import TheoLib.Profiles.Westminster.Clarity
 import TheoLib.Profiles.Comparison.ScriptureClarity
+import TheoLib.Profiles.Canon
+import TheoLib.Profiles.Westminster.Canon
+import TheoLib.Profiles.Anglican.Canon
+import TheoLib.Profiles.Comparison.CanonUses
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

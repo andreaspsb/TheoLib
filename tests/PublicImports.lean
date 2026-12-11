@@ -121,3 +121,12 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Prolegomena.reception_witness_of_necessary
 #check TheoLib.Profiles.Comparison.westminsterReceptionContext
 #check TheoLib.Profiles.Comparison.shared_clarity_of_westminster
+
+#check TheoLib.Profiles.Canon.TextualStatus
+#check TheoLib.Profiles.Westminster.TextualUse
+#check TheoLib.Profiles.Anglican.TextualUse
+#check TheoLib.Profiles.Westminster.noncanonical_and_without_doctrinal_authority
+#check TheoLib.Profiles.Westminster.reading_requires_ordinary_permission
+#check TheoLib.Profiles.Westminster.reading_not_permitted_of_no_ordinary_permission
+#check TheoLib.Profiles.Anglican.other_book_status
+#check TheoLib.Profiles.Comparison.exclusions_and_anglican_reading

@@ -56,6 +56,10 @@ TheoLib/
 ├── Profiles.lean           -- Agrega os contratos confessionais parciais
 ├── Profiles/
 │   ├── Baptism.lean        -- Fatos fornecidos independentemente dos critérios
+│   ├── Canon.lean          -- Reconhecimento, autoridade e leitura independentes
+│   ├── Westminster/Canon.lean
+│   ├── Anglican/Canon.lean
+│   ├── Comparison/CanonUses.lean
 │   ├── Westminster/Baptism.lean
 │   ├── Westminster/Clarity.lean
 │   ├── Bfm2000/Baptism.lean
@@ -86,6 +90,8 @@ TheoLib/
 A suficiência mínima compartilhada está disponível por `import TheoLib.Prolegomena`, com premissa explícita e três resultados condicionais. A [documentação dos resultados](docs/prolegomenos/suficiencia-compartilhada-resultados.md) registra fontes, limites e compatibilidade com os nomes anteriores dos perfis.
 
 A clareza mínima compartilhada também está em `TheoLib.Prolegomena`, com testemunhas possíveis por conteúdo e premissa explícita. A [ponte com Westminster](docs/prolegomenos/clareza-compartilhada-resultados.md) exige existência de leitor elegível com meios; compreensão atual e a API dos perfis permanecem separadas.
+
+Os perfis parciais de [cânon e usos dos textos](docs/perfis/escritura/canon-usos-resultados.md) distinguem reconhecimento, autoridade doutrinária e permissão de leitura. A comparação entre Westminster e Artigos anglicanos não presume divergência necessária ou um catálogo completo comum.
 
 ## Exemplos de Código
 

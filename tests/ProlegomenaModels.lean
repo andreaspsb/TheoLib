@@ -203,3 +203,19 @@ end TheoLib.Tests.ProlegomenaModels
 /-- error: Unknown identifier `TheoLib.Examples.Ephesians425.CommunitySpeechContext` -/
 #guard_msgs in
 #check TheoLib.Examples.Ephesians425.CommunitySpeechContext
+
+/-- error: Unknown identifier `TheoLib.Profiles.Canon.TextualStatus` -/
+#guard_msgs in
+#check TheoLib.Profiles.Canon.TextualStatus
+
+/-- error: Unknown identifier `TheoLib.Profiles.Westminster.TextualUse` -/
+#guard_msgs in
+#check TheoLib.Profiles.Westminster.TextualUse
+
+/-- error: Unknown identifier `TheoLib.Profiles.Anglican.TextualUse` -/
+#guard_msgs in
+#check TheoLib.Profiles.Anglican.TextualUse
+
+/-- error: Unknown identifier `TheoLib.Profiles.Comparison.exclusions_and_anglican_reading` -/
+#guard_msgs in
+#check TheoLib.Profiles.Comparison.exclusions_and_anglican_reading
