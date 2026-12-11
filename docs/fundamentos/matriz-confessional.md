@@ -23,7 +23,7 @@ O corpus privilegia documentos disponíveis em inglês. Textos brasileiros e out
 
 ## Formulações iniciais aprovadas para o núcleo comum
 
-As referências em cada coluna identificam apoio documental, não equivalência integral de todas as doutrinas do artigo. A aprovação de C1–C5 é documental, com o significado e os limites registrados na revisão; sua modelagem formal ainda não foi implementada.
+As referências em cada coluna identificam apoio documental, não equivalência integral de todas as doutrinas do artigo. A aprovação inicial de C1–C5 é documental, com o significado e os limites registrados na revisão. A implementação avança por contratos próprios: o [recorte normativo de C1](../prolegomenos/autoridade-normativa-resultados.md) já foi validado; isso não formaliza integralmente C1–C5. A ampliação S1 possui registro separado abaixo.
 
 | Formulação candidata | Luterana | Reformada | Anglicana | Wesleyana/metodista | Batista | Pentecostal |
 |---|---|---|---|---|---|---|
@@ -36,6 +36,16 @@ As referências em cada coluna identificam apoio documental, não equivalência 
 Em C4, o apoio de Augsburgo é uma leitura contextual da humanidade inseparavelmente unida ao mesmo Cristo que morreu e verdadeiramente ressuscitou; não uma citação literal da palavra corporalmente. Essa interpretação e os limites das cinco formulações aprovadas estão na [revisão](revisao-nucleo-comum.md).
 
 **C6 — Vocabulário compartilhado:** o reconhecimento do batismo e da Ceia foi retirado da lista de axiomas doutrinários candidatos. Apoio: [AC IX][L9] e [X][L10], [Westminster XXVII.4][R], [Artigos anglicanos XXV][A], [Artigos metodistas XVI][M1], [BFM VII][B] e [Declaração §6][P]. O compartilhamento desses assuntos não estabelece eficácia, destinatários ou identidade de significado entre sacramento e ordenança.
+
+## Ampliação compartilhada aprovada na sexta etapa
+
+**S1 mínima, aprovada em 11/12/2026:** “As Escrituras fornecem o conteúdo de ensino necessário à salvação.” O usuário aprovou também as pontes interpretativas da [consolidação comparativa](../perfis/escritura/consolidacao-suficiencia-seis-familias.md), que registra apoio e limites em cada família. Não se renumeram C1–C6.
+
+| Luterana | Reformada/presbiteriana | Anglicana | Wesleyana/metodista | Batista | Pentecostal trinitária |
+|---|---|---|---|---|---|
+| Fórmula de Concórdia, Epítome, Regra e Norma §5, em contexto §§1–2, 7–8 | Westminster I.6 | Artigos VI | Artigos V e EUB IV, com vias distintas | BFM I, leitura conjunta de perfeição da instrução e finalidade salvífica | Constituição AG 2025, art. V, introdução e §1, em contexto §5 |
+
+As fontes primárias, edições, localizadores e pontes estão vinculados na consolidação. A classificação é documental; a representação comum segue o [contrato aprovado](../specs/suficiencia-compartilhada/spec.md), implementado em Prolegômenos e documentado nas [fichas](../prolegomenos/suficiencia-compartilhada-resultados.md). A implementação anterior nos perfis dos Artigos permanece condicional. Não se infere daí identidade de métodos de prova, de imposição ou de recepção.
 
 ## Batismo
 

@@ -1,21 +1,33 @@
+import TheoLib.Prolegomena.Sufficiency
+
 /-!
 # Salvation content sufficiency and limits on imposition
 
 Vocabulary for the approved contract in docs/perfis/escritura/contrato-limites-imposicao-salvacao.md.
 Content sufficiency: docs/perfis/escritura/contrato-suficiencia-conteudo-salvacao.md.
 Grounding, semantic truth, necessity, normative prohibition and actual practice
-are supplied separately. This vocabulary asserts no common confessional premise.
+are supplied separately. Shared S1 is documented in docs/specs/suficiencia-compartilhada/spec.md.
+Importing this vocabulary supplies no sufficiency premise for a particular model.
 -/
 
 namespace TheoLib.Profiles.Salvation
 
 universe u
 
-/-- Candidate meanings and necessity judgments, without implicit relations. -/
-structure SalvationTeachingContext where
-  Teaching : Type u
-  meaning : Teaching → Prop
-  necessaryForSalvation : Teaching → Prop
+/-- Backward-compatible name for the canonical shared teaching context. -/
+abbrev SalvationTeachingContext := Prolegomena.SalvationTeachingContext.{u}
+
+namespace SalvationTeachingContext
+
+abbrev mk := @Prolegomena.SalvationTeachingContext.mk.{u}
+abbrev Teaching (C : SalvationTeachingContext.{u}) : Type u :=
+  Prolegomena.SalvationTeachingContext.Teaching C
+abbrev meaning (C : SalvationTeachingContext.{u}) : C.Teaching → Prop :=
+  Prolegomena.SalvationTeachingContext.meaning C
+abbrev necessaryForSalvation (C : SalvationTeachingContext.{u}) : C.Teaching → Prop :=
+  Prolegomena.SalvationTeachingContext.necessaryForSalvation C
+
+end SalvationTeachingContext
 
 /-- Interpretative judgments of grounding for Anglican VI and Methodist V.
 These fields do not represent search results or an automatic proof engine. -/
@@ -68,25 +80,33 @@ theorem not_imposed_as_necessary_of_conformity (C : SalvationTeachingContext.{u}
     (t : C.Teaching) (hUnsupported : ¬ supported t) : ¬ imposesAsNecessary t :=
   hConforms t (hLimit.forbidsUnsupported t hUnsupported)
 
-/-- A supplied material-sufficiency premise, independent of imposition norms.
-The quantified domain is the supplied candidates, not a certified complete catalogue
-of all actual teachings necessary for salvation. -/
-structure SalvationContentSufficiency (C : SalvationTeachingContext.{u})
-    (supported : C.Teaching → Prop) : Prop where
-  supportsNecessary : ∀ t, C.necessaryForSalvation t → supported t
+/-- Backward-compatible name for the canonical sufficiency premise. -/
+abbrev SalvationContentSufficiency (C : SalvationTeachingContext.{u})
+    (supported : C.Teaching → Prop) :=
+  Prolegomena.SalvationContentSufficiency C supported
 
-/-- Apply sufficiency to a supplied necessity judgment. -/
+namespace SalvationContentSufficiency
+
+abbrev mk := @Prolegomena.SalvationContentSufficiency.mk.{u}
+abbrev supportsNecessary {C : SalvationTeachingContext.{u}}
+    {supported : C.Teaching → Prop} (h : SalvationContentSufficiency C supported) :
+    ∀ t, C.necessaryForSalvation t → supported t :=
+  Prolegomena.SalvationContentSufficiency.supportsNecessary h
+
+end SalvationContentSufficiency
+
+/-- Compatibility wrapper for the shared application theorem. -/
 theorem supported_of_necessary_for_salvation (C : SalvationTeachingContext.{u})
     (supported : C.Teaching → Prop)
     (hSufficiency : SalvationContentSufficiency C supported) (t : C.Teaching)
     (hNecessary : C.necessaryForSalvation t) : supported t :=
-  hSufficiency.supportsNecessary t hNecessary
+  Prolegomena.supported_of_necessary_for_salvation C supported hSufficiency t hNecessary
 
-/-- Refute necessity using an explicit proof of no grounding, not missing records. -/
+/-- Compatibility wrapper for the shared non-necessity theorem. -/
 theorem not_necessary_for_salvation_of_unsupported (C : SalvationTeachingContext.{u})
     (supported : C.Teaching → Prop)
     (hSufficiency : SalvationContentSufficiency C supported) (t : C.Teaching)
     (hUnsupported : ¬ supported t) : ¬ C.necessaryForSalvation t :=
-  fun hNecessary => hUnsupported (hSufficiency.supportsNecessary t hNecessary)
+  Prolegomena.not_necessary_for_salvation_of_unsupported C supported hSufficiency t hUnsupported
 
 end TheoLib.Profiles.Salvation

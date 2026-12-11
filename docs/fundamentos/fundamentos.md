@@ -4,6 +4,8 @@ Data: 10 de dezembro de 2026.
 
 Status: primeira etapa concluída e aprovada pelo usuário em 10/12/2026. Estão aprovados a base comum protestante, as seis famílias, as fontes iniciais, o recorte pentecostal trinitário, o critério de inclusão, C1–C5 e as seis regras editoriais consolidadas. A [conferência direta da fonte pentecostal](conferencia-fonte-pentecostal.md) foi concluída. A aprovação das formulações é documental, sem implementação de novos axiomas Lean.
 
+**Ampliação documental na sexta etapa, em 11/12/2026:** o usuário aprovou S1 mínima — “As Escrituras fornecem o conteúdo de ensino necessário à salvação” — e as pontes interpretativas da [consolidação das seis famílias](../perfis/escritura/consolidacao-suficiencia-seis-familias.md) como compartilhadas no corpus. A aprovação não inclui suficiência ampla, uma lei comum de imposição ou identidade das vias de fundamento. O [contrato formal](../specs/suficiencia-compartilhada/spec.md) também foi aprovado e implementado em Prolegômenos, com compatibilidade para os perfis; as [fichas](../prolegomenos/suficiencia-compartilhada-resultados.md) registram a validação local. O identificador S1 é conservado; C6 continua designando vocabulário de batismo e Ceia.
+
 ## Propósito e público
 
 O TheoLib é uma biblioteca de teologia sistemática em Lean 4. Seu objetivo é representar conceitos com precisão, explicitar as premissas adotadas e verificar consequências lógicas, permitindo comparar formulações confessionais sem apagar suas diferenças.

@@ -47,10 +47,11 @@ A estrutura segue três camadas:
 ```
 TheoLib/
 ├── Basic.lean              -- Reexporta a API atual
-├── Prolegomena.lean        -- Agrega veracidade e autoridade normativa
+├── Prolegomena.lean        -- Agrega veracidade, autoridade e suficiência mínima
 ├── Prolegomena/
 │   ├── Scripture.lean      -- Atribuição divina, veracidade e consequências condicionais
-│   └── Authority.lean      -- Norma, vínculos interpretativos e conformidade explícita
+│   ├── Authority.lean      -- Norma, vínculos interpretativos e conformidade explícita
+│   └── Sufficiency.lean    -- Suficiência mínima compartilhada, com premissa explícita
 ├── Profiles.lean           -- Agrega os contratos confessionais parciais
 ├── Profiles/
 │   ├── Baptism.lean        -- Fatos fornecidos independentemente dos critérios
@@ -79,6 +80,8 @@ TheoLib/
     ├── Christology/
     └── Soteriology/
 ```
+
+A suficiência mínima compartilhada está disponível por `import TheoLib.Prolegomena`, com premissa explícita e três resultados condicionais. A [documentação dos resultados](docs/prolegomenos/suficiencia-compartilhada-resultados.md) registra fontes, limites e compatibilidade com os nomes anteriores dos perfis.
 
 ## Exemplos de Código
 

@@ -2,6 +2,8 @@
 
 Data de consulta: 10 de dezembro de 2026.
 
+**Continuação em 11/12/2026:** o usuário aprovou a formulação mínima S1 e as pontes da [consolidação comparativa](consolidacao-suficiencia-seis-familias.md) como compartilhadas. O [contrato formal](../../specs/suficiencia-compartilhada/spec.md) também foi aprovado e implementado em Prolegômenos, com [fichas próprias](../../prolegomenos/suficiencia-compartilhada-resultados.md). A consolidação também amplia os localizadores de imposição, sem unificar suas leis. O texto abaixo conserva o registro histórico da revisão inicial e dos incrementos anteriores; suas recomendações de investigação de S1 foram sucedidas pela decisão documental aqui registrada.
+
 **Estado:** revisão documental inicial concluída, a pedido do usuário, sem consultar o GitHub. As formulações de trabalho e os encaminhamentos abaixo são propostas para revisão. Não alteram C1–C5, não aprovam um novo consenso das seis famílias e não acrescentam definições ou provas Lean.
 
 Esta análise continua a sexta etapa do [plano](../../plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais) e o [inventário de Escritura e fundamentos](../../prolegomenos/revisao-escritura-fundamentos.md). Aplica o critério dos [fundamentos](../../fundamentos/fundamentos.md): apoio positivo no corpus das seis famílias, significado compatível e ausência de divergência relevante não resolvida. Ausência de evidência não é negação; redações diferentes não são divergência por si mesmas.

@@ -107,3 +107,9 @@ Check the root API and reject implicit imports of the historical implementation.
 /-- error: Unknown identifier `TheoLib.Examples.Ephesians425.CommunitySpeechContext` -/
 #guard_msgs in
 #check TheoLib.Examples.Ephesians425.CommunitySpeechContext
+
+#check TheoLib.Prolegomena.SalvationTeachingContext
+#check TheoLib.Prolegomena.SalvationContentSufficiency
+#check TheoLib.Prolegomena.supported_of_necessary_for_salvation
+#check TheoLib.Prolegomena.not_necessary_for_salvation_of_unsupported
+#check TheoLib.Prolegomena.salvation_sufficiency_of_grounding_inclusion

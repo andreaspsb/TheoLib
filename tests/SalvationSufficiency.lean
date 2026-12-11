@@ -290,4 +290,62 @@ theorem old_profiles_unchanged :
 #guard_msgs in
 #print axioms TheoLib.Tests.SalvationSufficiency.old_profiles_unchanged
 
+/-- The existing context and its fully qualified constructor remain compatible. -/
+theorem context_constructor_compatible :
+    SalvationTeachingContext.mk context.Teaching context.meaning
+      context.necessaryForSalvation =
+    TheoLib.Prolegomena.SalvationTeachingContext.mk context.Teaching context.meaning
+      context.necessaryForSalvation := rfl
+
+theorem context_projections_compatible :
+    SalvationTeachingContext.Teaching context =
+      TheoLib.Prolegomena.SalvationTeachingContext.Teaching context ∧
+    SalvationTeachingContext.meaning context =
+      TheoLib.Prolegomena.SalvationTeachingContext.meaning context ∧
+    SalvationTeachingContext.necessaryForSalvation context =
+      TheoLib.Prolegomena.SalvationTeachingContext.necessaryForSalvation context :=
+  ⟨rfl, rfl, rfl⟩
+
+theorem sufficiency_constructor_compatible :
+    SalvationContentSufficiency.mk (C := context) (supported := grounding.supported)
+      sufficiency.supportsNecessary =
+    TheoLib.Prolegomena.SalvationContentSufficiency.mk
+      (C := context) (supported := grounding.supported) sufficiency.supportsNecessary := rfl
+
+theorem sufficiency_projection_compatible : grounding.supported .read :=
+  SalvationContentSufficiency.supportsNecessary sufficiency .read True.intro
+
+theorem profile_uses_canonical_law :
+    TheoLib.Prolegomena.SalvationContentSufficiency context grounding.supported :=
+  anglican.sufficiency
+
+theorem canonical_transport_from_profile :
+    TheoLib.Prolegomena.SalvationContentSufficiency context (fun _ => True) :=
+  TheoLib.Prolegomena.salvation_sufficiency_of_grounding_inclusion
+    context grounding.supported (fun _ => True) methodist.sufficiency (fun _ _ => True.intro)
+
+/-- info: 'TheoLib.Tests.SalvationSufficiency.context_constructor_compatible' does not depend on any axioms -/
+#guard_msgs in
+#print axioms context_constructor_compatible
+
+/-- info: 'TheoLib.Tests.SalvationSufficiency.context_projections_compatible' does not depend on any axioms -/
+#guard_msgs in
+#print axioms context_projections_compatible
+
+/-- info: 'TheoLib.Tests.SalvationSufficiency.sufficiency_constructor_compatible' does not depend on any axioms -/
+#guard_msgs in
+#print axioms sufficiency_constructor_compatible
+
+/-- info: 'TheoLib.Tests.SalvationSufficiency.sufficiency_projection_compatible' does not depend on any axioms -/
+#guard_msgs in
+#print axioms sufficiency_projection_compatible
+
+/-- info: 'TheoLib.Tests.SalvationSufficiency.profile_uses_canonical_law' does not depend on any axioms -/
+#guard_msgs in
+#print axioms profile_uses_canonical_law
+
+/-- info: 'TheoLib.Tests.SalvationSufficiency.canonical_transport_from_profile' does not depend on any axioms -/
+#guard_msgs in
+#print axioms canonical_transport_from_profile
+
 end TheoLib.Tests.SalvationSufficiency

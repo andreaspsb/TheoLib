@@ -57,6 +57,14 @@ Não será convertida sem análise adicional em um bicondicional sobre todas as 
 
 Essa constatação identifica o vocabulário e a estrutura da pesquisa. Não demonstra igualdade de significado entre sacramento e ordenança, nem estabelece destinatários, modo, eficácia, presença ou recepção. Esses pontos continuarão descritos nos perfis da matriz.
 
+## Ampliação posterior: S1 mínima compartilhada
+
+Em 11/12/2026, na sexta etapa, o usuário aprovou **“As Escrituras fornecem o conteúdo de ensino necessário à salvação”** e as pontes interpretativas da [consolidação das seis famílias](../perfis/escritura/consolidacao-suficiencia-seis-familias.md) como compartilhadas no corpus. Essa aprovação acrescenta S1 sem renumerar as formulações iniciais ou alterar o tratamento de C6.
+
+O sentido é suficiência de conteúdo didático salvífico. Não inclui automaticamente suficiência ampla para fé e prática, imposição como artigo de fé, clareza, recepção ou equivalência entre as vias documentais de fundamento. A ponte contextual da BFM foi aprovada expressamente; não se substitui perfeição da instrução pela mera ausência de erro.
+
+A aprovação documental está concluída. O [contrato formal](../specs/suficiencia-compartilhada/spec.md) também foi aprovado e implementado: a API comum fica em Prolegômenos, com migração compatível dos elementos genéricos e validação nas [fichas](../prolegomenos/suficiencia-compartilhada-resultados.md). As recomendações iniciais abaixo permanecem como registro do encerramento da primeira etapa.
+
 ## Encaminhamento
 
 1. C1–C5, com os limites acima, foram aprovadas pelo usuário como formulações documentais iniciais em 10/12/2026.
