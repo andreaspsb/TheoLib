@@ -108,25 +108,40 @@ Premissas alternativas deverão permanecer separadas. Importar diferentes perfis
 
 ## 6. Desenvolver o conteúdo teológico dos módulos atuais
 
-**Estado em 10/12/2026: em andamento, com o primeiro recorte de C1 implementado e validado localmente.** O [inventário de Escritura e fundamentos](prolegomenos/revisao-escritura-fundamentos.md) distingue necessidades já atendidas, temas ainda sem representação substantiva e nomes antigos que não precisam ser recriados. O [contrato aprovado de autoridade normativa](prolegomenos/contrato-autoridade-normativa.md) separa vínculos interpretativos, exigência de acolhimento, proibição de endosso, conformidade efetiva e veracidade. As [fichas dos resultados](prolegomenos/autoridade-normativa-resultados.md) documentam oito declarações públicas e seus limites. Passaram no WSL o build de 70 tarefas, os onze arquivos de testes e a demonstração; os quinze controles novos e quatro teoremas públicos passaram em dezenove asserções de ausência de axiomas. O workflow inclui o novo teste e conserva os filtros de caminhos. O GitHub não foi consultado. Suficiência, clareza, aplicações a passagens reais e as demais revisões permanecem pendentes; o legado não foi alterado.
+**Estado em 11/12/2026: em andamento.** O [balanço da sexta etapa](prolegomenos/balanco-sexta-etapa.md) registra o que foi implementado, seu escopo confessional e as investigações restantes. Ele complementa o [inventário inicial de Escritura e fundamentos](prolegomenos/revisao-escritura-fundamentos.md); contratos e fichas conservam as decisões e validações de cada incremento.
 
-Usar o legado como referência histórica das intenções anteriores e selecionar o conteúdo teológico que merece desenvolvimento na biblioteca atual. As novas definições, premissas explícitas e provas serão implementadas nos módulos atuais, aproveitando o núcleo, Prolegômenos e os perfis já construídos.
+### Situação dos recortes de Escritura
 
-**Continuação implementada:** o [contrato interpretativo de Efésios 4:25](exemplos/contrato-efesios-4-25.md), NAA, foi aprovado pelo usuário e implementado sob importação explícita. As [fichas dos resultados](exemplos/efesios-4-25-resultados.md) documentam fonte, contexto de 4:17–32, escopo comunitário, significados, atribuição e vínculos. Quatro consequências condicionais reutilizam C1; dezoito controles distinguem dever, endosso, prática, escopo e proveniência. Passaram no WSL o build de 72 tarefas, os doze arquivos de testes, as vinte e duas auditorias novas e a demonstração, com avisos tratados como erros. O workflow preserva os filtros e inclui o novo teste. O GitHub não foi consultado. A etapa permanece em andamento; suficiência, clareza e os demais temas do inventário não foram formalizados por este exemplo.
+| Recorte implementado | Classificação atual | Trabalho comparativo restante |
+|---|---|---|
+| Autoridade normativa de C1 | Formulação documental comum aprovada; recorte operacional aprovado separadamente, com premissas explícitas e quatro teoremas condicionais | Não estender automaticamente a verdade, suficiência, cânon ou prática efetiva |
+| Efésios 4:25 | Exemplo interpretativo delimitado que aplica C1; quatro consequências condicionais | Outras passagens e ampliações requerem justificativa própria; o exemplo não é uma nova tese confessional comum |
+| Limites à imposição salvífica | Perfis parciais dos Artigos anglicanos VI, metodistas V e EUB IV; dois teoremas genéricos | Correspondências nas demais fontes e cláusula sobre artigos de fé |
+| S1: suficiência do conteúdo necessário à salvação | Perfis dos Artigos anglicanos e metodistas; dois teoremas genéricos | EUB em cotejo documental; pontes das demais fontes e possível classificação comum ainda em investigação |
+| Clareza quanto ao necessário à salvação | Perfil parcial de Westminster I.7; duas leis e dois teoremas | Desenvolver a comparação inicial, preservando condições, apoio e lacunas; não há exclusividade de Westminster estabelecida |
 
-Não é necessário corrigir os placeholders dentro de `TheoLib.Legacy`, reproduzir todos os seus nomes ou estabelecer uma correspondência de um para um entre arquivos antigos e novos. O código legado poderá continuar preservado como histórico. Sua eventual remoção é uma decisão própria, separada do desenvolvimento das doutrinas atuais.
+As [fichas de autoridade](prolegomenos/autoridade-normativa-resultados.md), do [exemplo](exemplos/efesios-4-25-resultados.md), de [imposição](perfis/escritura/limites-imposicao-salvacao-resultados.md), de [S1](perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) e de [clareza](perfis/escritura/clareza-westminster-resultados.md) registram contratos, fontes, controles e validações locais. A validação mais recente registrada foi o build de 90 tarefas, quinze arquivos de testes e a demonstração no WSL, com avisos tratados como erros. Esta revisão documental não repetiu o build nem consultou o GitHub.
 
-**Continuação documental — suficiência:** a [revisão das fontes](perfis/escritura/revisao-suficiencia-escrituras.md) distingue o conteúdo necessário à salvação, os limites à imposição e o alcance mais amplo de fé e prática. A classificação como núcleo comum permanece em investigação; as condições e redações dos documentos são preservadas. A revisão motivou o recorte de imposição salvífica implementado abaixo, sem formalizar por isso toda a suficiência material ou as formulações amplas.
+### Regra de desenvolvimento comparativo
 
-**Imposição salvífica implementada:** o usuário aprovou o [contrato detalhado](perfis/escritura/contrato-limites-imposicao-salvacao.md), com fundamentos dos Artigos anglicanos VI, metodistas V e EUB IV. As [fichas dos resultados](perfis/escritura/limites-imposicao-salvacao-resultados.md) documentam os três registros, a separação de fundamento, necessidade, norma e prática e os dois teoremas condicionais. Passaram no WSL o build de 84 tarefas, treze arquivos de testes, vinte e sete controles novos com vinte e nove auditorias e o demonstrador, com avisos tratados como erros. O workflow mantém os filtros e inclui o novo teste. Não há novo consenso no núcleo comum; a sexta etapa permanece em andamento. O GitHub não foi consultado.
+O objetivo é construir uma base comum com diferenças explícitas. **Não se escolhe uma única fonte para representar cada tema.** Um primeiro perfil é um incremento parcial; a conclusão temática depende de uma comparação documentada ou de um adiamento explícito das questões restantes.
 
-**Suficiência do conteúdo salvífico implementada nos Artigos:** o usuário aprovou o [contrato detalhado](perfis/escritura/contrato-suficiencia-conteudo-salvacao.md), mantendo a EUB em cotejo documental. Os dois perfis e os dois teoremas genéricos preservam a separação em relação aos limites à imposição. As [fichas](perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) registram validação no WSL: build de 84 tarefas, quatorze arquivos de testes, vinte e três controles novos com vinte e cinco auditorias e demonstração, com avisos tratados como erros. Não há novo consenso das seis famílias. A documentação foi organizada por assunto e ganhou [índice](README.md), com caminhos atualizados, preservando os registros históricos. A sexta etapa permanece em andamento. O GitHub não foi consultado.
+Distinguir em cada recorte:
 
-**Revisão documental de clareza, em 11/12/2026:** a [comparação das seis famílias](perfis/escritura/revisao-clareza-escrituras.md) começou por Westminster I.7 e distinguiu suficiência, clareza, condições, possibilidade de compreensão, aquisição efetiva e concordância. O encaminhamento recomendado é um contrato parcial de Westminster, sem nova formulação comum das seis famílias. A revisão é documental: não acrescenta Lean, provas ou contrato formal aprovado. A sexta etapa permanece em andamento. O GitHub não foi consultado.
+- Vocabulário e teoremas genéricos reutilizáveis, sem concordância doutrinária presumida.
+- Formulação comum aprovada segundo o critério de apoio positivo nas seis famílias.
+- Premissas e consequências de perfis documentais identificados, sem presumir exclusividade.
+- Exemplos interpretativos e questões ainda em investigação.
 
-**Perfil parcial de Westminster I.7 implementado:** o usuário aprovou o [contrato detalhado](perfis/escritura/contrato-clareza-westminster.md), incluindo iluminação na situação possível. As duas leis e os dois teoremas preservam exposição e possibilidade condicionada, separadas da aquisição efetiva. As [fichas](perfis/escritura/clareza-westminster-resultados.md) registram validação no WSL: build de 90 tarefas, quinze arquivos de testes, vinte e cinco controles novos com vinte e sete auditorias e demonstração, com avisos tratados como erros. O workflow mantém os filtros e inclui o novo teste. A sexta etapa permanece em andamento, sem nova tese comum das seis famílias. O GitHub não foi consultado.
+Aprovar um perfil não o promove ao núcleo comum. O silêncio de uma fonte ou a ausência de um arquivo Lean não demonstra discordância. Os Artigos metodistas e a EUB são documentos do conjunto wesleyano/metodista, não duas famílias distintas. As premissas do piloto de veracidade continuam condicionais e sua classificação confessional permanece aberta.
 
-Revisar os temas em uma sequência inicial de dependências:
+**Próximo foco:** consolidar as comparações pendentes de suficiência e clareza, explicitando a evidência de cada família, as pontes interpretativas necessárias e as condições específicas. Só então propor o próximo contrato delimitado, que poderá desenvolver uma parte compartilhada ou outro perfil, conforme as fontes sustentarem. Uma ampliação do corpus, se necessária, deve ser identificada e revisada.
+
+### Demais conteúdos e conclusão
+
+Usar o legado como referência histórica das intenções anteriores. Desenvolver definições, premissas e provas nos módulos atuais; não há obrigação de recriar nomes ou corrigir placeholders históricos.
+
+A seleção de temas permanece:
 
 1. Escritura e fundamentos.
 2. Atributos divinos.
@@ -142,7 +157,7 @@ Para cada tema selecionado, identificar o que já foi atendido e classificar o d
 
 **Entrega:** desenvolvimento progressivo de conteúdo formal substantivo nos módulos atuais, acompanhado de fontes, contratos, exemplos e provas, com as lacunas restantes identificadas.
 
-**Critério de conclusão:** os conteúdos selecionados possuem definições e enunciados fiéis às formulações documentadas, premissas explícitas, provas verificadas quando aplicáveis e limites registrados. Placeholders históricos não são apresentados como resultados atuais nem sua edição serve como medida de progresso.
+**Critério de conclusão:** os conteúdos selecionados possuem definições e enunciados fiéis às formulações documentadas, premissas explícitas, provas verificadas quando aplicáveis e limites registrados. Cada recorte identifica o que é compartilhado, próprio de perfis ou ainda em investigação, distinguindo classificação documental de implementação formal. Sua comparação registra a cobertura das seis famílias e as pendências adiadas explicitamente; implementar um perfil isolado não encerra o tema. Não é necessário resolver todas as questões abertas, mas elas não podem aparecer como conclusões. Placeholders históricos não são apresentados como resultados atuais nem sua edição serve como medida de progresso.
 
 ## 7. Ampliar a cobertura teológica
 

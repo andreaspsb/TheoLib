@@ -1,8 +1,8 @@
 # Sexta etapa: revisão de Escritura e fundamentos
 
-Data: 10 de dezembro de 2026.
+Data do inventário inicial: 10 de dezembro de 2026. Revisão de acompanhamento: 11 de dezembro de 2026.
 
-**Estado:** inventário inicial concluído por inspeção do código e da documentação existentes. Após a revisão, o usuário aprovou o recorte operacional de C1, agora implementado e validado localmente; ver [contrato](contrato-autoridade-normativa.md) e [fichas](autoridade-normativa-resultados.md). A sexta etapa permanece em andamento.
+**Estado:** inventário inicial concluído, seguido das implementações de C1, do exemplo de Efésios 4:25, dos limites à imposição salvífica, de S1 nos dois perfis dos Artigos e do perfil parcial de clareza de Westminster. O [balanço da sexta etapa](balanco-sexta-etapa.md) distingue o conteúdo compartilhado, os perfis e as investigações restantes. A etapa permanece em andamento; as seções históricas abaixo registram a sequência dos incrementos.
 
 ## Finalidade da revisão
 
@@ -40,7 +40,7 @@ O último item é uma eventual conveniência de API, não uma nova doutrina a fu
 
 ## 3. Conteúdo anunciado apenas nos comentários
 
-- **Clareza/perspicuidade:** `scripture_clarity` aparece na apresentação de `Legacy.Prolegomena.Scripture`, mas não há uma declaração desse nome no arquivo. Também não há um contrato atual para clareza, leitores, assuntos ou condições de compreensão. O tema requer formulação e comparação documental próprias.
+- **Clareza/perspicuidade:** `scripture_clarity` aparece na apresentação de `Legacy.Prolegomena.Scripture`, mas não há uma declaração desse nome no arquivo. Na biblioteca atual, o [contrato parcial de Westminster I.7](../perfis/escritura/contrato-clareza-westminster.md) já foi aprovado e implementado com leitores, exposições, condições e situações possíveis. A comparação entre famílias continua aberta; esse perfil não demonstra exclusividade de Westminster.
 - **Cânon de 66 livros:** é anunciado no comentário do módulo antigo; esse arquivo não define livros ou uma prova de cardinalidade do cânon. `S.Claim` também não fixa um catálogo de livros. A formulação de C1 aprovada não resolve automaticamente todos os estatutos de livros e usos litúrgicos.
 
 Esses anúncios não contam como formalizações anteriores que devam ser migradas. O primeiro passo é decidir seu alcance e utilidade para os módulos atuais.
@@ -61,7 +61,7 @@ Essas pendências não significam que as premissas do piloto devam virar axiomas
 
 ## 5. Primeiro desenvolvimento recomendado
 
-**Começar pela autoridade normativa de C1.** É uma formulação já aprovada documentalmente e uma lacuna efetiva da biblioteca atual; não depende de reconstruir o arquivo histórico nem de acrescentar primeiro uma teoria completa de inspiração, cânon ou linguagem bíblica.
+**Recomendação inicial, já executada: começar pela autoridade normativa de C1.** Tratava-se de uma formulação já aprovada documentalmente e de uma lacuna efetiva da biblioteca; não dependia de reconstruir o arquivo histórico nem de acrescentar primeiro uma teoria completa de inspiração, cânon ou linguagem bíblica. A orientação atual de continuidade está no [balanço](balanco-sexta-etapa.md#como-continuar-e-encerrar-um-recorte).
 
 O [contrato operacional](contrato-autoridade-normativa.md), elaborado após esta revisão, foi aprovado e implementado. Os pontos abaixo orientaram a especificação:
 
@@ -72,11 +72,11 @@ O [contrato operacional](contrato-autoridade-normativa.md), elaborado após esta
 5. Escolher um exemplo pequeno e controles que distingam seguir uma norma, atribuir uma proposição e provar seu significado.
 6. Distinguir a aprovação documental de C1 da aprovação adicional de seu recorte operacional formal.
 
-Suficiência e clareza ficam como temas próprios de desenvolvimento, não como campos adicionais preenchidos com `True`. A eventual conjunção de resultados permanece uma conveniência a avaliar conforme os exemplos precisarem dela.
+Suficiência e clareza foram desenvolvidas posteriormente em recortes próprios, sem campos preenchidos com `True`. A eventual conjunção de resultados permanece uma conveniência a avaliar conforme os exemplos precisarem dela.
 
 ## 6. Resultado e limites desta revisão
 
-**Continuação após C1:** o usuário aprovou o [contrato interpretativo detalhado de Efésios 4:25](../exemplos/contrato-efesios-4-25.md) e autorizou sua implementação. O exemplo separa dever, prática e endosso, usa negação exata e exige importação explícita. Passaram localmente o build de 72 tarefas, os doze arquivos de testes, as vinte e duas auditorias novas e a demonstração; ver [fichas dos resultados](../exemplos/efesios-4-25-resultados.md). Suficiência e clareza permanecem temas posteriores próprios.
+**Continuação após C1:** o usuário aprovou o [contrato interpretativo detalhado de Efésios 4:25](../exemplos/contrato-efesios-4-25.md) e autorizou sua implementação. O exemplo separa dever, prática e endosso, usa negação exata e exige importação explícita. Passaram localmente o build de 72 tarefas, os doze arquivos de testes, as vinte e duas auditorias novas e a demonstração; ver [fichas dos resultados](../exemplos/efesios-4-25-resultados.md). Suficiência e clareza tiveram desenvolvimentos posteriores próprios, que não decorrem desse exemplo.
 
 O inventário mostra três situações diferentes: necessidades estruturais já atendidas, conteúdo condicional já implementado e temas teológicos ainda sem representação substantiva. Também identifica nomes ou formas antigas que não precisam ser preservados.
 

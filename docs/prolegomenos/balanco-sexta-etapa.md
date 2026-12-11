@@ -1,0 +1,59 @@
+# Sexta etapa: conteúdo compartilhado, perfis e investigação
+
+Revisão em 11 de dezembro de 2026, por inspeção do código, dos contratos e das fichas locais. O GitHub não foi consultado. Esta revisão não altera contratos aprovados nem acrescenta premissas teológicas.
+
+## Como ler as classificações
+
+Há dois eixos independentes: o **escopo confessional** de uma formulação e o **estado de sua formalização**. Uma tese pode ter apoio documental e ainda não ter contrato formal; um perfil pode estar implementado e continuar sem classificação comum. Uma pendência de comparação não invalida uma implementação parcial já aprovada.
+
+- **Vocabulário reutilizável:** tipos, relações e formas de leis disponíveis para formular posições. Sua reutilização não afirma concordância doutrinária.
+- **Formulação comum aprovada:** exige o [critério das seis famílias](../fundamentos/fundamentos.md#o-que-significa-base-comum), com apoio positivo, significado compatível e nenhuma divergência relevante não resolvida. A tradução operacional também exige contrato próprio.
+- **Perfil documental implementado:** representa o recorte aprovado de um documento identificado. Não significa que a formulação seja exclusiva desse documento ou que as outras famílias a rejeitem.
+- **Em investigação:** falta justificar o alcance, a interpretação, a comparação ou a tradução formal. Silêncio e ausência de implementação não contam como discordância.
+- **Exemplo interpretativo:** aplica estruturas a uma passagem e interpretação delimitadas; não é uma nova classificação confessional.
+
+Em todos os casos, os teoremas são consequências das premissas fornecidas. Compilação e controles não provam que essas premissas são verdadeiras, representam todo o conteúdo da Bíblia ou são compartilhadas pelas seis famílias.
+
+## O que foi formalizado nesta etapa
+
+| Recorte | Implementação e resultados | Escopo atual | O que permanece aberto |
+|---|---|---|---|
+| Autoridade normativa de C1 | [Authority.lean](../../TheoLib/Prolegomena/Authority.lean): contextos de ensino, norma, vínculos interpretativos, conformidade e quatro consequências condicionais; [fichas](autoridade-normativa-resultados.md) | C1 é uma formulação documental comum aprovada. Seu [recorte operacional](contrato-autoridade-normativa.md) foi aprovado separadamente; as leis são hipóteses explícitas por modelo | Extensões de C1 exigem justificativa própria. O recorte não estabelece veracidade, suficiência, cânon ou conformidade efetiva de uma comunidade |
+| Efésios 4:25 | [Ephesians425.lean](../../TheoLib/Examples/Ephesians425.lean): quatro aplicações condicionais de C1, com dever, endosso e prática distintos; [fichas](../exemplos/efesios-4-25-resultados.md) | Exemplo interpretativo comunitário na NAA, sob importação explícita | Não formaliza toda a ética do discurso nem demonstra consenso confessional sobre cada escolha interpretativa |
+| Limites à imposição como necessário à salvação | [Salvation.lean](../../TheoLib/Profiles/Salvation.lean) e registros nos perfis anglicano, dos Artigos metodistas e EUB: dois teoremas genéricos; [fichas](../perfis/escritura/limites-imposicao-salvacao-resultados.md) | Recortes dos Artigos anglicanos VI, metodistas V e Confissão EUB IV. As vias de fundamento dos Artigos e da EUB permanecem distintas | Comparação com as demais fontes; cláusula sobre artigos de fé; nenhuma autorização positiva para impor decorre apenas de haver fundamento |
+| S1: suficiência do conteúdo necessário à salvação | `SalvationContentSufficiency` e dois teoremas genéricos em [Salvation.lean](../../TheoLib/Profiles/Salvation.lean); registros `SalvationSufficiency` nos perfis [anglicano](../../TheoLib/Profiles/Anglican/Salvation.lean) e [metodista](../../TheoLib/Profiles/MethodistArticles/Salvation.lean); [fichas](../perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) | Dois perfis dos Artigos implementados. S1 é independente da norma de imposição | EUB permanece em cotejo documental para S1. Justificar as pontes das outras fontes antes de propor formulação comum; suficiência ampla de fé e prática é outro recorte |
+| Clareza quanto ao necessário à salvação | [Clarity.lean](../../TheoLib/Profiles/Clarity.lean): contexto reutilizável; [Westminster/Clarity.lean](../../TheoLib/Profiles/Westminster/Clarity.lean): duas leis e dois teoremas; [fichas](../perfis/escritura/clareza-westminster-resultados.md) | Perfil parcial de Westminster I.7, em contexto I.6–9: exposição clara e possibilidade condicionada de compreensão suficiente, com iluminação na situação possível | Comparar as formulações das outras fontes. Não demonstra aquisição efetiva, concordância entre leitores ou exclusividade de Westminster |
+
+Os controles locais desses recortes constam de `tests/ScriptureAuthority.lean`, `tests/Ephesians425.lean`, `tests/SalvationImposition.lean`, `tests/SalvationSufficiency.lean` e `tests/ScriptureClarity.lean`. As fichas registram as validações efetivamente realizadas. Esta revisão documental não executou novamente o build.
+
+## O que é compartilhado hoje
+
+**Na infraestrutura:** os modelos e contextos permitem reutilizar vocabulário e teoremas genéricos. Por exemplo, os dois perfis dos Artigos usam a mesma forma de suficiência. Isso não fornece automaticamente uma premissa de suficiência para qualquer outro perfil.
+
+**Na classificação doutrinária desta etapa:** C1 continua sendo a referência comum aprovada, com tradução operacional delimitada. As implementações posteriores não acrescentaram outra tese ao núcleo comum. C2–C5 foram aprovadas documentalmente nos fundamentos; sua implementação não decorre dos recortes de Escritura aqui listados.
+
+**Entre documentos selecionados:** os Artigos anglicanos e metodistas possuem recortes formalizados próximos, e a EUB participa do recorte de imposição com fundamento próprio. São convergências delimitadas entre documentos. Três registros não equivalem a três das seis famílias: os Artigos metodistas e a EUB pertencem ao conjunto documental wesleyano/metodista.
+
+O piloto de atribuição divina e veracidade pertence à quarta etapa e é reutilizável nesta. Suas premissas A e B continuam disponíveis para uso condicional, com classificação confessional em investigação; não foram promovidas a C1 por esta revisão.
+
+## Investigação comparativa que ainda falta
+
+| Tema | Ponto de partida disponível | Trabalho antes de ampliar o escopo |
+|---|---|---|
+| S1 — conteúdo necessário à salvação | [Revisão das seis famílias](../perfis/escritura/revisao-suficiencia-escrituras.md), dois perfis implementados e EUB em cotejo | Examinar a formulação de Westminster I.6 e justificar as pontes luterana, batista e pentecostal trinitária; preservar diferenças entre leitura, prova, revelação e estabelecimento |
+| Limites à imposição | Três perfis documentais implementados | Investigar correspondências nas demais fontes e distinguir a restrição salvífica da cláusula sobre artigos de fé e de regras gerais de ensino |
+| Clareza | [Comparação inicial das seis famílias](../perfis/escritura/revisao-clareza-escrituras.md) e primeiro perfil parcial de Westminster | Separar apoio explícito, apoio contextual e lacunas para a mesma formulação. Verificar condições e sentidos antes de propor outros perfis ou uma parte comum. O corpus inicial não esgota as fontes de cada família |
+| Suficiência ampla de fé e prática | Formulações documentais examinadas na revisão de suficiência | Delimitar domínio e consequências; não identificar automaticamente essa formulação com S1 ou com restrições à imposição |
+| Inspiração, veracidade, inerrância e cânon | Piloto condicional e [inventário](revisao-escritura-fundamentos.md) | Selecionar recortes, conferir fontes e fixar contratos próprios; nenhum desses temas está concluído por associação com C1 |
+
+Uma fonte inicial sem a mesma redação não prova que a família não possua a doutrina. Quando necessário, uma ampliação identificada do corpus poderá ser proposta e revisada; não se presume que o documento inicial seja exaustivo.
+
+## Como continuar e encerrar um recorte
+
+1. Partir de uma pergunta comparativa e registrar a cobertura das seis famílias, com fontes, localizadores e lacunas. Priorizar agora as comparações pendentes de suficiência e clareza, antes de tratar um novo perfil isolado como conclusão temática.
+2. Identificar a eventual formulação compartilhada e as condições ou diferenças próprias dos documentos. Se o apoio comum ainda for insuficiente, registrar a investigação sem forçar consenso.
+3. Propor o próximo contrato com seu alcance explícito. Um primeiro perfil pode testar a modelagem, mas não substitui a comparação nem encerra o tema nas outras famílias.
+4. Após aprovação, implementar o recorte com premissas separadas, controles e fichas. Atualizar tanto a situação formal quanto a confessional.
+5. Encerrar somente o recorte selecionado quando contrato, fontes, provas aplicáveis e limites estiverem registrados. Pendências podem ser adiadas explicitamente; não passam a conclusões por omissão.
+
+A etapa continua em andamento. Seu alcance inclui os demais temas selecionados no plano, além de Escritura. Não exige reconstruir placeholders do legado nem resolver toda questão teológica para concluir um recorte delimitado.

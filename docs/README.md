@@ -22,6 +22,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Atribuição divina e veracidade | [Piloto de referência](prolegomenos/piloto-prolegomenos.md) | [Fichas](prolegomenos/prolegomenos-resultados.md) |
 | Autoridade normativa de C1 | [Contrato](prolegomenos/contrato-autoridade-normativa.md) | [Fichas](prolegomenos/autoridade-normativa-resultados.md) |
 | Pendências de Escritura e fundamentos | [Inventário da sexta etapa](prolegomenos/revisao-escritura-fundamentos.md) | Acompanhamento no inventário e no plano |
+| Escopo compartilhado e confessional da sexta etapa | [Balanço das implementações e investigações](prolegomenos/balanco-sexta-etapa.md) | Classificação atual e critérios para os próximos recortes |
 
 ## Perfis confessionais
 
