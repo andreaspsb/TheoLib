@@ -2,13 +2,13 @@
 
 Data: 10 de dezembro de 2026.
 
-**Estado:** recorte operacional aprovado pelo usuário, implementado e validado localmente em 10/12/2026, sem consultar o GitHub. Esta entrega integra a sexta etapa, conforme a [revisão de Escritura e fundamentos](revisao-escritura-fundamentos.md) e o [plano](plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais). As [fichas dos resultados](autoridade-normativa-resultados.md) documentam as oito declarações públicas. Nenhum módulo legado foi alterado para implementar este contrato.
+**Estado:** recorte operacional aprovado pelo usuário, implementado e validado localmente em 10/12/2026, sem consultar o GitHub. Esta entrega integra a sexta etapa, conforme a [revisão de Escritura e fundamentos](revisao-escritura-fundamentos.md) e o [plano](../plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais). As [fichas dos resultados](autoridade-normativa-resultados.md) documentam as oito declarações públicas. Nenhum módulo legado foi alterado para implementar este contrato.
 
 ## 1. Formulação recebida e recorte
 
 > As Escrituras do Antigo e do Novo Testamento constituem norma para a fé e o ensino cristãos.
 
-Essa é a redação de C1 na [revisão aprovada](revisao-nucleo-comum.md#c1--autoridade-das-escrituras). Este contrato estabelece um primeiro recorte operacional: como uma afirmação atribuída à Escritura fundamenta exigência de acolhimento ou proibição de endosso de um ensinamento que está no âmbito da fé e do ensino cristãos.
+Essa é a redação de C1 na [revisão aprovada](../fundamentos/revisao-nucleo-comum.md#c1--autoridade-das-escrituras). Este contrato estabelece um primeiro recorte operacional: como uma afirmação atribuída à Escritura fundamenta exigência de acolhimento ou proibição de endosso de um ensinamento que está no âmbito da fé e do ensino cristãos.
 
 O recorte distingue:
 

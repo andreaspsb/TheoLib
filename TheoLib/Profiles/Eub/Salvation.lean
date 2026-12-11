@@ -2,7 +2,7 @@ import TheoLib.Profiles.Salvation
 
 /-! Partial interpretation of EUB Confession IV, UMC Book of Discipline 2016 page.
 Revealed/established grounding remains separate from read/provable grounding.
-See docs/contrato-limites-imposicao-salvacao.md for sources and boundaries. -/
+See docs/perfis/escritura/contrato-limites-imposicao-salvacao.md for sources and boundaries. -/
 
 namespace TheoLib.Profiles.Eub
 

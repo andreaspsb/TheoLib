@@ -4,8 +4,8 @@ import TheoLib.Core.Scripture
 # Prolegomena reference pilot
 
 Divine attribution and truthfulness are supplied separately. Authorship is
-represented only in the assertive sense described in docs/piloto-prolegomenos.md.
-Sources, scope and theorem records are in docs/prolegomenos-resultados.md.
+represented only in the assertive sense described in docs/prolegomenos/piloto-prolegomenos.md.
+Sources, scope and theorem records are in docs/prolegomenos/prolegomenos-resultados.md.
 These conditional results do not prove inspiration or interpretive fidelity.
 -/
 

@@ -4,7 +4,7 @@ Data de consulta: 10 de dezembro de 2026.
 
 **Estado:** revisão documental inicial concluída, a pedido do usuário, sem consultar o GitHub. As formulações de trabalho e os encaminhamentos abaixo são propostas para revisão. Não alteram C1–C5, não aprovam um novo consenso das seis famílias e não acrescentam definições ou provas Lean.
 
-Esta análise continua a sexta etapa do [plano](plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais) e o [inventário de Escritura e fundamentos](revisao-escritura-fundamentos.md). Aplica o critério dos [fundamentos](fundamentos.md): apoio positivo no corpus das seis famílias, significado compatível e ausência de divergência relevante não resolvida. Ausência de evidência não é negação; redações diferentes não são divergência por si mesmas.
+Esta análise continua a sexta etapa do [plano](../../plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais) e o [inventário de Escritura e fundamentos](../../prolegomenos/revisao-escritura-fundamentos.md). Aplica o critério dos [fundamentos](../../fundamentos/fundamentos.md): apoio positivo no corpus das seis famílias, significado compatível e ausência de divergência relevante não resolvida. Ausência de evidência não é negação; redações diferentes não são divergência por si mesmas.
 
 ## 1. Resultado principal
 
@@ -29,7 +29,7 @@ O objeto inicial é o **conteúdo revelado e seu fundamento**, não uma condiç�
 
 ## 3. Corpus e conferência direta
 
-Foram reabertas as publicações primárias do [corpus aprovado](matriz-confessional.md), nos localizadores abaixo. As sínteses são paráfrases de trabalho, não citações literais. A conferência cobre as seções indicadas, não a história completa da doutrina ou toda a recepção de cada família.
+Foram reabertas as publicações primárias do [corpus aprovado](../../fundamentos/matriz-confessional.md), nos localizadores abaixo. As sínteses são paráfrases de trabalho, não citações literais. A conferência cobre as seções indicadas, não a história completa da doutrina ou toda a recepção de cada família.
 
 | Família/documento | Edição e localizadores | Conteúdo relevante e limite da leitura |
 |---|---|---|
@@ -41,7 +41,7 @@ Foram reabertas as publicações primárias do [corpus aprovado](matriz-confessi
 | Batista — BFM 2000 | [Publicação SBC, I; II.C e IV como contexto][B] | I apresenta a Bíblia como tesouro perfeito de instrução divina, com finalidade salvífica e função de padrão supremo de avaliação. Há apoio positivo à plenitude da instrução e à finalidade de salvação. A equivalência com a quantificação do necessário e com a regra de não imposição requer argumento adicional; a supremacia normativa não preenche automaticamente essas duas formulações. |
 | Pentecostal trinitária — Assemblies of God, EUA | [Constitution and Bylaws 2025, art. V, introdução e §1, p. impressa 9/PDF 11; §5, p. impressa 11/PDF 13][P] | A introdução afirma suficiência como regra de fé e prática; §1 apresenta inspiração e autoridade de fé e conduta. O documento distingue a Bíblia da declaração confessional, sem alegar que esta contenha toda verdade bíblica. O apoio é amplo; sua especialização ao necessário salvífico exige explicitar o domínio. §5 trata a recepção da salvação, questão diferente da suficiência do conteúdo. |
 
-A identificação do exemplar pentecostal já está na [conferência da fonte nacional](conferencia-fonte-pentecostal.md). As páginas relevantes do PDF de 112 páginas foram novamente consultadas; esta revisão não afirma ter comparado novamente o hash do arquivo. A edição da OPC e as identificações editoriais das páginas UMC são preservadas, sem presumir equivalência entre todas as revisões confessionais.
+A identificação do exemplar pentecostal já está na [conferência da fonte nacional](../../fundamentos/conferencia-fonte-pentecostal.md). As páginas relevantes do PDF de 112 páginas foram novamente consultadas; esta revisão não afirma ter comparado novamente o hash do arquivo. A edição da OPC e as identificações editoriais das páginas UMC são preservadas, sem presumir equivalência entre todas as revisões confessionais.
 
 ## 4. Formulações de trabalho e classificação proposta
 
@@ -49,7 +49,7 @@ Os rótulos S1–S3 organizam esta pesquisa. Não são novas candidatas C6–C8 
 
 | Rótulo | Formulação de trabalho | Situação recomendada |
 |---|---|---|
-| S1 — Conteúdo salvífico | Todo ensino necessário à salvação encontra fundamento nas Escrituras | Candidata em investigação. Apoio direto ou contextual relevante, mas a justificação das pontes batista e assembleiana ainda precisa ser revista para esta formulação precisa |
+| S1 — Conteúdo salvífico | Todo ensino necessário à salvação encontra fundamento nas Escrituras | Como núcleo comum, permanece em investigação, incluindo as pontes batista e assembleiana. O [recorte dos Artigos](contrato-suficiencia-conteudo-salvacao.md) foi aprovado, implementado e validado localmente. A EUB permanece em cotejo documental neste incremento |
 | S2 — Limite de imposição | O que não encontra fundamento escriturístico não deve ser imposto como artigo de fé nem ensinado como necessário à salvação | Recorte diretamente apoiado pelos Artigos VI/V e EUB IV, preservando as respectivas formas de fundamento. Não estabelecido como formulação comum das seis famílias nesta consulta |
 | S3 — Alcance mais amplo | Suficiência relativa ao necessário para fé e vida/prática | Registrar as redações e condições nos perfis documentais. Não substituir por S1 nem presumir uma definição uniforme entre os documentos |
 
@@ -96,6 +96,8 @@ A API de C1 poderá ser reutilizada onde os significados coincidirem, mas sua au
 Antes de promover S1 ao núcleo comum, revisar explicitamente as pontes assinaladas e o significado de fundamento. O desenvolvimento de S3 deverá conservar as redações e condições dos perfis, com contrato próprio se selecionado. Esses encaminhamentos são recomendações documentais, não autorização para implementar ou incluir novas premissas globais.
 
 ## 9. Registro da entrega e pendências
+
+**Continuação S1:** o usuário aprovou o [contrato detalhado de suficiência do conteúdo salvífico](contrato-suficiencia-conteudo-salvacao.md), mantendo a EUB em cotejo documental. Os dois registros dos Artigos reutilizam contexto e fundamento e distinguem a premissa positiva da norma de imposição. As [fichas](suficiencia-conteudo-salvacao-resultados.md) registram implementação, vinte e três controles novos, vinte e cinco auditorias e validação local de quatorze arquivos de testes. Não há consenso acrescentado ao núcleo.
 
 - Conferência direta das sete seções documentais principais nas seis famílias, com fontes e localizadores; apoio adicional de Augsburgo V e de 2Tm 3:15–17.
 - S1, S2 e S3 mantidas como formulações de trabalho, com justificativas e limites distintos.

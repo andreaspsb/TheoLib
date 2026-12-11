@@ -4,7 +4,7 @@ Data: 10 de dezembro de 2026.
 
 **Estado:** contrato detalhado aprovado pelo usuário, implementado e validado localmente em 10/12/2026, sem consultar o GitHub. As [fichas dos resultados](limites-imposicao-salvacao-resultados.md) registram declarações, fontes, premissas, limites e a validação do build de 84 tarefas, dos treze arquivos de testes, das vinte e nove auditorias novas e da demonstração.
 
-Esta entrega integra a sexta etapa do [plano](plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais), após a [revisão da suficiência](revisao-suficiencia-escrituras.md). A aprovação da tradução formal é para uso condicional nos perfis documentais selecionados; não promove S1–S3 ao núcleo comum.
+Esta entrega integra a sexta etapa do [plano](../../plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais), após a [revisão da suficiência](revisao-suficiencia-escrituras.md). A aprovação da tradução formal é para uso condicional nos perfis documentais selecionados; não promove S1–S3 ao núcleo comum.
 
 ## 1. Objetivo e recorte
 
@@ -14,7 +14,7 @@ O domínio será o dos ensinamentos candidatos identificados no modelo. A polít
 
 O recorte seleciona a cláusula salvífica das fontes. A restrição paralela sobre artigos de fé permanece documentada, mas não será identificada com ela nem formalizada neste incremento. Também não serão formalizadas a suficiência material integral de S1 ou as formulações amplas de fé e prática de S3.
 
-Mantêm-se os [fundamentos](fundamentos.md): biblioteca pública, manutenção pelo usuário, documentação em português, nomes e comentários em inglês, versões fixadas e validação local no WSL. Não há nova dependência, interface, serviço, dados pessoais ou requisito de escala.
+Mantêm-se os [fundamentos](../../fundamentos/fundamentos.md): biblioteca pública, manutenção pelo usuário, documentação em português, nomes e comentários em inglês, versões fixadas e validação local no WSL. Não há nova dependência, interface, serviço, dados pessoais ou requisito de escala.
 
 ## 2. Fontes e passagem ao formalismo
 

@@ -1,7 +1,8 @@
 /-!
-# Limits on presenting teachings as necessary for salvation
+# Salvation content sufficiency and limits on imposition
 
-Vocabulary for the approved contract in docs/contrato-limites-imposicao-salvacao.md.
+Vocabulary for the approved contract in docs/perfis/escritura/contrato-limites-imposicao-salvacao.md.
+Content sufficiency: docs/perfis/escritura/contrato-suficiencia-conteudo-salvacao.md.
 Grounding, semantic truth, necessity, normative prohibition and actual practice
 are supplied separately. This vocabulary asserts no common confessional premise.
 -/
@@ -66,5 +67,26 @@ theorem not_imposed_as_necessary_of_conformity (C : SalvationTeachingContext.{u}
     (hConforms : ConformsToSalvationImpositionNorm C N imposesAsNecessary)
     (t : C.Teaching) (hUnsupported : ¬ supported t) : ¬ imposesAsNecessary t :=
   hConforms t (hLimit.forbidsUnsupported t hUnsupported)
+
+/-- A supplied material-sufficiency premise, independent of imposition norms.
+The quantified domain is the supplied candidates, not a certified complete catalogue
+of all actual teachings necessary for salvation. -/
+structure SalvationContentSufficiency (C : SalvationTeachingContext.{u})
+    (supported : C.Teaching → Prop) : Prop where
+  supportsNecessary : ∀ t, C.necessaryForSalvation t → supported t
+
+/-- Apply sufficiency to a supplied necessity judgment. -/
+theorem supported_of_necessary_for_salvation (C : SalvationTeachingContext.{u})
+    (supported : C.Teaching → Prop)
+    (hSufficiency : SalvationContentSufficiency C supported) (t : C.Teaching)
+    (hNecessary : C.necessaryForSalvation t) : supported t :=
+  hSufficiency.supportsNecessary t hNecessary
+
+/-- Refute necessity using an explicit proof of no grounding, not missing records. -/
+theorem not_necessary_for_salvation_of_unsupported (C : SalvationTeachingContext.{u})
+    (supported : C.Teaching → Prop)
+    (hSufficiency : SalvationContentSufficiency C supported) (t : C.Teaching)
+    (hUnsupported : ¬ supported t) : ¬ C.necessaryForSalvation t :=
+  fun hNecessary => hUnsupported (hSufficiency.supportsNecessary t hNecessary)
 
 end TheoLib.Profiles.Salvation

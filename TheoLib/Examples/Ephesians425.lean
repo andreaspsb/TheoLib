@@ -4,7 +4,7 @@ import TheoLib.Prolegomena.Authority
 # Ephesians 4:25: a documented interpretation of the duty of truthful speech
 
 Source: NAA (SBB, 2017), Ephesians 4:25 in the context of 4:17–32.
-Interpretative contract: docs/contrato-efesios-4-25.md.
+Interpretative contract: docs/exemplos/contrato-efesios-4-25.md.
 The selected community scope does not limit the biblical meaning of neighbor
 or authorize false speech outside that scope. Duties, practice and endorsement
 are separate supplied relations. Import this example explicitly.

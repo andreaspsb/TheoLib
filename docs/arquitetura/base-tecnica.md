@@ -4,7 +4,7 @@ Verificação local: 10 de dezembro de 2026.
 
 A segunda etapa estabilizou os alvos existentes no Ubuntu/WSL 2, com Lean e Mathlib fixados em `v4.36.0`. A biblioteca, sua importação de conveniência e o executável passaram nas verificações locais, incluindo uma reconstrução dos artefatos do pacote. O workflow executou os mesmos comandos com sucesso no GitHub em 10/12/2026, no commit `984176d908b0b68975136609fb2ed67d75b30962`.
 
-**Este documento preserva o registro da etapa 2.** A etapa 3 posteriormente migrou a API e a demonstração, acrescentou testes e isolou os módulos antigos em `TheoLib.Legacy`. Para os comandos e resultados atuais, consulte o [README](../README.md) e a [migração da API](migracao-api.md). A CI citada acima não é uma validação da migração posterior.
+**Este documento preserva o registro da etapa 2.** A etapa 3 posteriormente migrou a API e a demonstração, acrescentou testes e isolou os módulos antigos em `TheoLib.Legacy`. Para os comandos e resultados atuais, consulte o [README](../../README.md) e a [migração da API](migracao-api.md). A CI citada acima não é uma validação da migração posterior.
 
 ## Alvos mantidos na etapa 2
 
@@ -26,7 +26,7 @@ Os quatro avisos de variáveis não utilizadas foram resolvidos com nomes que ex
 
 O build agora falha diante de avisos (`--wfail`); a verificação de importação usa `warningAsError`. Os linters não foram desativados.
 
-A execução do demonstrador verifica que o programa funciona. Suas mensagens não são evidência de que os placeholders atuais representam provas substantivas das doutrinas anunciadas. A modelagem teológica permanece sujeita aos [fundamentos](fundamentos.md).
+A execução do demonstrador verifica que o programa funciona. Suas mensagens não são evidência de que os placeholders atuais representam provas substantivas das doutrinas anunciadas. A modelagem teológica permanece sujeita aos [fundamentos](../fundamentos/fundamentos.md).
 
 ## Verificação local realizada na etapa 2
 
@@ -51,7 +51,7 @@ Resultados observados:
 
 O repositório permanece no Windows. A toolchain executada é a do Ubuntu/WSL; neste checkout, `.lake` aponta para um cache no sistema de arquivos Linux. O cache nativo Windows anterior continua preservado em `.lake-windows-v4.29.1`, ignorado pelo Git.
 
-A falha nativa anterior foi associada a bloqueios de DLLs sem assinatura pelo Smart App Control. A configuração WSL foi validada como caminho operacional; esta etapa não alterou as proteções do Windows. As instruções de instalação, uso do checkout e cache estão no [README](../README.md#build).
+A falha nativa anterior foi associada a bloqueios de DLLs sem assinatura pelo Smart App Control. A configuração WSL foi validada como caminho operacional; esta etapa não alterou as proteções do Windows. As instruções de instalação, uso do checkout e cache estão no [README](../../README.md#build).
 
 ## Integração contínua
 

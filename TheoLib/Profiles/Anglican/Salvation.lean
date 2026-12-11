@@ -1,8 +1,9 @@
 import TheoLib.Profiles.Salvation
 
 /-! Partial interpretation of Article VI, Church of England BCP publication.
-Only the limit on presenting teachings as necessary for salvation is selected.
-See docs/contrato-limites-imposicao-salvacao.md for sources and boundaries. -/
+Material sufficiency and the limit on imposition are supplied independently.
+Sources and boundaries: docs/perfis/escritura/contrato-limites-imposicao-salvacao.md
+and docs/perfis/escritura/contrato-suficiencia-conteudo-salvacao.md. -/
 
 namespace TheoLib.Profiles.Anglican
 
@@ -14,5 +15,10 @@ universe u
 structure SalvationImposition (C : SalvationTeachingContext.{u})
     (G : ArticlesGrounding C) (N : SalvationImpositionNorm C) : Prop where
   limit : SalvationImpositionLimit C G.supported N
+
+/-- Explicit Article VI sufficiency premise, separate from its imposition limit. -/
+structure SalvationSufficiency (C : SalvationTeachingContext.{u})
+    (G : ArticlesGrounding C) : Prop where
+  sufficiency : SalvationContentSufficiency C G.supported
 
 end TheoLib.Profiles.Anglican

@@ -16,7 +16,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## D1 — Contexto de fatos
 
-**Declaração:** [`TheoLib.Profiles.BaptismContext`](../TheoLib/Profiles/Baptism.lean#L16).
+**Declaração:** [`TheoLib.Profiles.BaptismContext`](../../../TheoLib/Profiles/Baptism.lean#L16).
 
 **Conteúdo:** dado `O : Ontology`, fornece quatro predicados sobre `O.Person`: profissão de fé e obediência, condição de filho pequeno, existência de genitor crente e crença em Cristo. O critério `admissible : O.Person → Prop` é fornecido separadamente para cada perfil.
 
@@ -26,7 +26,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## P1 — Premissas Westminster
 
-**Declaração:** [`TheoLib.Profiles.Westminster.BaptismRecipients`](../TheoLib/Profiles/Westminster/Baptism.lean#L18).
+**Declaração:** [`TheoLib.Profiles.Westminster.BaptismRecipients`](../../../TheoLib/Profiles/Westminster/Baptism.lean#L18).
 
 **Conteúdo formal:**
 
@@ -39,7 +39,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## P2 — Premissa BFM 2000
 
-**Declaração:** [`TheoLib.Profiles.Bfm2000.BaptismRecipients`](../TheoLib/Profiles/Bfm2000/Baptism.lean#L18).
+**Declaração:** [`TheoLib.Profiles.Bfm2000.BaptismRecipients`](../../../TheoLib/Profiles/Bfm2000/Baptism.lean#L18).
 
 **Conteúdo formal:** `requiresBelief : ∀ p, admissible p → C.believesInChrist p`.
 
@@ -49,7 +49,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## R1 — Admissibilidade por profissão, no recorte Westminster
 
-**Declaração e prova:** [`Westminster.admissible_of_profession`](../TheoLib/Profiles/Westminster/Baptism.lean#L23).
+**Declaração e prova:** [`Westminster.admissible_of_profession`](../../../TheoLib/Profiles/Westminster/Baptism.lean#L23).
 
 **Enunciado:** dados `C`, um critério `admissible`, a prova `hProfile : Westminster.BaptismRecipients C admissible`, uma pessoa `p` e `hProfession : C.professesFaithAndObedience p`, conclui-se `admissible p`.
 
@@ -57,7 +57,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## R2 — Admissibilidade do filho pequeno de genitor crente
 
-**Declaração e prova:** [`Westminster.admissible_of_infant_and_believing_parent`](../TheoLib/Profiles/Westminster/Baptism.lean#L29).
+**Declaração e prova:** [`Westminster.admissible_of_infant_and_believing_parent`](../../../TheoLib/Profiles/Westminster/Baptism.lean#L29).
 
 **Enunciado:** dados P1, `hInfant : C.isInfant p` e `hParent : C.hasBelievingParent p`, conclui-se `admissible p`.
 
@@ -67,7 +67,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## R3 — Não admissibilidade sob ausência de crença
 
-**Declaração e prova:** [`Bfm2000.not_admissible_of_not_believing`](../TheoLib/Profiles/Bfm2000/Baptism.lean#L22).
+**Declaração e prova:** [`Bfm2000.not_admissible_of_not_believing`](../../../TheoLib/Profiles/Bfm2000/Baptism.lean#L22).
 
 **Enunciado:** dados P2 e `hNotBelieving : ¬ C.believesInChrist p`, conclui-se `¬ admissible p`.
 
@@ -77,7 +77,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## R4 — Comparação de critérios sobre os mesmos fatos
 
-**Declaração e prova:** [`Comparison.admissibility_differs`](../TheoLib/Profiles/Comparison/BaptismRecipients.lean#L14).
+**Declaração e prova:** [`Comparison.admissibility_differs`](../../../TheoLib/Profiles/Comparison/BaptismRecipients.lean#L14).
 
 **Enunciado:** sobre o mesmo contexto `C`, dados `admissibleW`, `admissibleB`, os registros P1 e P2 correspondentes, e uma pessoa que satisfaz `isInfant`, `hasBelievingParent` e `¬ believesInChrist`, conclui-se `admissibleW p ∧ ¬ admissibleB p`.
 
@@ -87,7 +87,7 @@ As assinaturas completas e as provas estão nos arquivos vinculados. Cada ficha 
 
 ## Exemplos e contramodelos
 
-O [arquivo de controles](../tests/ConfessionalProfiles.lean) fornece contextos e critérios artificiais. Os nomes dos indivíduos identificam papéis locais do exemplo.
+O [arquivo de controles](../../../tests/ConfessionalProfiles.lean) fornece contextos e critérios artificiais. Os nomes dos indivíduos identificam papéis locais do exemplo.
 
 | Pessoa no contexto principal | Professa fé e obediência | Filho pequeno | Genitor crente | Crê | Critério W | Critério B |
 |---|---|---|---|---|---|---|
@@ -108,7 +108,7 @@ A classificação do [contrato](perfis-confessionais.md#compartilhado-específic
 
 O novo arquivo contém quinze controles e dezenove asserções de dependências, incluindo os quatro resultados públicos. A inspeção das assinaturas e dos campos complementa `#print axioms`: a ausência de axiomas adicionais não elimina as premissas confessionais fornecidas como argumentos.
 
-Os comandos do [README](../README.md#build) cobrem build, dez arquivos de testes e demonstrador no WSL. O workflow inclui o novo controle e preserva os filtros de caminhos. A CI poderá ser acompanhada pelo usuário no VS Code, sem consulta automática ao GitHub.
+Os comandos do [README](../../../README.md#build) cobrem build, dez arquivos de testes e demonstrador no WSL. O workflow inclui o novo controle e preserva os filtros de caminhos. A CI poderá ser acompanhada pelo usuário no VS Code, sem consulta automática ao GitHub.
 
 [W]: https://www.opc.org/wcf.html
 [B]: https://bfm.sbc.net/bfm2000/

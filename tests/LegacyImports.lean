@@ -14,6 +14,8 @@ Its declarations remain historical; these checks do not endorse their semantics.
 #check TheoLib.Profiles.Anglican.SalvationImposition
 #check TheoLib.Profiles.MethodistArticles.SalvationImposition
 #check TheoLib.Profiles.Eub.SalvationImposition
+#check TheoLib.Profiles.Anglican.SalvationSufficiency
+#check TheoLib.Profiles.MethodistArticles.SalvationSufficiency
 #check TheoLib.Legacy.God
 #check TheoLib.Legacy.Person
 #check TheoLib.Legacy.Time

@@ -2,7 +2,7 @@
 
 Data: 10 de dezembro de 2026.
 
-**Estado:** etapa 4 concluída em 10/12/2026. O contrato aprovado pelo usuário foi implementado e validado no WSL e na [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745), no commit `8c8a9d0aff77c63adc977364e2d841431e8d724e`. Passaram build, nove arquivos de testes e demonstração. As [fichas dos resultados](prolegomenos-resultados.md) registram fontes, interpretação, hipóteses e limites. O documento segue os [fundamentos](fundamentos.md), os [limites aprovados de C1](revisao-nucleo-comum.md#c1--autoridade-das-escrituras) e o [plano](plano-longo-prazo.md#4-concluir-um-primeiro-módulo-de-referência).
+**Estado:** etapa 4 concluída em 10/12/2026. O contrato aprovado pelo usuário foi implementado e validado no WSL e na [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745), no commit `8c8a9d0aff77c63adc977364e2d841431e8d724e`. Passaram build, nove arquivos de testes e demonstração. As [fichas dos resultados](prolegomenos-resultados.md) registram fontes, interpretação, hipóteses e limites. O documento segue os [fundamentos](../fundamentos/fundamentos.md), os [limites aprovados de C1](../fundamentos/revisao-nucleo-comum.md#c1--autoridade-das-escrituras) e o [plano](../plano-longo-prazo.md#4-concluir-um-primeiro-módulo-de-referência).
 
 ## Objetivo e limites
 
@@ -27,7 +27,7 @@ A alternativa recomendada foi aprovada e implementada: um modelo parametrizado p
 
 ## Vocabulário e duas premissas
 
-Os contratos abaixo estão implementados em [Prolegomena/Scripture.lean](../TheoLib/Prolegomena/Scripture.lean):
+Os contratos abaixo estão implementados em [Prolegomena/Scripture.lean](../../TheoLib/Prolegomena/Scripture.lean):
 
 | Elemento | Significado operacional |
 |---|---|
@@ -110,7 +110,7 @@ Não derivar B de uma interpretação de Tito usando, no mesmo passo e sem expli
 | `TheoLib/Prolegomena.lean` | Entrada do piloto |
 | `TheoLib.lean` | Reexportação dos resultados condicionais; sem fornecer premissas globais |
 | `tests/ProlegomenaModels.lean` | Modelos positivos, contramodelos e auditoria de dependências |
-| `docs/prolegomenos-resultados.md` | Fonte, escopo, interpretação, hipóteses, enunciado e validação para cada resultado público |
+| `docs/prolegomenos/prolegomenos-resultados.md` | Fonte, escopo, interpretação, hipóteses, enunciado e validação para cada resultado público |
 
 O caminho `TheoLib.Prolegomena.Scripture` foi reutilizado para a nova implementação. O material antigo continua exclusivamente em `TheoLib.Legacy.Prolegomena.Scripture`; o reaproveitamento do caminho não preserva a API ou o significado antigos. A documentação de migração e os testes de isolamento foram atualizados.
 

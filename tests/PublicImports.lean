@@ -41,6 +41,11 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Profiles.Anglican.SalvationImposition
 #check TheoLib.Profiles.MethodistArticles.SalvationImposition
 #check TheoLib.Profiles.Eub.SalvationImposition
+#check TheoLib.Profiles.Salvation.SalvationContentSufficiency
+#check TheoLib.Profiles.Salvation.supported_of_necessary_for_salvation
+#check TheoLib.Profiles.Salvation.not_necessary_for_salvation_of_unsupported
+#check TheoLib.Profiles.Anglican.SalvationSufficiency
+#check TheoLib.Profiles.MethodistArticles.SalvationSufficiency
 
 /-- error: Unknown identifier `TheoLib.God` -/
 #guard_msgs in

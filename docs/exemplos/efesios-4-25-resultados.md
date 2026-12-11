@@ -2,7 +2,7 @@
 
 Data: 10 de dezembro de 2026.
 
-O [contrato interpretativo](contrato-efesios-4-25.md) foi aprovado pelo usuário antes da implementação. A fonte primária, a edição NAA/SBB de 2017, o contexto de 4:17–32 e as escolhas interpretativas estão nas seções 2–3 desse contrato. A implementação está em [Ephesians425.lean](../TheoLib/Examples/Ephesians425.lean); os controles, em [tests/Ephesians425.lean](../tests/Ephesians425.lean).
+O [contrato interpretativo](contrato-efesios-4-25.md) foi aprovado pelo usuário antes da implementação. A fonte primária, a edição NAA/SBB de 2017, o contexto de 4:17–32 e as escolhas interpretativas estão nas seções 2–3 desse contrato. A implementação está em [Ephesians425.lean](../../TheoLib/Examples/Ephesians425.lean); os controles, em [tests/Ephesians425.lean](../../tests/Ephesians425.lean).
 
 ## Convenções e alcance
 

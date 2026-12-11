@@ -6,7 +6,7 @@ O usuário aprovou o [contrato detalhado](contrato-limites-imposicao-salvacao.md
 
 ## Convenções
 
-O vocabulário e os dois teoremas genéricos estão em [Profiles/Salvation.lean](../TheoLib/Profiles/Salvation.lean), namespace `TheoLib.Profiles.Salvation`. Os três registros documentais têm namespaces próprios em `TheoLib.Profiles.Anglican`, `TheoLib.Profiles.MethodistArticles` e `TheoLib.Profiles.Eub`.
+O vocabulário e os dois teoremas genéricos estão em [Profiles/Salvation.lean](../../../TheoLib/Profiles/Salvation.lean), namespace `TheoLib.Profiles.Salvation`. Os três registros documentais têm namespaces próprios em `TheoLib.Profiles.Anglican`, `TheoLib.Profiles.MethodistArticles` e `TheoLib.Profiles.Eub`.
 
 `import TheoLib.Profiles`, `import TheoLib` e `import TheoLib.Basic` disponibilizam essas declarações. Importá-las não fornece provas de leis ou conformidade. O núcleo, Prolegômenos e o legado permanecem independentes dos novos perfis; o exemplo de Efésios continua sob importação explícita.
 
@@ -76,9 +76,9 @@ O vocabulário e os dois teoremas genéricos estão em [Profiles/Salvation.lean]
 
 | Declaração | Arquivo e fonte | Prova fornecida explicitamente |
 |---|---|---|
-| `Anglican.SalvationImposition C G N` | [Anglican/Salvation.lean](../TheoLib/Profiles/Anglican/Salvation.lean), Artigos VI | `limit : SalvationImpositionLimit C G.supported N`, para `ArticlesGrounding` |
-| `MethodistArticles.SalvationImposition C G N` | [MethodistArticles/Salvation.lean](../TheoLib/Profiles/MethodistArticles/Salvation.lean), Artigos V | Mesmo formato selecionado, com registro documental próprio e `ArticlesGrounding` |
-| `Eub.SalvationImposition C G N` | [Eub/Salvation.lean](../TheoLib/Profiles/Eub/Salvation.lean), EUB IV | `limit : SalvationImpositionLimit C G.supported N`, para `EubGrounding` |
+| `Anglican.SalvationImposition C G N` | [Anglican/Salvation.lean](../../../TheoLib/Profiles/Anglican/Salvation.lean), Artigos VI | `limit : SalvationImpositionLimit C G.supported N`, para `ArticlesGrounding` |
+| `MethodistArticles.SalvationImposition C G N` | [MethodistArticles/Salvation.lean](../../../TheoLib/Profiles/MethodistArticles/Salvation.lean), Artigos V | Mesmo formato selecionado, com registro documental próprio e `ArticlesGrounding` |
+| `Eub.SalvationImposition C G N` | [Eub/Salvation.lean](../../../TheoLib/Profiles/Eub/Salvation.lean), EUB IV | `limit : SalvationImpositionLimit C G.supported N`, para `EubGrounding` |
 
 Os três registros são estruturas em `Prop`, sem instâncias globais. O campo `limit` não demonstra a premissa a partir do texto: recebe sua prova para o modelo considerado. Igualdade do formato de uma restrição não estabelece identidade completa de tradições ou documentos. Nenhum registro acrescenta suficiência material, autorização positiva ou o conjunto inteiro da doutrina de Escritura.
 
@@ -108,7 +108,7 @@ Os três registros são estruturas em `Prop`, sem instâncias globais. O campo `
 
 ## Controles e correspondência com o contrato
 
-[SalvationImposition.lean](../tests/SalvationImposition.lean) importa `TheoLib.Profiles`, verificando a exposição agregada. Os modelos são sintéticos e não identificam os candidatos com doutrinas religiosas reais.
+[SalvationImposition.lean](../../../tests/SalvationImposition.lean) importa `TheoLib.Profiles`, verificando a exposição agregada. Os modelos são sintéticos e não identificam os candidatos com doutrinas religiosas reais.
 
 | Grupos do contrato | Evidências principais |
 |---|---|

@@ -16,7 +16,7 @@ Em cada ficha, o código vinculado fornece a assinatura integral e a definição
 
 ## D1 — Atribuição divina
 
-**Declaração:** [`DivineAffirmationModel`](../TheoLib/Prolegomena/Scripture.lean#L17).
+**Declaração:** [`DivineAffirmationModel`](../../TheoLib/Prolegomena/Scripture.lean#L17).
 
 **Conteúdo formal:** dado `S : ScriptureModel`, o campo `affirms : S.Claim → Prop` representa a atribuição de uma afirmação a Deus. Os identificadores e significados são os de `S`; não se cria uma segunda interpretação formal silenciosamente.
 
@@ -26,7 +26,7 @@ Em cada ficha, o código vinculado fornece a assinatura integral e a definição
 
 ## P1 — Ponte de autoria em sentido assertivo
 
-**Declaração:** [`ScripturalAffirmationsAreDivine`](../TheoLib/Prolegomena/Scripture.lean#L22).
+**Declaração:** [`ScripturalAffirmationsAreDivine`](../../TheoLib/Prolegomena/Scripture.lean#L22).
 
 **Conteúdo formal:** `toDivine : ∀ c, S.affirmed c → D.affirms c`.
 
@@ -38,7 +38,7 @@ Em cada ficha, o código vinculado fornece a assinatura integral e a definição
 
 ## P2 — Veracidade das afirmações divinas
 
-**Declaração:** [`DivineTruthfulness`](../TheoLib/Prolegomena/Scripture.lean#L28).
+**Declaração:** [`DivineTruthfulness`](../../TheoLib/Prolegomena/Scripture.lean#L28).
 
 **Conteúdo formal:** `sound : ∀ c, D.affirms c → S.meaning c`.
 
@@ -50,7 +50,7 @@ Em cada ficha, o código vinculado fornece a assinatura integral e a definição
 
 ## R1 — Veracidade escriturística sob A e B
 
-**Declaração e prova:** [`scripture_truthfulness_of_divine_affirmations`](../TheoLib/Prolegomena/Scripture.lean#L34).
+**Declaração e prova:** [`scripture_truthfulness_of_divine_affirmations`](../../TheoLib/Prolegomena/Scripture.lean#L34).
 
 **Enunciado:** dados `S`, `D`, `hAuthorship : ScripturalAffirmationsAreDivine S D` e `hTruthfulness : DivineTruthfulness S D`, o modelo satisfaz `ScriptureTruthfulness S`.
 
@@ -58,11 +58,11 @@ Em cada ficha, o código vinculado fornece a assinatura integral e a definição
 
 **Fontes e justificativa:** a composição é uma consequência lógica das premissas P1 e P2, cuja fundamentação e alcance estão nas fichas anteriores. Não é atribuída como frase literal a uma fonte bíblica ou confessional.
 
-**Escopo e limites:** resultado condicional, sem inclusão automática de A ou B no núcleo doutrinário. A conclusão não foi inserida como campo das hipóteses. Os controles positivos e os dois contramodelos de insuficiência estão em [ProlegomenaModels](../tests/ProlegomenaModels.lean).
+**Escopo e limites:** resultado condicional, sem inclusão automática de A ou B no núcleo doutrinário. A conclusão não foi inserida como campo das hipóteses. Os controles positivos e os dois contramodelos de insuficiência estão em [ProlegomenaModels](../../tests/ProlegomenaModels.lean).
 
 ## R2 — Aplicação a uma afirmação atribuída
 
-**Declaração e prova:** [`scriptural_claim_holds`](../TheoLib/Prolegomena/Scripture.lean#L41).
+**Declaração e prova:** [`scriptural_claim_holds`](../../TheoLib/Prolegomena/Scripture.lean#L41).
 
 **Enunciado:** sob as mesmas hipóteses de R1, para `c : S.Claim` e `hc : S.affirmed c`, conclui-se `S.meaning c`.
 
@@ -74,7 +74,7 @@ Em cada ficha, o código vinculado fornece a assinatura integral e a definição
 
 ## R3 — Incompatibilidade de interpretações afirmadas
 
-**Declaração e prova:** [`incompatible_scriptural_claims_not_both_affirmed`](../TheoLib/Prolegomena/Scripture.lean#L50).
+**Declaração e prova:** [`incompatible_scriptural_claims_not_both_affirmed`](../../TheoLib/Prolegomena/Scripture.lean#L50).
 
 **Enunciado:** sob A e B, para `c d : S.Claim`, dada `hIncompatible : S.meaning c → S.meaning d → False`, conclui-se `¬ (S.affirmed c ∧ S.affirmed d)`.
 
@@ -86,13 +86,13 @@ Em cada ficha, o código vinculado fornece a assinatura integral e a definição
 
 ## Exemplos, inspeção e reprodução
 
-O [demonstrador](../Main.lean) fornece separadamente A e B para uma afirmação sobre a distinção entre dois indivíduos de um modelo artificial. Sua veracidade escriturística é obtida por R1, e a afirmação particular por R2. As cinco provas do demonstrador são auditadas em [DemoImports](../tests/DemoImports.lean).
+O [demonstrador](../../Main.lean) fornece separadamente A e B para uma afirmação sobre a distinção entre dois indivíduos de um modelo artificial. Sua veracidade escriturística é obtida por R1, e a afirmação particular por R2. As cinco provas do demonstrador são auditadas em [DemoImports](../../tests/DemoImports.lean).
 
-Os nove controles de [ProlegomenaModels](../tests/ProlegomenaModels.lean) incluem aplicações positivas, os dois contramodelos de insuficiência, interpretação falsa não afirmada, relato sem endosso e incompatibilidade explícita. O arquivo contém doze asserções de ausência de axiomas: nove controles e três teoremas públicos.
+Os nove controles de [ProlegomenaModels](../../tests/ProlegomenaModels.lean) incluem aplicações positivas, os dois contramodelos de insuficiência, interpretação falsa não afirmada, relato sem endosso e incompatibilidade explícita. O arquivo contém doze asserções de ausência de axiomas: nove controles e três teoremas públicos.
 
 Além das asserções de `#print axioms`, inspecionar as assinaturas: A e B são hipóteses ordinárias, mesmo quando a lista de axiomas adicionais é vazia. Seus campos e os significados dos modelos foram revisados, evitando esconder a conclusão nas definições das premissas.
 
-Os comandos de build, os nove arquivos de testes e a execução do demonstrador estão no [README](../README.md#build). Lean e Mathlib permanecem fixados em `v4.36.0`. A [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745) verifica este piloto; os resultados da etapa 3 permanecem registros históricos separados.
+Os comandos de build, os nove arquivos de testes e a execução do demonstrador estão no [README](../../README.md#build). Lean e Mathlib permanecem fixados em `v4.36.0`. A [execução nº 8 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48658679745) verifica este piloto; os resultados da etapa 3 permanecem registros históricos separados.
 
 [TM]: https://www.bible.com/pt/bible/1840/2TI.3.16-17.NAA
 [PE]: https://www.bible.com/pt/bible/1840/2PE.1.19-21.NAA

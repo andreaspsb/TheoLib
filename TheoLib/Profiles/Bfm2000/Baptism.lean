@@ -5,7 +5,7 @@ import TheoLib.Profiles.Baptism
 
 The necessary belief condition interprets BFM VII, SBC publication, in the
 restricted recipient criterion. Its converse is not asserted by this record.
-See docs/perfis-confessionais.md and docs/perfis-confessionais-resultados.md.
+See docs/perfis/batismo/perfis-confessionais.md and docs/perfis/batismo/perfis-confessionais-resultados.md.
 -/
 
 namespace TheoLib.Profiles.Bfm2000

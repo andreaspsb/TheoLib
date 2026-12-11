@@ -1,0 +1,59 @@
+# Documentação do TheoLib
+
+O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvolvimento. A documentação abaixo está agrupada por assunto, mantendo os nomes dos arquivos e a distinção entre decisões, contratos, resultados verificados e registros históricos.
+
+## Fundamentos e fontes
+
+- [Identidade, limites e regras editoriais](fundamentos/fundamentos.md).
+- [Matriz confessional e corpus aprovado](fundamentos/matriz-confessional.md).
+- [Revisão das formulações C1–C5 e do vocabulário C6](fundamentos/revisao-nucleo-comum.md).
+- [Conferência da fonte pentecostal trinitária](fundamentos/conferencia-fonte-pentecostal.md).
+
+## Base técnica e arquitetura
+
+- [Estabilização da base técnica](arquitetura/base-tecnica.md).
+- [Desenho e implementação do núcleo conceitual](arquitetura/nucleo-conceitual.md).
+- [Migração da API e suas continuações](arquitetura/migracao-api.md).
+
+## Prolegômenos
+
+| Assunto | Contrato ou revisão | Resultados |
+|---|---|---|
+| Atribuição divina e veracidade | [Piloto de referência](prolegomenos/piloto-prolegomenos.md) | [Fichas](prolegomenos/prolegomenos-resultados.md) |
+| Autoridade normativa de C1 | [Contrato](prolegomenos/contrato-autoridade-normativa.md) | [Fichas](prolegomenos/autoridade-normativa-resultados.md) |
+| Pendências de Escritura e fundamentos | [Inventário da sexta etapa](prolegomenos/revisao-escritura-fundamentos.md) | Acompanhamento no inventário e no plano |
+
+## Perfis confessionais
+
+### Batismo
+
+- [Contrato parcial Westminster × BFM 2000](perfis/batismo/perfis-confessionais.md).
+- [Resultados e controles](perfis/batismo/perfis-confessionais-resultados.md).
+
+### Escritura e salvação
+
+| Assunto | Contrato ou revisão | Resultados |
+|---|---|---|
+| Suficiência: conteúdo, imposição e alcance | [Revisão documental das seis famílias](perfis/escritura/revisao-suficiencia-escrituras.md) | Classificação e pendências na própria revisão |
+| Limites à imposição salvífica | [Contrato dos três perfis](perfis/escritura/contrato-limites-imposicao-salvacao.md) | [Fichas](perfis/escritura/limites-imposicao-salvacao-resultados.md) |
+| Suficiência do conteúdo necessário à salvação | [Contrato dos Artigos anglicanos e metodistas](perfis/escritura/contrato-suficiencia-conteudo-salvacao.md) | [Fichas](perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) |
+
+Os perfis são documentais e parciais; importar seus registros não fornece suas premissas. A EUB permanece somente em cotejo documental no incremento de suficiência positiva, conservando seu perfil de imposição anterior.
+
+## Exemplos de aplicação
+
+- [Contrato interpretativo de Efésios 4:25](exemplos/contrato-efesios-4-25.md).
+- [Resultados, controles e limites](exemplos/efesios-4-25-resultados.md).
+
+## Histórico
+
+- [Handoff anterior à migração](historico/HANDOFF-CODEX.md).
+- [Análise exploratória de ontologias, de maio de 2026](historico/ontologies-analysis.md).
+
+Esses registros conservam contexto de fases anteriores. Versões, arquitetura, propostas e alegações históricas devem ser lidas como registros datados; não substituem os fundamentos atuais, o plano ou o código do checkout.
+
+## Convenção de manutenção
+
+Novos documentos devem entrar no grupo correspondente e neste índice. Contratos registram interpretações e hipóteses; fichas registram enunciados, limites e validações efetivamente executadas. O plano acompanha o estado das etapas, sem transformar planos ou exemplos em provas concluídas.
+
+A reorganização por assunto preservou nomes e conteúdo, ajustando caminhos relativos e referências nos comentários Lean. Ela não altera o significado das decisões ou a classificação doutrinária dos documentos.

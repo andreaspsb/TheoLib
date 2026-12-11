@@ -4,15 +4,15 @@ Data: 10 de dezembro de 2026.
 
 **Estado:** etapa 3 concluída em 10/12/2026. O desenho aprovado e seus cinco incrementos, incluindo a migração autorizada, foram implementados e validados no WSL e na [execução nº 6 da CI](https://github.com/andreaspsb/TheoLib/actions/runs/48623943323), no commit `11aa96b9a055fa249a32e1e12719505b53e1e165`. Os registros abaixo distinguem as validações de cada incremento e o encerramento integral.
 
-Este desenho segue os [fundamentos](fundamentos.md), os limites de C1–C5 na [revisão documental](revisao-nucleo-comum.md) e a [terceira etapa do plano](plano-longo-prazo.md#3-reconstruir-o-núcleo-conceitual). A aprovação documental das cinco formulações permanece válida; este texto não lhes atribui uma formalização concluída.
+Este desenho segue os [fundamentos](../fundamentos/fundamentos.md), os limites de C1–C5 na [revisão documental](../fundamentos/revisao-nucleo-comum.md) e a [terceira etapa do plano](../plano-longo-prazo.md#3-reconstruir-o-núcleo-conceitual). A aprovação documental das cinco formulações permanece válida; este texto não lhes atribui uma formalização concluída.
 
 ## Primeiro incremento: ontologia
 
-O código de [Ontology](../TheoLib/Core/Ontology.lean) implementa os cinco campos especificados e os predicados derivados `Ontology.IsDivinePerson` e `Ontology.HasHumanNature`. Cada predicado exige uma relação com uma natureza e sua classificação correspondente. Não há axiomas teológicos, instâncias globais de perfil, exigência de domínio habitado ou igualdade decidível.
+O código de [Ontology](../../TheoLib/Core/Ontology.lean) implementa os cinco campos especificados e os predicados derivados `Ontology.IsDivinePerson` e `Ontology.HasHumanNature`. Cada predicado exige uma relação com uma natureza e sua classificação correspondente. Não há axiomas teológicos, instâncias globais de perfil, exigência de domínio habitado ou igualdade decidível.
 
 A importação `import TheoLib.Core` agrega ontologia, tempo, afirmações escriturísticas interpretadas e contextos com nomes. Nos primeiros incrementos, a raiz ainda preservava a API antiga; desde o quinto incremento, `import TheoLib` e `import TheoLib.Basic` também expõem somente o novo núcleo. O material anterior exige `import TheoLib.Legacy`.
 
-Os [controles](../tests/CoreModels.lean) incluem domínios vazio, unitário e de números naturais, duas pessoas distintas, uma pessoa com duas naturezas distintas e contramodelos para igualdade universal e exclusividade entre atribuição divina e humana. Também verificam que as classificações e as relações precisam corresponder: possuir alguma natureza não basta para satisfazer qualquer classificação.
+Os [controles](../../tests/CoreModels.lean) incluem domínios vazio, unitário e de números naturais, duas pessoas distintas, uma pessoa com duas naturezas distintas e contramodelos para igualdade universal e exclusividade entre atribuição divina e humana. Também verificam que as classificações e as relações precisam corresponder: possuir alguma natureza não basta para satisfazer qualquer classificação.
 
 Os usos de `True` e `False` nesses modelos são tabelas de relações concretas para exemplos artificiais. Não representam os placeholders doutrinários antigos nem pretendem demonstrar C2 ou C3. As treze provas têm auditoria de dependências com `#guard_msgs` e `#print axioms`, configurada para rejeitar a introdução de axiomas nas provas dos controles.
 
@@ -33,13 +33,13 @@ Esse registro descreve a entrega do primeiro incremento. A continuação tempora
 
 ## Segundo incremento: tempo e estados
 
-Implementação autorizada pelo usuário em 10/12/2026. O módulo [Temporal](../TheoLib/Core/Temporal.lean) adiciona `TemporalModel`, com momentos e existência temporal, e `StateModel`, uma extensão opcional com um domínio próprio de estados e uma relação `stateAt`. Os domínios de pessoas, momentos e estados admitem parâmetros de universo independentes. Não há ordem temporal, exigência de domínio habitado nem igualdade decidível na API.
+Implementação autorizada pelo usuário em 10/12/2026. O módulo [Temporal](../../TheoLib/Core/Temporal.lean) adiciona `TemporalModel`, com momentos e existência temporal, e `StateModel`, uma extensão opcional com um domínio próprio de estados e uma relação `stateAt`. Os domínios de pessoas, momentos e estados admitem parâmetros de universo independentes. Não há ordem temporal, exigência de domínio habitado nem igualdade decidível na API.
 
 As propriedades `StateModel.RespectsExistence` (um estado atribuído implica existência naquele momento) e `StateModel.Exclusive` (no máximo um estado por pessoa e momento) são proposições fornecidas separadamente. Exclusividade não exige que todos possuam algum estado, nem que um estado persista entre momentos.
 
 O resultado condicional `moments_ne_of_distinct_states` demonstra que, sob exclusividade, dois estados distintos atribuídos à mesma pessoa exigem momentos distintos. Esse resultado não estabelece uma ordem entre os momentos.
 
-Os dez [controles temporais](../tests/TemporalModels.lean) cobrem mudança de estado com existência nos dois momentos, ausência de persistência automática, domínio temporal vazio, uma pessoa sem existência temporal, existência sem estado atribuído e modelos que refutam as duas propriedades opcionais. O modelo de mudança satisfaz tanto `RespectsExistence` quanto `Exclusive`: a mudança pode ser representada com essas leis. Os nomes dos momentos são rótulos; não constituem uma relação de anterioridade.
+Os dez [controles temporais](../../tests/TemporalModels.lean) cobrem mudança de estado com existência nos dois momentos, ausência de persistência automática, domínio temporal vazio, uma pessoa sem existência temporal, existência sem estado atribuído e modelos que refutam as duas propriedades opcionais. O modelo de mudança satisfaz tanto `RespectsExistence` quanto `Exclusive`: a mudança pode ser representada com essas leis. Os nomes dos momentos são rótulos; não constituem uma relação de anterioridade.
 
 Uma atribuição de estado sem existência temporal é permitida pelo vocabulário, mas o respectivo contramodelo refuta `RespectsExistence`. Dois estados distintos no mesmo momento são permitidos pelo vocabulário, mas o respectivo contramodelo refuta `Exclusive`. Esses exemplos identificam a necessidade das premissas, sem apresentá-los como modelos teológicos adequados.
 
@@ -61,11 +61,11 @@ Na conclusão deste incremento, a verificação remota ainda aguardava publicaç
 
 ## Terceiro incremento: afirmação, interpretação e verdade
 
-Implementação autorizada pelo usuário em 10/12/2026. O módulo [Scripture](../TheoLib/Core/Scripture.lean) implementa `ScriptureModel` com os campos `Claim`, `meaning` e `affirmed`, sem importar a ontologia ou os módulos antigos. Não exige afirmações existentes, igualdade decidível ou uma interpretação textual global.
+Implementação autorizada pelo usuário em 10/12/2026. O módulo [Scripture](../../TheoLib/Core/Scripture.lean) implementa `ScriptureModel` com os campos `Claim`, `meaning` e `affirmed`, sem importar a ontologia ou os módulos antigos. Não exige afirmações existentes, igualdade decidível ou uma interpretação textual global.
 
 `ScriptureTruthfulness S` é um registro de provas em `Prop`, fornecido explicitamente. O teorema `affirmed_claim_holds` aplica essa premissa a uma afirmação atribuída pelo modelo. Não demonstra a própria premissa nem a fidelidade da interpretação, e não promove C1 a uma hipótese universal de veracidade. A decomposição em autoria e veracidade divina pertence ao piloto da etapa 4.
 
-Os dez [controles escriturísticos](../tests/ScriptureModels.lean) verificam:
+Os dez [controles escriturísticos](../../tests/ScriptureModels.lean) verificam:
 
 - Um modelo com uma afirmação efetivamente atribuída, significado verdadeiro e prova de veracidade; o controle positivo não é apenas vacuamente verdadeiro.
 - Uma proposição verdadeira que não está atribuída à Escritura no modelo, mesmo quando a premissa de veracidade é satisfeita.
@@ -95,7 +95,7 @@ Na conclusão deste incremento, a execução remota ainda aguardava publicação
 
 ## Quarto incremento: contextos, distinção e exaustividade
 
-O módulo [Contexts](../TheoLib/Core/Contexts.lean) fornece `TrinityContext` e `ChristologyContext`, parametrizados por uma ontologia. Os designadores são dados: fornecer um contexto escolhe elementos do domínio, sem tornar nomes diferentes automaticamente distintos nem classificar as naturezas designadas. O domínio da ontologia continua livre; construir um contexto é que exige fornecer seus elementos.
+O módulo [Contexts](../../TheoLib/Core/Contexts.lean) fornece `TrinityContext` e `ChristologyContext`, parametrizados por uma ontologia. Os designadores são dados: fornecer um contexto escolhe elementos do domínio, sem tornar nomes diferentes automaticamente distintos nem classificar as naturezas designadas. O domínio da ontologia continua livre; construir um contexto é que exige fornecer seus elementos.
 
 No contexto trinitário, três propriedades são independentes:
 
@@ -109,7 +109,7 @@ No contexto trinitário, três propriedades são independentes:
 
 No contexto cristológico, `HasDivineAndHumanNatures` exige classificação divina e humana das naturezas e sua atribuição à mesma pessoa. Uma desigualdade entre as naturezas pode ser fornecida separadamente, como no controle positivo; não há disjunção global embutida entre as classificações. O teorema `son_has_human_nature` transfere a atribuição humana para o Filho apenas com a hipótese explícita de que Cristo e o Filho designam a mesma pessoa. Esses contratos não são uma formalização completa de C3 ou da união hipostática.
 
-Os doze [controles de contextos](../tests/ContextModels.lean) verificam as premissas e consequências positivas e incluem os seguintes limites:
+Os doze [controles de contextos](../../tests/ContextModels.lean) verificam as premissas e consequências positivas e incluem os seguintes limites:
 
 - Um domínio com quatro pessoas, mas exatamente três divinas: a quarta é excluída do predicado, não do domínio.
 - Dois nomes coincidentes, permitidos pelos dados, que refutam a premissa de distinção.

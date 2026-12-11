@@ -17,6 +17,8 @@ import TheoLib.Basic
 #check TheoLib.Profiles.Anglican.SalvationImposition
 #check TheoLib.Profiles.MethodistArticles.SalvationImposition
 #check TheoLib.Profiles.Eub.SalvationImposition
+#check TheoLib.Profiles.Anglican.SalvationSufficiency
+#check TheoLib.Profiles.MethodistArticles.SalvationSufficiency
 
 /-- error: Unknown identifier `TheoLib.Person` -/
 #guard_msgs in

@@ -2,7 +2,7 @@
 
 Atualizado em 2026-12-10, com base no histórico do chat “Usar repositório TheoLib com Lean 4” (10/05/2026).
 
-Este handoff preserva o contexto anterior à migração. Para o estado técnico atual, consulte a [base técnica](base-tecnica.md) e o [README](../README.md). As decisões atuais de identidade e escopo estão nos [fundamentos](fundamentos.md).
+Este handoff preserva o contexto anterior à migração. Para o estado técnico atual, consulte a [base técnica](../arquitetura/base-tecnica.md) e o [README](../../README.md). As decisões atuais de identidade e escopo estão nos [fundamentos](../fundamentos/fundamentos.md).
 
 ## Contexto
 
@@ -61,7 +61,7 @@ lake build theolib
 - Há axiomas explícitos, coerentes com a proposta de tratar afirmações fundacionais como premissas.
 - Muitos axiomas e teoremas ainda têm tipo `True` (ou estruturas triviais). Um teorema que apenas retorna um desses axiomas não é uma derivação substantiva da doutrina; preserve essa distinção ao documentar o que está formalizado.
 - Há resultados efetivamente decididos pelo Lean, como a distinção entre os construtores `DivinePerson` e `ForensicStatus`, provada com `by decide`.
-- `docs/ontologies-analysis.md` registra a decisão atual de não importar OWL; considera eventual exportação e uso de vocabulários externos como caminhos futuros.
+- `docs/historico/ontologies-analysis.md` registra a decisão atual de não importar OWL; considera eventual exportação e uso de vocabulários externos como caminhos futuros.
 - A busca realizada nos módulos não encontrou `sorry` ou `admit`; ainda assim, valide alterações pelo build do Lean.
 
 ## Próximos passos sugeridos
@@ -76,5 +76,5 @@ lake build theolib
 - `README.md`: visão geral, dependências, build e roadmap.
 - `lakefile.toml` e `lean-toolchain`: configuração da toolchain.
 - `TheoLib.lean`: composição dos módulos.
-- `docs/ontologies-analysis.md`: análise sobre ontologias e integração com OWL.
+- `docs/historico/ontologies-analysis.md`: análise sobre ontologias e integração com OWL.
 - Chat “Usar repositório TheoLib com Lean 4” (10/05/2026): implementação inicial, decisões de modelagem, validação do build e lições de ambiente.

@@ -2,15 +2,15 @@
 
 Data: 10 de dezembro de 2026.
 
-**Estado:** contrato interpretativo detalhado aprovado pelo usuário, implementado e validado localmente em 10/12/2026, sem consultar o GitHub. As [fichas dos resultados](efesios-4-25-resultados.md) registram definições, premissas, limites e a validação do build de 72 tarefas, dos doze arquivos de testes, dos dezoito controles novos e da demonstração. Esta entrega pertence à sexta etapa do [plano](plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais).
+**Estado:** contrato interpretativo detalhado aprovado pelo usuário, implementado e validado localmente em 10/12/2026, sem consultar o GitHub. As [fichas dos resultados](efesios-4-25-resultados.md) registram definições, premissas, limites e a validação do build de 72 tarefas, dos doze arquivos de testes, dos dezoito controles novos e da demonstração. Esta entrega pertence à sexta etapa do [plano](../plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais).
 
 ## 1. Objetivo e critérios de entrega
 
-Construir um exemplo rastreável que aplique a [autoridade normativa de C1](contrato-autoridade-normativa.md) a uma interpretação delimitada de uma passagem real. O ganho é documentar a passagem entre texto, interpretação, representação e consequências condicionais. O kernel verificará a representação e as provas; não fará a exegese ou certificará a tradução.
+Construir um exemplo rastreável que aplique a [autoridade normativa de C1](../prolegomenos/contrato-autoridade-normativa.md) a uma interpretação delimitada de uma passagem real. O ganho é documentar a passagem entre texto, interpretação, representação e consequências condicionais. O kernel verificará a representação e as provas; não fará a exegese ou certificará a tradução.
 
 O exemplo destina-se a leitores e mantenedores da biblioteca. Reutilizará `ScriptureModel`, `TeachingContext`, `TeachingNorm`, `ScriptureNormativeAuthority` e `ConformsToTeachingNorm`. Não alterará seus significados, o núcleo comum ou os módulos legados.
 
-Mantêm-se as condições operacionais dos [fundamentos](fundamentos.md): biblioteca local, manutenção pelo usuário, versões fixadas, builds pelo WSL, documentação em português e código/comentários em inglês. Não haverá servidor, dados pessoais, nova dependência ou nova meta de escala. O exemplo deve permanecer pequeno e integrar as verificações incrementais existentes.
+Mantêm-se as condições operacionais dos [fundamentos](../fundamentos/fundamentos.md): biblioteca local, manutenção pelo usuário, versões fixadas, builds pelo WSL, documentação em português e código/comentários em inglês. Não haverá servidor, dados pessoais, nova dependência ou nova meta de escala. O exemplo deve permanecer pequeno e integrar as verificações incrementais existentes.
 
 ## 2. Fonte, tradução e contexto
 

@@ -2,7 +2,7 @@
 
 Data: 10 de dezembro de 2026.
 
-O usuário aprovou o [recorte operacional de C1](contrato-autoridade-normativa.md). Esta entrega implementa esse recorte, com premissas explícitas, em [Authority.lean](../TheoLib/Prolegomena/Authority.lean). As fontes, localizadores e limites documentais estão na seção 2 do contrato: Fórmula de Concórdia, Westminster, Trinta e Nove Artigos, BFM 2000, Confissão EUB e Constituição das Assemblies of God de 2025. A classificação das premissas A e B do piloto permanece inalterada.
+O usuário aprovou o [recorte operacional de C1](contrato-autoridade-normativa.md). Esta entrega implementa esse recorte, com premissas explícitas, em [Authority.lean](../../TheoLib/Prolegomena/Authority.lean). As fontes, localizadores e limites documentais estão na seção 2 do contrato: Fórmula de Concórdia, Westminster, Trinta e Nove Artigos, BFM 2000, Confissão EUB e Constituição das Assemblies of God de 2025. A classificação das premissas A e B do piloto permanece inalterada.
 
 ## Convenções
 
@@ -100,7 +100,7 @@ As oito declarações abaixo pertencem a `TheoLib.Prolegomena`, disponíveis por
 
 ## Controles e validação
 
-[ScriptureAuthority.lean](../tests/ScriptureAuthority.lean) contém quinze resultados de controle e dezenove asserções de ausência de axiomas: quatro teoremas públicos e quinze controles. Os modelos são sintéticos; não atribuem afirmações falsas à Bíblia real.
+[ScriptureAuthority.lean](../../tests/ScriptureAuthority.lean) contém quinze resultados de controle e dezenove asserções de ausência de axiomas: quatro teoremas públicos e quinze controles. Os modelos são sintéticos; não atribuem afirmações falsas à Bíblia real.
 
 | Controle | Evidência formal |
 |---|---|

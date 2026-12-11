@@ -2,7 +2,7 @@
 
 Data: 10 de dezembro de 2026.
 
-**Estado:** contrato restrito aprovado pelo usuário em 10/12/2026, implementado e validado no WSL. Os perfis Westminster e BFM 2000, a comparação e os controles estão disponíveis, com [fichas dos resultados](perfis-confessionais-resultados.md). Não houve consulta ao GitHub. As seis famílias e o corpus geral do projeto permanecem os aprovados nos [fundamentos](fundamentos.md) e na [matriz](matriz-confessional.md).
+**Estado:** contrato restrito aprovado pelo usuário em 10/12/2026, implementado e validado no WSL. Os perfis Westminster e BFM 2000, a comparação e os controles estão disponíveis, com [fichas dos resultados](perfis-confessionais-resultados.md). Não houve consulta ao GitHub. As seis famílias e o corpus geral do projeto permanecem os aprovados nos [fundamentos](../../fundamentos/fundamentos.md) e na [matriz](../../fundamentos/matriz-confessional.md).
 
 ## Objetivo e fronteira
 
@@ -111,7 +111,7 @@ Uma condição não derivável do registro parcial não é automaticamente rejei
 - `TheoLib/Profiles/Comparison/BaptismRecipients.lean`: consequências de comparar critérios no mesmo contexto.
 - `TheoLib/Profiles.lean`: entrada que reúne definições e teoremas condicionais, sem instanciar perfis.
 - `tests/ConfessionalProfiles.lean`: modelos testemunha, contramodelos e auditorias.
-- `docs/perfis-confessionais-resultados.md`: fonte, interpretação, escopo, assinatura, premissas, prova e validação de cada declaração pública.
+- `docs/perfis/batismo/perfis-confessionais-resultados.md`: fonte, interpretação, escopo, assinatura, premissas, prova e validação de cada declaração pública.
 
 Os contratos são reexportados pela entrada principal e por `TheoLib.Basic`, mantendo `TheoLib.Core` independente, conforme os testes de API. O legado e suas antigas posições globais continuam fora das importações públicas. Não há uma estrutura que pressuponha todos os temas de uma tradição para usar um único resultado sobre batismo.
 

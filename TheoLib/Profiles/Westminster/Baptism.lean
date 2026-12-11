@@ -5,7 +5,7 @@ import TheoLib.Profiles.Baptism
 
 The two sufficient conditions interpret WCF XXVIII.4, OPC edition, only for the
 restricted recipient criterion. They do not characterize every possible recipient.
-See docs/perfis-confessionais.md and docs/perfis-confessionais-resultados.md.
+See docs/perfis/batismo/perfis-confessionais.md and docs/perfis/batismo/perfis-confessionais-resultados.md.
 -/
 
 namespace TheoLib.Profiles.Westminster
