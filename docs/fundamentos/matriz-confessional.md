@@ -21,6 +21,21 @@ A declaração nacional foi conferida diretamente no artigo V da edição de 202
 
 O corpus privilegia documentos disponíveis em inglês. Textos brasileiros e outras fontes dentro de cada família poderão ser acrescentados, sem presumir equivalência entre denominações de países diferentes. Ainda não foi escolhida uma tradução bíblica normativa para o projeto.
 
+## Corpus complementar admitido para clareza
+
+**Admissão aprovada pelo usuário em 11/12/2026:** seis complementos para clareza, com funções e limites da [consolidação](../perfis/escritura/consolidacao-clareza-seis-familias.md). A admissão não equipara autoridade institucional nem aprova automaticamente todo o conteúdo. O artigo XXXV anglicano é localizador adicional de documento já admitido.
+
+| Família | Fonte e localizador admitidos | Alcance e limite |
+|---|---|---|
+| Luterana | [Declaração Sólida, Regra e Norma §§3 e 8](https://bookofconcord.org/solid-declaration/rule-and-norm/), tradução BookOfConcord.org | Ampliação dentro do Livro de Concórdia; conservar os sentidos de clareza e instrução simples |
+| Anglicana | [Primeiro Livro de Homilias, primeira homilia, parte II](https://cofec.org/resources/the-homilies/exhortation-to-the-reading-and-knowledge-of-holy-scripture), transcrição Church of England Continuing | Exemplar em cofec.org, sem colação com edição crítica; não confundir o hospedeiro com Church of England |
+| Batista | [Confissão Batista de 1689 I.7](https://baptistconfession.org/1.7), transcrição inglesa BaptistConfession.org | Documento distinto da BFM; correspondência com Westminster não demonstra identidade integral |
+| Wesleyana/metodista | [Wesley, Sermão 43, introdução §§1–2](https://www.resourceumc.org/en/content/sermon-43-the-scripture-way-of-salvation), reprodução ResourceUMC | Testemunho de sermão; não é novo artigo dos Artigos ou da EUB |
+| Wesleyana/metodista | [UMC, Book of Discipline 2020/2024, ¶105, Sources and Criteria e Scripture](https://www.umc.org/content/book-of-discipline-105-our-theological-task) | Orientação da tarefa teológica, distinguível dos enunciados confessionais |
+| Pentecostal trinitária | [AG, Inspiration, Inerrancy, and Authority of Scripture](https://ag.org/Beliefs/Position-Papers/Inspiration-Inerrancy-and-Authority-of-Scripture), General Presbytery, 1–3/08/2015, comunicação e seção final de autoridade | Posição oficial distinta do art. V da Constituição de 2025 |
+
+CL mínima e suas pontes foram aprovadas como compartilhadas na mesma decisão. O [contrato formal](../specs/clareza-compartilhada/spec.md) também foi aprovado e implementado em Prolegômenos; as [fichas](../prolegomenos/clareza-compartilhada-resultados.md) registram a ponte e a validação local.
+
 ## Formulações iniciais aprovadas para o núcleo comum
 
 As referências em cada coluna identificam apoio documental, não equivalência integral de todas as doutrinas do artigo. A aprovação inicial de C1–C5 é documental, com o significado e os limites registrados na revisão. A implementação avança por contratos próprios: o [recorte normativo de C1](../prolegomenos/autoridade-normativa-resultados.md) já foi validado; isso não formaliza integralmente C1–C5. A ampliação S1 possui registro separado abaixo.
@@ -84,7 +99,7 @@ Decisão de modelagem proposta: não traduzir automaticamente presença, memoria
 
 Eleição, liberdade, extensão da expiação, pecado original, dupla imputação, governo da Igreja e cronologias escatológicas ainda não foram comparados sistematicamente nesta matriz. Nenhuma posição desses temas será promovida a comum por ausência de uma linha de comparação.
 
-**Clareza quanto ao necessário à salvação:** a [revisão de 11/12/2026](../perfis/escritura/revisao-clareza-escrituras.md) compara as seis famílias, começando por Westminster I.7. Os elementos relativos a ensino, língua e ação do Espírito permanecem distintos dessa tese condicionada. O [perfil parcial aprovado](../perfis/escritura/contrato-clareza-westminster.md) foi implementado, com [fichas próprias](../perfis/escritura/clareza-westminster-resultados.md); a classificação comum continua em investigação, sem atribuir negação por silêncio às outras fontes.
+**Clareza quanto ao necessário à salvação:** a [consolidação](../perfis/escritura/consolidacao-clareza-seis-familias.md) e suas pontes foram aprovadas para CL mínima compartilhada, com os seis complementos admitidos acima. O [perfil Westminster](../perfis/escritura/contrato-clareza-westminster.md) permanece implementado e distinto da formulação mínima; não se promove toda CL1 a lei comum. A API mínima foi implementada conforme o [contrato aprovado](../specs/clareza-compartilhada/spec.md), preservando a API do perfil e exigindo uma premissa adicional de existência de leitor elegível na ponte.
 
 ## Exemplos de aplicação dos critérios
 

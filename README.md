@@ -47,11 +47,12 @@ A estrutura segue três camadas:
 ```
 TheoLib/
 ├── Basic.lean              -- Reexporta a API atual
-├── Prolegomena.lean        -- Agrega veracidade, autoridade e suficiência mínima
+├── Prolegomena.lean        -- Agrega veracidade, autoridade, suficiência e clareza mínima
 ├── Prolegomena/
 │   ├── Scripture.lean      -- Atribuição divina, veracidade e consequências condicionais
 │   ├── Authority.lean      -- Norma, vínculos interpretativos e conformidade explícita
-│   └── Sufficiency.lean    -- Suficiência mínima compartilhada, com premissa explícita
+│   ├── Sufficiency.lean    -- Suficiência mínima compartilhada, com premissa explícita
+│   └── Clarity.lean        -- Recepção possível por conteúdo necessário
 ├── Profiles.lean           -- Agrega os contratos confessionais parciais
 ├── Profiles/
 │   ├── Baptism.lean        -- Fatos fornecidos independentemente dos critérios
@@ -59,6 +60,7 @@ TheoLib/
 │   ├── Westminster/Clarity.lean
 │   ├── Bfm2000/Baptism.lean
 │   ├── Comparison/BaptismRecipients.lean
+│   ├── Comparison/ScriptureClarity.lean
 │   ├── Salvation.lean      -- Fundamentos, norma e conformidade separados
 │   ├── Clarity.lean        -- Leitores, exposições e situações possíveis
 │   ├── Anglican/Salvation.lean
@@ -82,6 +84,8 @@ TheoLib/
 ```
 
 A suficiência mínima compartilhada está disponível por `import TheoLib.Prolegomena`, com premissa explícita e três resultados condicionais. A [documentação dos resultados](docs/prolegomenos/suficiencia-compartilhada-resultados.md) registra fontes, limites e compatibilidade com os nomes anteriores dos perfis.
+
+A clareza mínima compartilhada também está em `TheoLib.Prolegomena`, com testemunhas possíveis por conteúdo e premissa explícita. A [ponte com Westminster](docs/prolegomenos/clareza-compartilhada-resultados.md) exige existência de leitor elegível com meios; compreensão atual e a API dos perfis permanecem separadas.
 
 ## Exemplos de Código
 

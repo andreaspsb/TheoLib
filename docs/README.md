@@ -22,6 +22,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Atribuição divina e veracidade | [Piloto de referência](prolegomenos/piloto-prolegomenos.md) | [Fichas](prolegomenos/prolegomenos-resultados.md) |
 | Autoridade normativa de C1 | [Contrato](prolegomenos/contrato-autoridade-normativa.md) | [Fichas](prolegomenos/autoridade-normativa-resultados.md) |
 | Suficiência mínima compartilhada — S1 | [Contrato formal aprovado](specs/suficiencia-compartilhada/spec.md) | [Resultados, compatibilidade e controles](prolegomenos/suficiencia-compartilhada-resultados.md) |
+| Clareza mínima compartilhada | [Contrato formal aprovado](specs/clareza-compartilhada/spec.md) | [Resultados, ponte e controles](prolegomenos/clareza-compartilhada-resultados.md) |
 | Pendências de Escritura e fundamentos | [Inventário da sexta etapa](prolegomenos/revisao-escritura-fundamentos.md) | Acompanhamento no inventário e no plano |
 | Escopo compartilhado e confessional da sexta etapa | [Balanço das implementações e investigações](prolegomenos/balanco-sexta-etapa.md) | Classificação atual e critérios para os próximos recortes |
 
@@ -39,6 +40,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Suficiência: conteúdo, imposição e alcance | [Revisão documental das seis famílias](perfis/escritura/revisao-suficiencia-escrituras.md) | Classificação e pendências na própria revisão |
 | Suficiência: convergências e diferenças entre as seis famílias | [Consolidação comparativa](perfis/escritura/consolidacao-suficiencia-seis-familias.md) | S1 mínima e pontes aprovadas como compartilhadas; correspondências de imposição mantêm seus recortes |
 | Clareza quanto ao necessário à salvação | [Revisão das seis famílias, começando por Westminster I.7](perfis/escritura/revisao-clareza-escrituras.md) | Distinções, classificação e encaminhamento documental |
+| Clareza: convergências e complementação das fontes | [Consolidação das seis famílias](perfis/escritura/consolidacao-clareza-seis-familias.md) | CL mínima, pontes e seis complementos aprovados documentalmente; limites dos perfis |
 | Possibilidade condicionada em Westminster I.7 | [Contrato parcial aprovado](perfis/escritura/contrato-clareza-westminster.md) | [Fichas dos resultados e controles](perfis/escritura/clareza-westminster-resultados.md) |
 | Limites à imposição salvífica | [Contrato dos três perfis](perfis/escritura/contrato-limites-imposicao-salvacao.md) | [Fichas](perfis/escritura/limites-imposicao-salvacao-resultados.md) |
 | Suficiência do conteúdo necessário à salvação | [Contrato dos Artigos anglicanos e metodistas](perfis/escritura/contrato-suficiencia-conteudo-salvacao.md) | [Fichas](perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) |
@@ -61,6 +63,7 @@ Esses registros conservam contexto de fases anteriores. Versões, arquitetura, p
 
 - [Plano de implementação e estado dos contratos](implementation_plan.md).
 - [Spec de suficiência compartilhada](specs/suficiencia-compartilhada/spec.md), com API, migração e critérios de aceite em um único documento.
+- [Spec de clareza compartilhada](specs/clareza-compartilhada/spec.md), com testemunhas possíveis por conteúdo e adaptador condicionado de Westminster.
 
 ## Convenção de manutenção
 

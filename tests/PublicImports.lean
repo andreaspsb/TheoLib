@@ -113,3 +113,11 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Prolegomena.supported_of_necessary_for_salvation
 #check TheoLib.Prolegomena.not_necessary_for_salvation_of_unsupported
 #check TheoLib.Prolegomena.salvation_sufficiency_of_grounding_inclusion
+
+#check TheoLib.Prolegomena.ScriptureReceptionContext
+#check TheoLib.Prolegomena.CanReceiveSufficientUnderstanding
+#check TheoLib.Prolegomena.ScriptureClarity
+#check TheoLib.Prolegomena.possible_understanding_of_necessary
+#check TheoLib.Prolegomena.reception_witness_of_necessary
+#check TheoLib.Profiles.Comparison.westminsterReceptionContext
+#check TheoLib.Profiles.Comparison.shared_clarity_of_westminster

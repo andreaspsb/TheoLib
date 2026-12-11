@@ -8,5 +8,6 @@ import TheoLib.Profiles.MethodistArticles.Salvation
 import TheoLib.Profiles.Eub.Salvation
 import TheoLib.Profiles.Clarity
 import TheoLib.Profiles.Westminster.Clarity
+import TheoLib.Profiles.Comparison.ScriptureClarity
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

@@ -2,6 +2,8 @@
 
 Data de consulta: 11 de dezembro de 2026.
 
+**Continuação documental nesta data:** o usuário aprovou CL mínima, as pontes e os seis complementos da [consolidação das seis famílias](consolidacao-clareza-seis-familias.md) como base documental compartilhada. O [contrato formal](../../specs/clareza-compartilhada/spec.md) também foi aprovado, implementado e validado localmente, com [fichas próprias](../../prolegomenos/clareza-compartilhada-resultados.md). CL1 detalhada não foi promovida automaticamente ao núcleo. As seções abaixo conservam o registro histórico da revisão inicial e do primeiro perfil implementado; suas pendências devem ser lidas à luz desta decisão posterior.
+
 **Estado:** revisão documental inicial concluída, seguida da aprovação e implementação do [contrato parcial de Westminster](contrato-clareza-westminster.md), com [validação própria](clareza-westminster-resultados.md). A classificação como comum às seis famílias permanece em investigação. O GitHub não foi consultado.
 
 Esta entrega continua a sexta etapa do [plano](../../plano-longo-prazo.md) e o [inventário de Escritura e fundamentos](../../prolegomenos/revisao-escritura-fundamentos.md), após [S1 nos Artigos](suficiencia-conteudo-salvacao-resultados.md). Segue o [critério aprovado](../../fundamentos/fundamentos.md): apoio positivo nas seis famílias, significado compatível e ausência de divergência relevante não resolvida. A análise compara documentos identificados; não pretende representar toda a diversidade interna das famílias.

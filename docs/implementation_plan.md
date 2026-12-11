@@ -18,3 +18,18 @@ Sequência autorizada pelo usuário e executada conforme o contrato:
 As seis atividades foram concluídas. Passaram no WSL o build de 93 tarefas, os dezesseis arquivos de testes e a demonstração, com avisos tratados como erros. Os vinte e um controles novos e as vinte e quatro auditorias de ausência de axiomas passaram. Os nomes antigos de contexto, lei, construtores, projeções e resultados mantêm compatibilidade sem conversão de dados.
 
 Não há consulta ao GitHub prevista. Commit e push dependem de solicitação própria do usuário. Os arquivos já alterados pela consolidação documental devem ser preservados durante essa execução.
+
+## Clareza mínima compartilhada
+
+**Estado em 11/12/2026:** formulação documental, pontes, seis complementos e [contrato formal](specs/clareza-compartilhada/spec.md) aprovados. Implementação concluída e validada localmente; ver [fichas](prolegomenos/clareza-compartilhada-resultados.md).
+
+Sequência autorizada e executada conforme o contrato:
+
+1. Acrescentar `tests/SharedScriptureClarity.lean` e controles de comparação e de imports; confirmar a ausência da API comum antes da implementação. Preservar os controles existentes de Westminster.
+2. Implementar `Prolegomena/Clarity.lean` com contexto mínimo, possibilidade testemunhada, lei por conteúdo e dois resultados canônicos. Exportar por Prolegômenos sem importar perfis.
+3. Implementar `Profiles/Comparison/ScriptureClarity.lean`, com adaptador de Westminster e teorema que exige existência explícita de leitor elegível com meios. Demonstrar por contramodelo que essa hipótese não é dispensável.
+4. Verificar testemunhas distintas por conteúdo, ausência de compreensão atual ou universal, quatro condições indispensáveis, independência de S1 e preservação da API antiga e dos universos.
+5. Incluir o novo teste na CI, conservando filtros. Rodar no WSL os dezesseis testes atuais e o novo arquivo, build de biblioteca e demonstração com avisos como erros; auditar os três resultados públicos e os controles novos.
+6. Registrar fichas com fontes, quantificação, limites, controles e validação efetivamente obtida. Atualizar o acompanhamento com a aprovação formal e a implementação efetivamente verificadas.
+
+As seis atividades foram concluídas. Passaram no WSL o build de 99 tarefas, os dezessete arquivos de testes e a demonstração, com avisos tratados como erros. Os trinta e um controles novos e as trinta e quatro auditorias passaram sem dependência de axiomas; a API dos perfis foi preservada. Sem consulta ao GitHub, commit, push ou delegação nesta execução.

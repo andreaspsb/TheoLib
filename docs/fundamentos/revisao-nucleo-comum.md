@@ -65,6 +65,12 @@ O sentido é suficiência de conteúdo didático salvífico. Não inclui automat
 
 A aprovação documental está concluída. O [contrato formal](../specs/suficiencia-compartilhada/spec.md) também foi aprovado e implementado: a API comum fica em Prolegômenos, com migração compatível dos elementos genéricos e validação nas [fichas](../prolegomenos/suficiencia-compartilhada-resultados.md). As recomendações iniciais abaixo permanecem como registro do encerramento da primeira etapa.
 
+## Ampliação posterior: clareza mínima compartilhada
+
+Em 11/12/2026, o usuário aprovou **“O ensino das Escrituras necessário à salvação pode ser compreendido suficientemente, sob a ação do Espírito e com meios apropriados de recepção”**, as pontes da [consolidação](../perfis/escritura/consolidacao-clareza-seis-familias.md) e a admissão dos seis complementos identificados como base documental compartilhada. O identificador CL mínima é mantido, sem renumerar C1–C6 ou S1.
+
+CL mínima não é a regra completa de leitores, exposição e meios ordinários de Westminster, nem promessa de compreensão atual ou universal. A representação exige destinatário e situação possíveis por conteúdo necessário; essa quantificação foi aprovada como escolha formal adicional no [contrato](../specs/clareza-compartilhada/spec.md), agora implementado com [fichas próprias](../prolegomenos/clareza-compartilhada-resultados.md). As fontes conservam funções e limites documentais distintos.
+
 ## Encaminhamento
 
 1. C1–C5, com os limites acima, foram aprovadas pelo usuário como formulações documentais iniciais em 10/12/2026.

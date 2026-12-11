@@ -67,5 +67,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/SharedSalvationSufficiency.lean
       - name: Check conditional Westminster clarity
         run: lake env lean -DwarningAsError=true tests/ScriptureClarity.lean
+      - name: Check shared minimal Scripture clarity
+        run: lake env lean -DwarningAsError=true tests/SharedScriptureClarity.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

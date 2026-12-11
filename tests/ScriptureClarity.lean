@@ -388,4 +388,127 @@ theorem profile_not_automatic : ¬ ScriptureClarity content impossible :=
 #guard_msgs in
 #print axioms TheoLib.Tests.ScriptureClarity.profile_not_automatic
 
+theorem bridge_reader_available :
+    ∃ r, (model.learned r ∨ model.unlearned r) ∧ model.dueUseOrdinaryMeans r :=
+  ⟨.learned, Or.inl True.intro, True.intro⟩
+
+theorem shared_via_bridge : TheoLib.Prolegomena.ScriptureClarity content
+    (Comparison.westminsterReceptionContext content model) :=
+  Comparison.shared_clarity_of_westminster content model profile bridge_reader_available
+
+theorem bridge_preserves_fields :
+    (Comparison.westminsterReceptionContext content model).Reader = model.Reader ∧
+    (Comparison.westminsterReceptionContext content model).Situation = model.Situation ∧
+    (Comparison.westminsterReceptionContext content model).attainable = model.attainable ∧
+    (Comparison.westminsterReceptionContext content model).illuminatedAt = model.illuminatedAt ∧
+    (Comparison.westminsterReceptionContext content model).sufficientlyUnderstandsAt =
+      model.sufficientlyUnderstandsAt ∧
+    (Comparison.westminsterReceptionContext content model).actuallyUnderstands =
+      model.actuallyUnderstands :=
+  ⟨rfl, rfl, rfl, rfl, rfl, rfl⟩
+
+theorem bridge_witness : ∃ r s,
+    (Comparison.westminsterReceptionContext content model).attainable r s ∧
+    (Comparison.westminsterReceptionContext content model).appropriateMeansAt r .beta s ∧
+    (Comparison.westminsterReceptionContext content model).illuminatedAt r s ∧
+    (Comparison.westminsterReceptionContext content model).sufficientlyUnderstandsAt r .beta s :=
+  TheoLib.Prolegomena.reception_witness_of_necessary content
+    (Comparison.westminsterReceptionContext content model) shared_via_bridge .beta True.intro
+
+theorem eligible_existence_not_optional :
+    ScriptureClarity content noEligible ∧
+    ¬ (∃ r, (noEligible.learned r ∨ noEligible.unlearned r) ∧
+      noEligible.dueUseOrdinaryMeans r) ∧
+    ¬ TheoLib.Prolegomena.ScriptureClarity content
+      (Comparison.westminsterReceptionContext content noEligible) := by
+  refine ⟨no_eligible_profile, ?_, ?_⟩
+  · intro ⟨_, hr, _⟩
+    exact hr.elim (fun h => h) (fun h => h)
+  · intro h
+    obtain ⟨_, _, _, hm, _, _⟩ := h.understandingPossible .alpha True.intro
+    exact hm.1.elim (fun h => h) (fun h => h)
+
+def withoutMeans : ClarityContext content :=
+  { model with dueUseOrdinaryMeans := fun _ => False }
+
+theorem means_existence_not_optional :
+    ScriptureClarity content withoutMeans ∧
+    ¬ TheoLib.Prolegomena.ScriptureClarity content
+      (Comparison.westminsterReceptionContext content withoutMeans) := by
+  refine ⟨⟨profile.clearExposition, fun _ _ _ hm _ => False.elim hm⟩, ?_⟩
+  intro h
+  obtain ⟨_, _, _, hm, _, _⟩ := h.understandingPossible .alpha True.intro
+  exact hm.2
+
+def absentExposition : ClarityContext content :=
+  { model with clearlyPresents := fun _ _ => False }
+
+theorem minimum_with_no_exposition : TheoLib.Prolegomena.ScriptureClarity content
+    (Comparison.westminsterReceptionContext content absentExposition) where
+  understandingPossible t hn := by
+    cases t with
+    | alpha => exact ⟨.learned, .alpha, True.intro,
+        ⟨Or.inl True.intro, True.intro⟩, True.intro, rfl⟩
+    | beta => exact ⟨.learned, .beta, True.intro,
+        ⟨Or.inl True.intro, True.intro⟩, True.intro, rfl⟩
+    | extra => exact False.elim hn
+
+theorem minimum_does_not_supply_westminster :
+    TheoLib.Prolegomena.ScriptureClarity content
+      (Comparison.westminsterReceptionContext content absentExposition) ∧
+    ¬ ScriptureClarity content absentExposition := by
+  refine ⟨minimum_with_no_exposition, ?_⟩
+  intro h
+  obtain ⟨_, hp⟩ := h.clearExposition .alpha True.intro
+  exact hp
+
+universe u v w x
+
+theorem bridge_independent_universes
+    (C : TheoLib.Prolegomena.SalvationTeachingContext.{u})
+    (K : ClarityContext.{u, v, w, x} C) (h : ScriptureClarity C K)
+    (hr : ∃ r, (K.learned r ∨ K.unlearned r) ∧ K.dueUseOrdinaryMeans r) :
+    TheoLib.Prolegomena.ScriptureClarity C (Comparison.westminsterReceptionContext C K) :=
+  Comparison.shared_clarity_of_westminster C K h hr
+
+/-- info: 'TheoLib.Profiles.Comparison.shared_clarity_of_westminster' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Profiles.Comparison.shared_clarity_of_westminster
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.bridge_reader_available' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.bridge_reader_available
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.shared_via_bridge' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.shared_via_bridge
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.bridge_preserves_fields' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.bridge_preserves_fields
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.bridge_witness' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.bridge_witness
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.eligible_existence_not_optional' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.eligible_existence_not_optional
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.means_existence_not_optional' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.means_existence_not_optional
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.minimum_with_no_exposition' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.minimum_with_no_exposition
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.minimum_does_not_supply_westminster' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.minimum_does_not_supply_westminster
+
+/-- info: 'TheoLib.Tests.ScriptureClarity.bridge_independent_universes' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureClarity.bridge_independent_universes
+
 end TheoLib.Tests.ScriptureClarity
