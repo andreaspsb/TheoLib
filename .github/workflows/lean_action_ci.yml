@@ -63,5 +63,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/SalvationImposition.lean
       - name: Check salvation-content sufficiency
         run: lake env lean -DwarningAsError=true tests/SalvationSufficiency.lean
+      - name: Check conditional Westminster clarity
+        run: lake env lean -DwarningAsError=true tests/ScriptureClarity.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

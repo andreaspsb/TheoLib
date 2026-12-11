@@ -6,5 +6,7 @@ import TheoLib.Profiles.Salvation
 import TheoLib.Profiles.Anglican.Salvation
 import TheoLib.Profiles.MethodistArticles.Salvation
 import TheoLib.Profiles.Eub.Salvation
+import TheoLib.Profiles.Clarity
+import TheoLib.Profiles.Westminster.Clarity
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

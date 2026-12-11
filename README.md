@@ -34,6 +34,8 @@ A [revisão documental da suficiência](docs/perfis/escritura/revisao-suficienci
 
 A [suficiência do conteúdo necessário à salvação](docs/perfis/escritura/contrato-suficiencia-conteudo-salvacao.md) está implementada nos perfis dos Artigos anglicanos e metodistas, com premissa própria e dois resultados condicionais, independentes da imposição. As [fichas](docs/perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) registram build de 84 tarefas, quatorze arquivos de testes e demonstração aprovados no WSL. A EUB permanece em cotejo documental para este incremento; S1 não é promovida ao núcleo comum.
 
+O [perfil parcial de clareza de Westminster I.7](docs/perfis/escritura/contrato-clareza-westminster.md) representa compreensão suficiente possível sob condições, com iluminação na situação possível e aquisição efetiva separada. As [fichas](docs/perfis/escritura/clareza-westminster-resultados.md) documentam premissas, limites, resultados e validação local. Isso não acrescenta uma tese de clareza ao núcleo comum das seis famílias.
+
 A estrutura segue três camadas:
 
 1. **Tipos e relações** — representação formal das entidades e dos conceitos teológicos
@@ -53,9 +55,11 @@ TheoLib/
 ├── Profiles/
 │   ├── Baptism.lean        -- Fatos fornecidos independentemente dos critérios
 │   ├── Westminster/Baptism.lean
+│   ├── Westminster/Clarity.lean
 │   ├── Bfm2000/Baptism.lean
 │   ├── Comparison/BaptismRecipients.lean
 │   ├── Salvation.lean      -- Fundamentos, norma e conformidade separados
+│   ├── Clarity.lean        -- Leitores, exposições e situações possíveis
 │   ├── Anglican/Salvation.lean
 │   ├── MethodistArticles/Salvation.lean
 │   └── Eub/Salvation.lean
@@ -174,6 +178,7 @@ lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
 lake env lean -DwarningAsError=true tests/Ephesians425.lean
 lake env lean -DwarningAsError=true tests/SalvationImposition.lean
 lake env lean -DwarningAsError=true tests/SalvationSufficiency.lean
+lake env lean -DwarningAsError=true tests/ScriptureClarity.lean
 ./.lake/build/bin/theolib
 ```
 

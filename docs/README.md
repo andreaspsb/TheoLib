@@ -35,6 +35,8 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Assunto | Contrato ou revisão | Resultados |
 |---|---|---|
 | Suficiência: conteúdo, imposição e alcance | [Revisão documental das seis famílias](perfis/escritura/revisao-suficiencia-escrituras.md) | Classificação e pendências na própria revisão |
+| Clareza quanto ao necessário à salvação | [Revisão das seis famílias, começando por Westminster I.7](perfis/escritura/revisao-clareza-escrituras.md) | Distinções, classificação e encaminhamento documental |
+| Possibilidade condicionada em Westminster I.7 | [Contrato parcial aprovado](perfis/escritura/contrato-clareza-westminster.md) | [Fichas dos resultados e controles](perfis/escritura/clareza-westminster-resultados.md) |
 | Limites à imposição salvífica | [Contrato dos três perfis](perfis/escritura/contrato-limites-imposicao-salvacao.md) | [Fichas](perfis/escritura/limites-imposicao-salvacao-resultados.md) |
 | Suficiência do conteúdo necessário à salvação | [Contrato dos Artigos anglicanos e metodistas](perfis/escritura/contrato-suficiencia-conteudo-salvacao.md) | [Fichas](perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) |
 

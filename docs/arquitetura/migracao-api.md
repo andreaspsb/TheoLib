@@ -22,6 +22,8 @@ Os corpos das declarações dos nove arquivos foram comparados ao commit anterio
 
 ## Mudanças de API e significado
 
+**Clareza parcial de Westminster:** os agregados públicos passam a expor `Profiles.Clarity.ClarityContext`, a definição de possibilidade e `Westminster.ScriptureClarity`, com duas consequências condicionais. Iluminação e entendimento pertencem à situação possível testemunhada; a aquisição atual continua separada. O núcleo e Prolegômenos não importam esses módulos. Ver [contrato](../perfis/escritura/contrato-clareza-westminster.md) e [fichas](../perfis/escritura/clareza-westminster-resultados.md). Os contratos anteriores permanecem válidos sem novas premissas.
+
 **Suficiência do conteúdo nos Artigos:** os mesmos agregados de perfis disponibilizam `SalvationContentSufficiency` e os novos registros `Anglican.SalvationSufficiency` e `MethodistArticles.SalvationSufficiency`. Os registros de imposição anteriores não exigem campos novos. A EUB permanece somente em cotejo documental neste incremento. Ver [contrato](../perfis/escritura/contrato-suficiencia-conteudo-salvacao.md) e [fichas](../perfis/escritura/suficiencia-conteudo-salvacao-resultados.md), incluindo a validação atual de quatorze arquivos de testes. A navegação documental passou a usar o [índice por assunto](../README.md).
 
 | API anterior | Uso atual |

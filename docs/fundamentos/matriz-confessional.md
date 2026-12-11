@@ -74,6 +74,8 @@ Decisão de modelagem proposta: não traduzir automaticamente presença, memoria
 
 Eleição, liberdade, extensão da expiação, pecado original, dupla imputação, governo da Igreja e cronologias escatológicas ainda não foram comparados sistematicamente nesta matriz. Nenhuma posição desses temas será promovida a comum por ausência de uma linha de comparação.
 
+**Clareza quanto ao necessário à salvação:** a [revisão de 11/12/2026](../perfis/escritura/revisao-clareza-escrituras.md) compara as seis famílias, começando por Westminster I.7. Os elementos relativos a ensino, língua e ação do Espírito permanecem distintos dessa tese condicionada. O [perfil parcial aprovado](../perfis/escritura/contrato-clareza-westminster.md) foi implementado, com [fichas próprias](../perfis/escritura/clareza-westminster-resultados.md); a classificação comum continua em investigação, sem atribuir negação por silêncio às outras fontes.
+
 ## Exemplos de aplicação dos critérios
 
 - A distinção entre Pai, Filho e Espírito possui apoio nas seis colunas, mas a proposição formal ainda precisa representar o conteúdo pretendido, além de distinguir nomes de construtores.

@@ -196,6 +196,10 @@ end TheoLib.Tests.ProlegomenaModels
 #guard_msgs in
 #check TheoLib.Profiles.Salvation.SalvationTeachingContext
 
+/-- error: Unknown identifier `TheoLib.Profiles.Clarity.ClarityContext` -/
+#guard_msgs in
+#check TheoLib.Profiles.Clarity.ClarityContext
+
 /-- error: Unknown identifier `TheoLib.Examples.Ephesians425.CommunitySpeechContext` -/
 #guard_msgs in
 #check TheoLib.Examples.Ephesians425.CommunitySpeechContext
