@@ -36,6 +36,20 @@ O corpus privilegia documentos disponíveis em inglês. Textos brasileiros e out
 
 CL mínima e suas pontes foram aprovadas como compartilhadas na mesma decisão. O [contrato formal](../specs/clareza-compartilhada/spec.md) também foi aprovado e implementado em Prolegômenos; as [fichas](../prolegomenos/clareza-compartilhada-resultados.md) registram a ponte e a validação local.
 
+## Comunicação divina mínima: usos complementares aprovados
+
+**Aprovação do usuário em 11/12/2026:** os usos da [consolidação de CD mínima](../prolegomenos/consolidacao-comunicacao-divina-seis-familias.md) foram admitidos neste tema, além das admissões anteriores para clareza. A aprovação não abrange A universal, B ou inerrância.
+
+| Fonte/localizador | Uso admitido e limite |
+|---|---|
+| Declaração Sólida, Regra e Norma §§3 e 8–10 | Apoio contextual luterano; ampliação para §§9–10 explicitamente admitida |
+| Westminster I.8 e I.10; BFM II.C | Localizadores adicionais dos documentos já identificados; autoria, inspiração e contexto de recepção com os limites da consolidação |
+| UMC ¶105, Scripture | Mediação da Palavra por testemunho e palavras humanas inspiradas; orientação teológica distinta dos padrões confessionais |
+| Posição AG de 2015, Explanation of Terms e Biblical Considerations | Comunicação e ação do Espírito na escrita, preservando autores humanos; sem admissão comum das cláusulas de inerrância |
+| Primeira homilia anglicana, parte I, parágrafo inicial | Corroboração adicional à parte II já admitida; transcrição Church of England Continuing sem colação crítica; dispensável para o apoio principal |
+
+A [consolidação](../prolegomenos/consolidacao-comunicacao-divina-seis-familias.md) mantém URLs, localizadores, pontes e funções dessas fontes. O [contrato formal](../specs/comunicacao-divina-compartilhada/spec.md) foi aprovado e implementado em Prolegômenos; as [fichas](../prolegomenos/comunicacao-divina-compartilhada-resultados.md) registram controles, limites e validação.
+
 ## Cânon e usos: pesquisa em andamento
 
 **Cotejo de cânon e usos, em 11/12/2026:** a [revisão das seis famílias](../perfis/escritura/revisao-canon-estatuto-livros.md) registra listas, contagens, regras de uso e lacunas. Os novos localizadores de 1689 I.2–3, UMC ¶105 e da posição AG de 2015 foram cotejados para este tema; a notícia LCMS/CPH de 2012 é fonte editorial auxiliar. Isso não incorpora silenciosamente uma lista de 66 a C1 nem transforma uma notícia ou um documento de orientação em norma confessional equivalente. O usuário aprovou o encaminhamento para desenho: o [contrato comparativo](../specs/canon-usos-comparados/spec.md) também foi aprovado e implementado, com [fichas próprias](../perfis/escritura/canon-usos-resultados.md). Novos fundamentos e extensões de escopo permanecem decisões próprias.
@@ -104,6 +118,8 @@ Decisão de modelagem proposta: não traduzir automaticamente presença, memoria
 Eleição, liberdade, extensão da expiação, pecado original, dupla imputação, governo da Igreja e cronologias escatológicas ainda não foram comparados sistematicamente nesta matriz. Nenhuma posição desses temas será promovida a comum por ausência de uma linha de comparação.
 
 **Clareza quanto ao necessário à salvação:** a [consolidação](../perfis/escritura/consolidacao-clareza-seis-familias.md) e suas pontes foram aprovadas para CL mínima compartilhada, com os seis complementos admitidos acima. O [perfil Westminster](../perfis/escritura/contrato-clareza-westminster.md) permanece implementado e distinto da formulação mínima; não se promove toda CL1 a lei comum. A API mínima foi implementada conforme o [contrato aprovado](../specs/clareza-compartilhada/spec.md), preservando a API do perfil e exigindo uma premissa adicional de existência de leitor elegível na ponte.
+
+**Cotejo de inspiração assertiva, em 11/12/2026:** a [revisão das seis famílias](../prolegomenos/revisao-inspiracao-atribuicao-divina.md) distingue comunicação divina, atribuição assertiva, escritores humanos e veracidade. Propõe uma candidata mínima salvífica e pontes para consolidação, sem nova classificação comum de A ou B. Registra o uso proposto de Declaração Sólida §§9–10, UMC ¶105 e das seções de inspiração da posição AG de 2015 neste tema; coteja também a parte I da primeira homilia anglicana, além do complemento anterior da parte II. A [consolidação posterior](../prolegomenos/consolidacao-comunicacao-divina-seis-familias.md), autorizada e concluída, organiza os dois apoios por família e as seis pontes, recomendando a candidata restrita como compartilhável. Em decisão posterior, o usuário aprovou CD mínima, as seis pontes e esses usos complementares como compartilhados. A aprovação não equipara funções documentais ou incorpora todas as teses das fontes; a parte I da homilia permanece corroborativa e dispensável para a coluna anglicana. O [contrato formal](../specs/comunicacao-divina-compartilhada/spec.md) também foi aprovado e implementado; a validação e os limites constam das [fichas](../prolegomenos/comunicacao-divina-compartilhada-resultados.md).
 
 ## Exemplos de aplicação dos critérios
 

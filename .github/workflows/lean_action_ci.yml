@@ -73,5 +73,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/CanonVocabularyImports.lean
       - name: Check documentary canon and reading policies
         run: lake env lean -DwarningAsError=true tests/CanonUses.lean
+      - name: Check shared minimal divine communication
+        run: lake env lean -DwarningAsError=true tests/SharedDivineCommunication.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

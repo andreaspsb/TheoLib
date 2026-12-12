@@ -20,6 +20,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Assunto | Contrato ou revisão | Resultados |
 |---|---|---|
 | Atribuição divina e veracidade | [Piloto de referência](prolegomenos/piloto-prolegomenos.md) | [Fichas](prolegomenos/prolegomenos-resultados.md) |
+| Comunicação divina mínima compartilhada | [Revisão inicial](prolegomenos/revisao-inspiracao-atribuicao-divina.md), [consolidação aprovada](prolegomenos/consolidacao-comunicacao-divina-seis-familias.md) e [contrato formal aprovado](specs/comunicacao-divina-compartilhada/spec.md) | [Resultados e controles](prolegomenos/comunicacao-divina-compartilhada-resultados.md); implementação em Prolegômenos, com A universal e B separadas |
 | Autoridade normativa de C1 | [Contrato](prolegomenos/contrato-autoridade-normativa.md) | [Fichas](prolegomenos/autoridade-normativa-resultados.md) |
 | Suficiência mínima compartilhada — S1 | [Contrato formal aprovado](specs/suficiencia-compartilhada/spec.md) | [Resultados, compatibilidade e controles](prolegomenos/suficiencia-compartilhada-resultados.md) |
 | Clareza mínima compartilhada | [Contrato formal aprovado](specs/clareza-compartilhada/spec.md) | [Resultados, ponte e controles](prolegomenos/clareza-compartilhada-resultados.md) |
@@ -67,6 +68,7 @@ Esses registros conservam contexto de fases anteriores. Versões, arquitetura, p
 - [Spec de suficiência compartilhada](specs/suficiencia-compartilhada/spec.md), com API, migração e critérios de aceite em um único documento.
 - [Spec de clareza compartilhada](specs/clareza-compartilhada/spec.md), com testemunhas possíveis por conteúdo e adaptador condicionado de Westminster.
 - [Spec de cânon e usos comparados](specs/canon-usos-comparados/spec.md), com três juízos separados e regras documentais de Westminster e dos Artigos anglicanos.
+- [Contrato aprovado de comunicação divina mínima](specs/comunicacao-divina-compartilhada/spec.md), implementado com testemunha por ensino, ponte para S1 e separação explícita de veracidade; [fichas](prolegomenos/comunicacao-divina-compartilhada-resultados.md).
 
 ## Convenção de manutenção
 

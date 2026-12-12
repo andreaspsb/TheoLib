@@ -71,6 +71,10 @@ Em 11/12/2026, o usuário aprovou **“O ensino das Escrituras necessário à sa
 
 CL mínima não é a regra completa de leitores, exposição e meios ordinários de Westminster, nem promessa de compreensão atual ou universal. A representação exige destinatário e situação possíveis por conteúdo necessário; essa quantificação foi aprovada como escolha formal adicional no [contrato](../specs/clareza-compartilhada/spec.md), agora implementado com [fichas próprias](../prolegomenos/clareza-compartilhada-resultados.md). As fontes conservam funções e limites documentais distintos.
 
+## Ampliação posterior: comunicação divina mínima compartilhada
+
+**Comunicação divina mínima, aprovada em 11/12/2026:** “Deus comunica, por meio das Escrituras do Antigo e do Novo Testamento, o ensino necessário à salvação.” O usuário aprovou a formulação, as seis pontes e os usos complementares da [consolidação](../prolegomenos/consolidacao-comunicacao-divina-seis-familias.md) como compartilhados no corpus. O identificador CD mínima não renumera C1–C6, S1 ou clareza mínima. A premissa A universal do piloto e a veracidade B permanecem distintas dessa aprovação restrita. O [contrato formal](../specs/comunicacao-divina-compartilhada/spec.md) recebeu aprovação própria e foi implementado em Prolegômenos, com testemunhas por ensino, B separada e API anterior preservada; as [fichas](../prolegomenos/comunicacao-divina-compartilhada-resultados.md) registram os controles e a validação.
+
 ## Encaminhamento
 
 1. C1–C5, com os limites acima, foram aprovadas pelo usuário como formulações documentais iniciais em 10/12/2026.

@@ -34,6 +34,8 @@ Os controles locais desses recortes constam de `tests/ScriptureAuthority.lean`, 
 
 **Entre documentos selecionados:** os Artigos anglicanos e metodistas possuem recortes formalizados próximos, e a EUB participa do recorte de imposição com fundamento próprio. São convergências delimitadas entre documentos. Três registros não equivalem a três das seis famílias: os Artigos metodistas e a EUB pertencem ao conjunto documental wesleyano/metodista.
 
+**Comunicação divina mínima:** o usuário aprovou a formulação e as seis pontes da [consolidação](consolidacao-comunicacao-divina-seis-familias.md), com seus usos complementares, como compartilhadas. O [contrato formal](../specs/comunicacao-divina-compartilhada/spec.md) recebeu aprovação própria e foi implementado em Prolegômenos; as [fichas](comunicacao-divina-compartilhada-resultados.md) registram a quantificação, os controles e a validação.
+
 O piloto de atribuição divina e veracidade pertence à quarta etapa e é reutilizável nesta. Suas premissas A e B continuam disponíveis para uso condicional, com classificação confessional em investigação; não foram promovidas a C1 por esta revisão.
 
 ## Investigação comparativa que ainda falta
@@ -45,7 +47,8 @@ O piloto de atribuição divina e veracidade pertence à quarta etapa e é reuti
 | Clareza | [Consolidação das seis famílias](../perfis/escritura/consolidacao-clareza-seis-familias.md), primeiro perfil parcial de Westminster e correspondência documental de 1689 I.7 | CL mínima, pontes e seis complementos aprovados documentalmente; quantificação e API do contrato próprio também aprovadas, implementadas e validadas. A ponte exige existência de leitor elegível e a lei mínima não fornece aquisição atual |
 | Suficiência ampla de fé e prática | Formulações documentais examinadas na revisão de suficiência | Delimitar domínio e consequências; não identificar automaticamente essa formulação com S1 ou com restrições à imposição |
 | Cânon e estatuto dos livros | [Revisão das seis famílias](../perfis/escritura/revisao-canon-estatuto-livros.md) e [contrato comparativo aprovado](../specs/canon-usos-comparados/spec.md), após aprovação do encaminhamento pelo usuário | Contrato de reconhecimento, autoridade e leitura aprovado, implementado e validado em perfis parciais e comparação; ver [fichas](../perfis/escritura/canon-usos-resultados.md). Catálogo comum completo e normalização por unidade continuam em investigação |
-| Inspiração, veracidade e inerrância | Piloto condicional e [inventário](revisao-escritura-fundamentos.md) | Selecionar recortes, conferir fontes e fixar contratos próprios; nenhum desses temas está concluído por associação com C1 |
+| Inspiração assertiva e atribuição divina | [Revisão documental](revisao-inspiracao-atribuicao-divina.md) e [consolidação das seis famílias](consolidacao-comunicacao-divina-seis-familias.md), a partir de A | CD mínima, seis pontes e usos complementares aprovados como compartilhados; [contrato formal](../specs/comunicacao-divina-compartilhada/spec.md), com testemunhas por ensino e quatro resultados, aprovado e implementado. [Fichas e controles](comunicacao-divina-compartilhada-resultados.md). A universal continua condicional; B permanece separada |
+| Veracidade e inerrância | Premissa B e consequências condicionais do piloto | Revisão e contrato próprios; a revisão de atribuição divina não consolida B nem infere verdade apenas de A |
 
 Uma fonte inicial sem a mesma redação não prova que a família não possua a doutrina. Quando necessário, uma ampliação identificada do corpus poderá ser proposta e revisada; não se presume que o documento inicial seja exaustivo.
 

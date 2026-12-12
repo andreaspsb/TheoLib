@@ -55,3 +55,12 @@ import TheoLib.Basic
 #check TheoLib.Profiles.Westminster.reading_not_permitted_of_no_ordinary_permission
 #check TheoLib.Profiles.Anglican.other_book_status
 #check TheoLib.Profiles.Comparison.exclusions_and_anglican_reading
+
+#check TheoLib.Prolegomena.ScripturalTeachingLink
+#check TheoLib.Prolegomena.ScripturallyExpressed
+#check TheoLib.Prolegomena.DivinelyCommunicated
+#check TheoLib.Prolegomena.SalvationDivineCommunication
+#check TheoLib.Prolegomena.divine_communication_witness_of_necessary
+#check TheoLib.Prolegomena.salvation_sufficiency_of_divine_communication
+#check TheoLib.Prolegomena.salvation_divine_communication_of_sufficiency_and_attribution
+#check TheoLib.Prolegomena.necessary_teaching_holds_of_divine_truthfulness

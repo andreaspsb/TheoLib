@@ -49,3 +49,19 @@ Sequência autorizada e executada conforme o contrato:
 7. Publicar fichas com fontes, escolhas operacionais parciais, limites e validação efetiva; atualizar plano e índice com o estado real.
 
 As sete atividades foram concluídas. Passaram no WSL o build de 111 tarefas, os dezenove arquivos de testes e a demonstração, com avisos tratados como erros. Os vinte e sete controles semânticos e as trinta e duas auditorias passaram sem dependência de axiomas; fronteiras de imports e API anterior foram preservadas. Sem consulta ao GitHub, commit, push ou delegação. A validação de conformidade prevista corresponde ao escopo de `$squad-quality`.
+
+## Comunicação divina mínima compartilhada
+
+**Estado em 11/12/2026:** CD mínima, seis pontes e usos complementares aprovados documentalmente como compartilhados. O [contrato formal](specs/comunicacao-divina-compartilhada/spec.md) recebeu aprovação própria; implementação e validação concluídas, com [fichas](prolegomenos/comunicacao-divina-compartilhada-resultados.md).
+
+Sequência aprovada e executada:
+
+1. Acrescentar `tests/SharedDivineCommunication.lean` com controles do contrato; confirmar a ausência da API prevista, sem confundir erros de ambiente com a falta das declarações.
+2. Criar `Prolegomena/DivineCommunication.lean`: relação de expressão, dois predicados de testemunha e lei por ensino necessário, com universos independentes e sem significados embutidos.
+3. Implementar os quatro resultados: testemunha; S1 para `ScripturallyExpressed`; ponte a partir dessa S1 e A; significado sob CD, B e transporte semântico explícitos. Não preencher premissas automaticamente ou alterar o piloto.
+4. Verificar os contramodelos: testemunhas separadas, necessário sem testemunha, S1 sem atribuição, CD sem A, dependências separadas de B e da ponte semântica, vacuidade e múltiplas representações. Preservar as APIs e os perfis atuais.
+5. Exportar pelo agregador de Prolegômenos e incluir o novo teste explicitamente no workflow, mantendo os filtros. Verificar exportações e fronteiras de importação.
+6. Rodar no WSL o novo arquivo e os dezenove testes atuais, o build de biblioteca e demonstração com avisos como erros e o executável. Auditar os quatro resultados públicos e os controles novos quanto à ausência de axiomas.
+7. Publicar fichas com fontes, escolha de quantificação, limites e resultados realmente obtidos; atualizar o acompanhamento. A revisão de conformidade e validação corresponde ao escopo de `$squad-quality`.
+
+As sete atividades foram concluídas sob a aprovação formal. Passaram no WSL o build de 114 tarefas, os vinte arquivos de testes e a demonstração, com avisos tratados como erros. Os 28 controles novos e as 32 auditorias passaram sem dependência de axiomas. API anterior, fronteiras de importação e filtros do workflow foram preservados. O GitHub não foi consultado; não houve commit ou push. As alterações documentais anteriores do checkout foram preservadas.
