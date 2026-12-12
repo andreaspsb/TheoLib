@@ -102,6 +102,10 @@ Em 12/12/2026 o usuário aprovou a formulação material, as seis pontes e os us
 
 Em 12/12/2026 o usuário aprovou as formulações operacionais, os alcances e o [contrato comparativo](../specs/inerrancia-bfm-ag/spec.md) da [consolidação BFM I × AG 2015](../perfis/escritura/consolidacao-inerrancia-bfm-ag.md). Trata-se de perfis documentais parciais e ponte lógica condicionada, sem definição técnica comum às seis famílias. Objetos, originalidade, atribuição, cobertura e transporte semântico permanecem distintos. Resultados e validação nas [fichas](../perfis/escritura/inerrancia-bfm-ag-resultados.md). Não admite por essa decisão o uso pendente da conclusão da homilia anglicana nem representa as outras quatro famílias por esses dois documentos.
 
+## Conhecimento divino mínimo: aprovação compartilhada
+
+Em 12/12/2026, foram aprovados a formulação “Nenhuma verdade está oculta ao conhecimento de Deus”, as seis pontes e os quatro usos complementares da [consolidação](../teologia-propria/consolidacao-conhecimento-divino.md). Sua seção 3 reúne a cobertura luterana, reformada/presbiteriana, anglicana, wesleyana/metodista, batista e pentecostal trinitária; a seção 4 registra localizadores, funções documentais e limites dos complementos admitidos. A classificação não promove por associação os demais qualificadores ou as doutrinas inteiras das fontes. O [contrato](../specs/conhecimento-divino-minimo/spec.md) recebeu aprovação própria e foi implementado; as [fichas](../teologia-propria/conhecimento-divino-resultados.md) registram a validação e os limites.
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |

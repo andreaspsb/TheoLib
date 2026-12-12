@@ -43,6 +43,10 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/LegacyImports.lean
       - name: Check demonstration proofs
         run: lake env lean -DwarningAsError=true tests/DemoImports.lean
+      - name: Check knowledge vocabulary boundary
+        run: lake env lean -DwarningAsError=true tests/KnowledgeVocabularyImports.lean
+      - name: Check minimal divine knowledge coverage
+        run: lake env lean -DwarningAsError=true tests/DivineKnowledge.lean
       - name: Check core models
         run: lake env lean -DwarningAsError=true tests/CoreModels.lean
       - name: Check temporal models

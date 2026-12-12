@@ -2,6 +2,10 @@ import TheoLib.Basic
 
 /-! The convenience entry exposes the core without opting into legacy axioms. -/
 
+#check TheoLib.KnowledgeModel
+#check TheoLib.TheologyProper.DivineKnowledgeCoverage
+#check TheoLib.TheologyProper.known_of_true_of_divine_nature
+#check TheoLib.TheologyProper.not_true_of_not_known_of_divine_nature
 #check TheoLib.Ontology
 #check TheoLib.TemporalModel
 #check TheoLib.ScriptureModel

@@ -6,6 +6,8 @@ Data do inventário inicial: 10 de dezembro de 2026. Revisão de acompanhamento:
 
 **Atualização em 12/12/2026:** o limite mínimo à imposição de exigências religiosas meramente humanas foi aprovado como compartilhado, com pontes e complemento documental delimitados. O [contrato](../specs/limites-imposicao-compartilhados/spec.md) recebeu aprovação explícita; a implementação e validação constam das [fichas](limites-imposicao-compartilhados-resultados.md). A lei ampla continua nos perfis; as classificações históricas abaixo não substituem esse estado.
 
+**Fechamento do primeiro ciclo aprovado em 12/12/2026:** após os perfis BFM/AG, o usuário acolheu as entregas e os adiamentos explícitos do [balanço](balanco-sexta-etapa.md#encerramento-do-primeiro-ciclo-de-escritura-e-fundamentos). O primeiro ciclo delimitado está encerrado; as pendências conservam seus limites e condições de retomada. A transição autorizada produziu o [inventário de atributos divinos](../teologia-propria/inventario-atributos-divinos.md). A sexta etapa continua em andamento.
+
 ## Finalidade da revisão
 
 Identificar quais necessidades teológicas já são atendidas pela biblioteca atual e quais ainda merecem desenvolvimento. O legado serve como inventário histórico das intenções anteriores; seu conteúdo não obriga a manter nomes, repetir formulações ou corrigir o arquivo histórico.

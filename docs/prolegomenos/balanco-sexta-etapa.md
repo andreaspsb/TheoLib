@@ -79,4 +79,44 @@ A [revisão de inerrância e infalibilidade amplas](../perfis/escritura/revisao-
 
 Separar verdade das afirmações, função normativa, confiabilidade para um fim, autógrafos, transmissão, traduções e fidelidade interpretativa. Não presumir equivalência terminológica ou que uma tese restrita ao ensino salvífico resolve os outros domínios. Qualquer nova formulação comum, perfil ou contrato dependerá da comparação das seis famílias e das aprovações pertinentes.
 
-Esta é recomendação de continuidade, sem novo contrato ou declaração de encerramento de Escritura e fundamentos. Cânon completo, aspectos de inspiração/transmissão, artigos de fé e demais extensões continuam identificados; podem ser delimitados ou adiados explicitamente, sem serem tratados como conclusões. Os demais temas da sexta etapa também permanecem no plano.
+O encerramento delimitado posterior e os adiamentos aprovados estão registrados abaixo. Cânon completo, aspectos de inspiração/transmissão, artigos de fé e demais extensões continuam identificados; não foram tratados como conclusões. Os demais temas da sexta etapa permanecem no plano.
+
+## Encerramento do primeiro ciclo de Escritura e fundamentos
+
+**Estado em 12/12/2026: primeiro ciclo delimitado encerrado e adiamentos aprovados pelo usuário.** A concordância posterior à proposta autorizou registrar o fechamento e iniciar o inventário de atributos divinos. A revisão tomou como referência o commit/push `155fd79`. No início da revisão, HEAD e a referência local `origin/main` coincidiam nesse commit, com checkout limpo. Não houve consulta remota ou nova execução dos testes.
+
+### Entregas do ciclo encerrado
+
+| Critério do plano | Evidência disponível | Avaliação delimitada |
+|---|---|---|
+| Fontes e escopo confessional identificados | Revisões, consolidações e aprovações dos recortes comuns, com cobertura das seis famílias; perfis parciais explicitamente atribuídos | Atendido no alcance dos recortes aprovados. Esta revisão reaproveita as conferências documentadas, sem nova consulta primária |
+| Conteúdo nos módulos atuais | Autoridade, suficiências, clareza, comunicação, verdade mínima, imposição, exemplos e perfis da tabela principal | Implementações disponíveis nas entradas documentadas; não se mede progresso pela alteração dos placeholders históricos |
+| Premissas e limites separados | Contratos e controles de atribuição, verdade, interpretação, escopo, necessidade, norma, prática e transporte | Consequências condicionais verificadas. Não há certificação automática de interpretações reais ou de catálogos completos |
+| Comparação e diferenças confessionais preservadas | Perfis de cânon/usos, clareza e veracidade; quadros das seis famílias | Dois perfis não representam todo o tema ou as demais famílias. Ausência de um registro adicional não equivale a rejeição doutrinária |
+| Regressão do estado implementado | Última validação registrada nas [fichas BFM/AG](../perfis/escritura/inerrancia-bfm-ag-resultados.md): build de 137 tarefas, 26 testes e demonstração, com avisos como erros; 42 controles e 45 auditorias novos | Validação já executada e reaproveitada, sem repetição neste incremento documental. Não é certificado global de exegese, verdade das premissas ou consistência de toda interpretação possível |
+| Questões restantes identificadas | Quadro de adiamentos aprovados abaixo | Adiamento acolhido explicitamente junto do fechamento. A situação aberta de cada questão não foi convertida em conclusão |
+
+Foi encerrado **o primeiro ciclo delimitado**, mantendo revisáveis os resultados e abertas as extensões. Não se declara a teologia das Escrituras exaurida nem a sexta etapa completa.
+
+### Adiamentos aprovados e condições de retomada
+
+| Pendência | O que permanece aberto | Retomar quando |
+|---|---|---|
+| Cânon completo | Catálogo compartilhado normalizado, unidades e correspondências de listas; os perfis de reconhecimento/autoridade/leitura permanecem parciais | Um novo recorte precisar identificar livros/unidades ou afirmar cobertura/cardinalidade do cânon |
+| Atribuição e veracidade amplas comuns | A e B universais continuam premissas condicionais; os perfis BFM/AG não as transformam em teses comuns | Houver proposta documental específica nas seis famílias, sem ampliar automaticamente CD ou verdade salvífica |
+| Desenvolvimento técnico nas demais famílias | Alcances luterano/reformado e detalhamento anglicano/metodista de veracidade, preservação e versões | Uma aplicação precisar desses enunciados e a comparação justificar seu domínio; não criar registros idênticos apenas para completar seis nomes |
+| Usos documentais ainda pendentes | Em particular, a conclusão da primeira homilia anglicana no recorte de inerrância amplo não foi admitida pela aprovação BFM/AG | Esse localizador for necessário para uma nova formulação ou perfil, com aprovação do uso delimitado |
+| Cláusula completa sobre artigos de fé | Limites de imposição salvífica não formalizam todas as modalidades de exigir ou ensinar algo como artigo de fé | O desenvolvimento precisar distinguir essas obrigações de requisitos de salvação ou de disciplina comunitária |
+| Transmissão, autenticidade e aplicações reais | A ponte não fornece edição crítica ou autógrafos reais, nem autentica uma tradução concreta; a fidelidade continua entrada justificada | For documentado um texto, tradução ou caso interpretativo concreto que exija esses vínculos |
+| Extensões de recepção, clareza e ação | Lei mínima não garante compreensão de todo leitor, obediência efetiva ou avaliação completa de intenções e circunstâncias | Um novo módulo depender dessa conclusão mais forte, sob contrato próprio |
+| Perfis adicionais de suficiência e outras vias | S1 e lei material comuns não preenchem automaticamente instâncias documentais específicas, inclusive EUB | Houver contribuição própria de domínio ou via de fundamento; não por obrigação de duplicar a lei comum em cada família |
+
+Esses itens **não são conclusões negativas nem erros declarados**. São extensões cuja realização não é requisito automático para cada resultado já entregue. O usuário acolheu esses adiamentos explicitamente junto do fechamento do ciclo, mantendo as condições de retomada.
+
+### Transição autorizada para atributos divinos
+
+O usuário aprovou o encerramento delimitado e os adiamentos, autorizando o inventário de **atributos divinos**, segundo tema da sexta etapa. O [inventário inicial](../teologia-propria/inventario-atributos-divinos.md) foi concluído por inspeção local do núcleo, das premissas existentes e do legado, distinguindo definição, premissa, consequência e investigação necessária.
+
+O primeiro recorte de conhecimento divino/onisciência foi autorizado e a [revisão das seis famílias](../teologia-propria/revisao-conhecimento-divino.md) foi concluída; a [consolidação posterior](../teologia-propria/consolidacao-conhecimento-divino.md) recebeu aprovação da formulação mínima, das seis pontes e dos usos complementares como compartilhados. O contrato recebeu aprovação própria e foi implementado, com validação e limites nas [fichas](../teologia-propria/conhecimento-divino-resultados.md). O acompanhamento de atributos segue no inventário e no plano; aprovação documental e aprovação do contrato permanecem decisões separadas. Não promove axiomas históricos a leis atuais ou assume consenso das fontes. A arquitetura de modelos explícitos e premissas separadas permanece vigente.
+
+O encerramento e os adiamentos foram aprovados; a transição começou pelo inventário documental. Não houve novo conteúdo Lean, build, testes, commit, push ou consulta ao GitHub neste incremento. A sexta etapa continua em andamento.

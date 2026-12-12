@@ -1,0 +1,34 @@
+import TheoLib.Core.Knowledge
+
+/-! The knowledge vocabulary imports only the ontology. -/
+
+#check TheoLib.Ontology
+#check TheoLib.KnowledgeModel
+
+/-- error: Unknown identifier `TheoLib.TheologyProper.DivineKnowledgeCoverage` -/
+#guard_msgs in
+#check TheoLib.TheologyProper.DivineKnowledgeCoverage
+
+/-- error: Unknown identifier `TheoLib.TrinityContext` -/
+#guard_msgs in
+#check TheoLib.TrinityContext
+
+/-- error: Unknown identifier `TheoLib.ChristologyContext` -/
+#guard_msgs in
+#check TheoLib.ChristologyContext
+
+/-- error: Unknown identifier `TheoLib.ScriptureModel` -/
+#guard_msgs in
+#check TheoLib.ScriptureModel
+
+/-- error: Unknown identifier `TheoLib.Prolegomena.DivineAffirmationModel` -/
+#guard_msgs in
+#check TheoLib.Prolegomena.DivineAffirmationModel
+
+/-- error: Unknown identifier `TheoLib.Profiles.BaptismContext` -/
+#guard_msgs in
+#check TheoLib.Profiles.BaptismContext
+
+/-- error: Unknown identifier `TheoLib.Legacy.Person` -/
+#guard_msgs in
+#check TheoLib.Legacy.Person

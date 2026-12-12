@@ -26,7 +26,12 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Suficiência mínima compartilhada — S1 | [Contrato formal aprovado](specs/suficiencia-compartilhada/spec.md) | [Resultados, compatibilidade e controles](prolegomenos/suficiencia-compartilhada-resultados.md) |
 | Clareza mínima compartilhada | [Contrato formal aprovado](specs/clareza-compartilhada/spec.md) | [Resultados, ponte e controles](prolegomenos/clareza-compartilhada-resultados.md) |
 | Pendências de Escritura e fundamentos | [Inventário da sexta etapa](prolegomenos/revisao-escritura-fundamentos.md) | Acompanhamento no inventário e no plano |
-| Escopo compartilhado e confessional da sexta etapa | [Balanço das implementações e investigações](prolegomenos/balanco-sexta-etapa.md) | Classificação atual e critérios para os próximos recortes |
+| Escopo compartilhado e confessional da sexta etapa | [Balanço das implementações e investigações](prolegomenos/balanco-sexta-etapa.md) | Classificação atual e [encerramento do primeiro ciclo e adiamentos aprovados](prolegomenos/balanco-sexta-etapa.md#encerramento-do-primeiro-ciclo-de-escritura-e-fundamentos) |
+
+## Teologia própria
+
+- [Inventário de atributos divinos](teologia-propria/inventario-atributos-divinos.md): revisão do legado e dos recursos atuais.
+- [Conhecimento divino/onisciência nas seis famílias](teologia-propria/revisao-conhecimento-divino.md): revisão concluída. A [consolidação aprovada](teologia-propria/consolidacao-conhecimento-divino.md) registra a formulação compartilhada, as seis pontes e os usos complementares; o [contrato formal aprovado](specs/conhecimento-divino-minimo/spec.md) foi implementado, com [resultados e controles](teologia-propria/conhecimento-divino-resultados.md).
 
 ## Perfis confessionais
 

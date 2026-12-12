@@ -186,3 +186,7 @@ Essas regras organizam a documentação e a evolução do projeto. Não escolhem
 As cinco formulações da [revisão](revisao-nucleo-comum.md) estão aprovadas documentalmente. Sua futura tradução em definições, premissas e provas Lean dependerá de especificação própria.
 
 A entrega documental da primeira etapa foi concluída e aprovada em 10/12/2026. Os desenvolvimentos doutrinários ainda abertos e as correções técnicas do código serão tratados nas etapas seguintes do plano. O próximo marco é estabilizar a base técnica existente; seu início não faz parte deste registro de encerramento.
+
+## Conhecimento divino mínimo: ampliação compartilhada
+
+Em 12/12/2026, o usuário aprovou “Nenhuma verdade está oculta ao conhecimento de Deus”, as seis pontes e os quatro usos complementares delimitados na [consolidação](../teologia-propria/consolidacao-conhecimento-divino.md). A ampliação preserva as diferenças confessionais e não incorpora uma teoria completa de eternidade, possibilidades, liberdade ou decreto. O [contrato aprovado](../specs/conhecimento-divino-minimo/spec.md) separa pessoa/natureza, verdade e conhecimento; recebeu aprovação própria e foi implementado. A validação e os limites estão nas [fichas](../teologia-propria/conhecimento-divino-resultados.md).

@@ -4,6 +4,10 @@ import TheoLib
 Check the root API and reject implicit imports of the historical implementation.
 -/
 
+#check TheoLib.KnowledgeModel
+#check TheoLib.TheologyProper.DivineKnowledgeCoverage
+#check TheoLib.TheologyProper.known_of_true_of_divine_nature
+#check TheoLib.TheologyProper.not_true_of_not_known_of_divine_nature
 #check TheoLib.Ontology
 #check TheoLib.TemporalModel
 #check TheoLib.StateModel

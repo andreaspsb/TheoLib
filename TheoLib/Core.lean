@@ -1,4 +1,5 @@
 import TheoLib.Core.Ontology
+import TheoLib.Core.Knowledge
 import TheoLib.Core.Temporal
 import TheoLib.Core.Scripture
 import TheoLib.Core.Contexts
