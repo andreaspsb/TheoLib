@@ -106,6 +106,10 @@ Em 12/12/2026 o usuário aprovou as formulações operacionais, os alcances e o 
 
 Em 12/12/2026, foram aprovados a formulação “Nenhuma verdade está oculta ao conhecimento de Deus”, as seis pontes e os quatro usos complementares da [consolidação](../teologia-propria/consolidacao-conhecimento-divino.md). Sua seção 3 reúne a cobertura luterana, reformada/presbiteriana, anglicana, wesleyana/metodista, batista e pentecostal trinitária; a seção 4 registra localizadores, funções documentais e limites dos complementos admitidos. A classificação não promove por associação os demais qualificadores ou as doutrinas inteiras das fontes. O [contrato](../specs/conhecimento-divino-minimo/spec.md) recebeu aprovação própria e foi implementado; as [fichas](../teologia-propria/conhecimento-divino-resultados.md) registram a validação e os limites.
 
+## Conhecimento trinitário: aprovação compartilhada
+
+A atribuição de conhecimento de toda verdade ao Pai, ao Filho e ao Espírito segundo a única natureza divina foi aprovada em 12/12/2026, com as três pontes pessoais, seis pontes confessionais e usos delimitados na [consolidação](../teologia-propria/consolidacao-atribuicao-trinitaria-conhecimento.md). O documento principal conserva os localizadores e qualificações, incluindo Marcos sem harmonização, fala de Pedro e alcance interpretado de 1Coríntios. A convenção de índice canônico para os pares possuídos é decisão de representação separada dessa classificação teológica. O [contrato](../specs/conhecimento-trinitario-compartilhado/spec.md) recebeu aprovação própria posterior, autorizando a implementação. As [fichas](../teologia-propria/conhecimento-trinitario-resultados.md) registram a validação da ponte e seus pressupostos, sem harmonização de Marcos ou autenticação dos referentes.
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |

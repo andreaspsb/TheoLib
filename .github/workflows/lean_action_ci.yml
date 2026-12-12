@@ -51,6 +51,12 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/BiblicalKnowledgeImports.lean
       - name: Check biblical knowledge premises and bridge
         run: lake env lean -DwarningAsError=true tests/BiblicalDivineKnowledge.lean
+      - name: Check personal biblical knowledge boundary
+        run: lake env lean -DwarningAsError=true tests/PersonalKnowledgeImports.lean
+      - name: Check trinitarian knowledge bridge boundary
+        run: lake env lean -DwarningAsError=true tests/TrinitarianKnowledgeImports.lean
+      - name: Check trinitarian knowledge coverage
+        run: lake env lean -DwarningAsError=true tests/TrinitarianKnowledge.lean
       - name: Check core models
         run: lake env lean -DwarningAsError=true tests/CoreModels.lean
       - name: Check temporal models

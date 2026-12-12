@@ -52,3 +52,19 @@ import TheoLib.Core.Knowledge
 /-- error: Unknown identifier `TheoLib.Scripture.DivineKnowledge.KnowledgeRepresentation` -/
 #guard_msgs in
 #check TheoLib.Scripture.DivineKnowledge.KnowledgeRepresentation
+
+/-- error: Unknown identifier `TheoLib.Scripture.TrinitarianKnowledge.PersonalKnowledgeContext` -/
+#guard_msgs in
+#check TheoLib.Scripture.TrinitarianKnowledge.PersonalKnowledgeContext
+
+/-- error: Unknown identifier `TheoLib.Scripture.TrinitarianKnowledge.Claim` -/
+#guard_msgs in
+#check TheoLib.Scripture.TrinitarianKnowledge.Claim
+
+/-- error: Unknown identifier `TheoLib.Scripture.TrinitarianKnowledge.PersonalKnowledgePremises` -/
+#guard_msgs in
+#check TheoLib.Scripture.TrinitarianKnowledge.PersonalKnowledgePremises
+
+/-- error: Unknown identifier `TheoLib.TheologyProper.CanonicalPossessedDivineNature` -/
+#guard_msgs in
+#check TheoLib.TheologyProper.CanonicalPossessedDivineNature

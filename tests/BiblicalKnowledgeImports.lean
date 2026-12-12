@@ -26,3 +26,15 @@ import TheoLib.Scripture.DivineKnowledge
 /-- error: Unknown identifier `TheoLib.Legacy.Person` -/
 #guard_msgs in
 #check TheoLib.Legacy.Person
+
+/-- error: Unknown identifier `TheoLib.Scripture.TrinitarianKnowledge.PersonalKnowledgeContext` -/
+#guard_msgs in
+#check TheoLib.Scripture.TrinitarianKnowledge.PersonalKnowledgeContext
+
+/-- error: Unknown identifier `TheoLib.TheologyProper.CanonicalPossessedDivineNature` -/
+#guard_msgs in
+#check TheoLib.TheologyProper.CanonicalPossessedDivineNature
+
+/-- error: Unknown identifier `TheoLib.TheologyProper.divine_knowledge_coverage_of_trinitarian_scripture` -/
+#guard_msgs in
+#check TheoLib.TheologyProper.divine_knowledge_coverage_of_trinitarian_scripture

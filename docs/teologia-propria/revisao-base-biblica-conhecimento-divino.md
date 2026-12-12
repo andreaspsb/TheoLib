@@ -36,6 +36,8 @@ Os identificadores PB-K1–PB-K7 são documentais. Na conferência inicial eram 
 
 PB-K5–PB-K7 foram incluídas para delimitar antecipação, sujeito e tensão cristológica, não para encerrar esses temas. Nenhuma das sete paráfrases esgota sua passagem.
 
+**Continuação autorizada:** PB-K6/PB-K7 foram retomadas na [revisão de atribuição trinitária e cobertura dos pares](revisao-atribuicao-trinitaria-conhecimento.md), com João 21:15–19 como novo apoio documental PB-K8. A revisão está concluída para avaliação; isso não formaliza ou harmoniza essas passagens nem amplia automaticamente as aprovações de PB-K1–PB-K4.
+
 ## 4. Ligação proposta, com etapas rastreáveis
 
 | Etapa | Registro necessário | O que fica a demonstrar ou justificar |
@@ -97,3 +99,5 @@ Não houve alteração Lean, build, teste, commit, push ou consulta ao GitHub. O
 [I]: https://www.bible.com/pt/bible/1840/ISA.46.NAA
 [C]: https://www.bible.com/pt/bible/1840/1CO.2.NAA
 [M]: https://www.bible.com/pt/bible/1840/MRK.13.NAA
+
+**Estado posterior da cobertura geral:** o [contrato trinitário](../specs/conhecimento-trinitario-compartilhado/spec.md) foi aprovado e implementado; as [fichas](conhecimento-trinitario-resultados.md) registram a derivação condicional de `DivineKnowledgeCoverage`. As observações de pendência acima descrevem o primeiro incremento e o início da investigação; não substituem esse estado posterior. A extensão preserva o cadastro PB-K1–PB-K4.
