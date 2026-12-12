@@ -150,3 +150,10 @@ Check the root API and reject implicit imports of the historical implementation.
 /-- error: Unknown identifier `TheoLib.Examples.Ephesians289.SalvationContext` -/
 #guard_msgs in
 #check TheoLib.Examples.Ephesians289.SalvationContext
+
+-- Shared restricted law and explicit profile bridge.
+#check TheoLib.Prolegomena.HumanSalvationImpositionLimit
+#check TheoLib.Prolegomena.forbidden_as_necessary_of_human_requirement
+#check TheoLib.Prolegomena.not_imposed_as_necessary_of_human_requirement
+#check TheoLib.Prolegomena.human_imposition_limit_of_class_inclusion
+#check TheoLib.Profiles.Comparison.human_imposition_limit_of_unsupported

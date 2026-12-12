@@ -86,6 +86,10 @@ Em C4, o apoio de Augsburgo é uma leitura contextual da humanidade inseparavelm
 
 As fontes primárias, edições, localizadores e pontes estão vinculados na consolidação. A classificação é documental; a representação comum segue o [contrato aprovado](../specs/suficiencia-compartilhada/spec.md), implementado em Prolegômenos e documentado nas [fichas](../prolegomenos/suficiencia-compartilhada-resultados.md). A implementação anterior nos perfis dos Artigos permanece condicional. Não se infere daí identidade de métodos de prova, de imposição ou de recepção.
 
+## Limite mínimo à imposição: aprovação compartilhada
+
+Em 12/12/2026 o usuário aprovou a formulação mínima, as seis pontes e o uso complementar de Augsburgo XXVIII §§34–35 e 50–56 da [consolidação das seis famílias](../perfis/escritura/consolidacao-limites-imposicao-seis-familias.md). A admissão é delimitada ao recorte; não equivale a aprovar o artigo inteiro. Fontes, edições, localizadores e diferenças estão na consolidação, sem repetir ou alargar suas conferências. O [contrato](../specs/limites-imposicao-compartilhados/spec.md) foi aprovado separadamente da consulta documental. A lei ampla dos perfis não é classificada como comum por essa aprovação.
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |

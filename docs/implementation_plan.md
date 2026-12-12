@@ -95,3 +95,18 @@ Sequência autorizada e executada:
 6. Registrar fichas com a fonte, interpretação, hipóteses e validação obtida; atualizar tema, plano e índice. Sem consulta ao GitHub; commit e push não integram o desenho.
 
 As seis atividades foram concluídas. A regressão prevista passou no WSL; fontes, hipóteses e resultados efetivos constam das fichas do exemplo. A API anterior, os filtros do workflow e a importação explícita foram preservados. Sem commit, push ou consulta ao GitHub.
+
+## Limite à imposição de exigências religiosas meramente humanas
+
+**Estado em 12/12/2026:** formulação mínima, seis pontes, uso complementar de Augsburgo XXVIII e [contrato formal](specs/limites-imposicao-compartilhados/spec.md) explicitamente aprovados; implementação autorizada. Evidência documental na [consolidação](perfis/escritura/consolidacao-limites-imposicao-seis-familias.md); validação nas [fichas](prolegomenos/limites-imposicao-compartilhados-resultados.md).
+
+Sequência aprovada:
+
+1. Acrescentar `tests/SharedSalvationImposition.lean` e controles de ponte no teste existente de imposição; confirmar a ausência da API prevista e preservar os 22 arquivos atuais.
+2. Implementar `Prolegomena/SalvationImposition.lean` com a lei restrita por classificação e seus três resultados, recebendo proibição e conformidade como predicados/hipóteses explícitos.
+3. Implementar `Profiles/Comparison/SalvationImposition.lean` com a ponte da lei ampla, exigindo `H → ¬ supported`. Não mover, substituir ou modificar os tipos antigos.
+4. Verificar os contramodelos e a compatibilidade exigidos pela spec, exportar pelos agregadores correspondentes e incluir o novo teste no workflow preservando filtros.
+5. Rodar no WSL build, os 23 arquivos de testes e a demonstração com avisos como erros; auditar os quatro resultados e os controles novos sem dependência de axiomas.
+6. Registrar fichas por referência à consolidação e atualizar tema, plano e índice com resultados reais. Não consultar o GitHub; commit e push dependem de solicitação própria.
+
+As seis atividades foram concluídas. Passaram no WSL o build de 125 tarefas, os 23 arquivos de testes e a demonstração, com avisos tratados como erros. Os 29 controles novos e as 33 auditorias passaram sem dependência de axiomas. A API anterior dos perfis, a separação entre regra mínima e lei ampla, as fronteiras de importação e os filtros do workflow foram preservados. Limites e evidência nas fichas. Sem commit, push ou consulta ao GitHub; a sexta etapa permanece em andamento.

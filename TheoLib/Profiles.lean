@@ -3,6 +3,7 @@ import TheoLib.Profiles.Westminster.Baptism
 import TheoLib.Profiles.Bfm2000.Baptism
 import TheoLib.Profiles.Comparison.BaptismRecipients
 import TheoLib.Profiles.Salvation
+import TheoLib.Profiles.Comparison.SalvationImposition
 import TheoLib.Profiles.Anglican.Salvation
 import TheoLib.Profiles.MethodistArticles.Salvation
 import TheoLib.Profiles.Eub.Salvation

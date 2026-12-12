@@ -61,6 +61,8 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/Ephesians425.lean
       - name: Check salvation-imposition profiles
         run: lake env lean -DwarningAsError=true tests/SalvationImposition.lean
+      - name: Check shared human salvation-imposition limit
+        run: lake env lean -DwarningAsError=true tests/SharedSalvationImposition.lean
       - name: Check salvation-content sufficiency
         run: lake env lean -DwarningAsError=true tests/SalvationSufficiency.lean
       - name: Check shared salvation-content sufficiency

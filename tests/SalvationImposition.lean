@@ -322,3 +322,141 @@ theorem profiles_not_automatic :
 #print axioms TheoLib.Tests.SalvationImposition.profiles_not_automatic
 
 end TheoLib.Tests.SalvationImposition
+
+
+namespace TheoLib.Tests.SalvationImposition.SharedBridge
+
+open TheoLib.Prolegomena (HumanSalvationImpositionLimit)
+open TheoLib.Profiles.Comparison (human_imposition_limit_of_unsupported)
+
+def human : context.Teaching → Prop
+  | .unsupported => True
+  | .read | .proved => False
+
+theorem articles_no_grounding : ∀ t, human t → ¬ articles.supported t := by
+  intro t ht
+  cases t with
+  | read | proved => exact False.elim ht
+  | unsupported => exact unsupported_absent
+
+theorem eub_no_grounding : ∀ t, human t → ¬ eubGrounding.supported t := by
+  intro t ht
+  cases t with
+  | read | proved => exact False.elim ht
+  | unsupported => exact eub_unsupported_absent
+
+theorem articles_bridge : HumanSalvationImpositionLimit context human norm.forbidsAsNecessary :=
+  human_imposition_limit_of_unsupported context articles.supported norm human
+    articles_limit articles_no_grounding
+
+theorem eub_bridge : HumanSalvationImpositionLimit context human norm.forbidsAsNecessary :=
+  human_imposition_limit_of_unsupported context eubGrounding.supported norm human
+    eub_limit eub_no_grounding
+
+theorem existing_conformity_reused : ¬ practice .unsupported :=
+  TheoLib.Prolegomena.not_imposed_as_necessary_of_human_requirement context human
+    norm.forbidsAsNecessary articles_bridge practice conforms .unsupported True.intro
+
+def all (_ : context.Teaching) : Prop := True
+
+theorem bridge_premise_indispensable :
+    SalvationImpositionLimit context articles.supported norm ∧
+    ¬ HumanSalvationImpositionLimit context all norm.forbidsAsNecessary ∧
+    ¬ (∀ t, all t → ¬ articles.supported t) :=
+  ⟨articles_limit, (fun h => h.forbidsHuman .read True.intro),
+    fun h => h .read True.intro (Or.inl True.intro)⟩
+
+def partialHuman : context.Teaching → Prop
+  | .read => True
+  | .proved | .unsupported => False
+
+theorem single_route_exclusion_not_bridge :
+    partialHuman .read ∧ ¬ articles.provableFromScripture .read ∧
+    articles.supported .read ∧
+    ¬ HumanSalvationImpositionLimit context partialHuman norm.forbidsAsNecessary :=
+  ⟨True.intro, (fun h => h), Or.inl True.intro,
+    fun h => h.forbidsHuman .read True.intro⟩
+
+theorem single_eub_route_exclusion_not_bridge :
+    partialHuman .read ∧ ¬ eubGrounding.establishedByScripture .read ∧
+    eubGrounding.supported .read ∧
+    ¬ HumanSalvationImpositionLimit context partialHuman norm.forbidsAsNecessary :=
+  ⟨True.intro, (fun h => h), Or.inl True.intro,
+    fun h => h.forbidsHuman .read True.intro⟩
+
+def nothing (_ : context.Teaching) : Prop := False
+
+theorem minimal_not_broad :
+    HumanSalvationImpositionLimit context nothing norm.forbidsAsNecessary ∧
+    ¬ SalvationImpositionLimit context nothing norm :=
+  ⟨⟨fun _ h => False.elim h⟩,
+    fun h => h.forbidsUnsupported .read (fun hf => hf)⟩
+
+def nonemptyNarrow : context.Teaching → Prop
+  | .read => True
+  | .proved | .unsupported => False
+
+def narrowNorm : SalvationImpositionNorm context := ⟨nonemptyNarrow⟩
+
+theorem nonempty_minimal_not_broad :
+    HumanSalvationImpositionLimit context nonemptyNarrow narrowNorm.forbidsAsNecessary ∧
+    (∃ t, nonemptyNarrow t) ∧
+    ¬ SalvationImpositionLimit context nothing narrowNorm :=
+  ⟨⟨fun _ h => h⟩, ⟨.read, True.intro⟩,
+    fun h => h.forbidsUnsupported .proved (fun hf => hf)⟩
+
+theorem old_constructors_and_projections :
+    SalvationImpositionLimit context articles.supported
+      (SalvationImpositionNorm.mk norm.forbidsAsNecessary) ∧
+    (SalvationImpositionNorm.mk norm.forbidsAsNecessary).forbidsAsNecessary .unsupported :=
+  ⟨SalvationImpositionLimit.mk articles_limit.forbidsUnsupported, True.intro⟩
+
+end TheoLib.Tests.SalvationImposition.SharedBridge
+
+/-- info: 'TheoLib.Profiles.Comparison.human_imposition_limit_of_unsupported' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Profiles.Comparison.human_imposition_limit_of_unsupported
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.articles_no_grounding' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.articles_no_grounding
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.eub_no_grounding' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.eub_no_grounding
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.articles_bridge' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.articles_bridge
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.eub_bridge' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.eub_bridge
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.existing_conformity_reused' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.existing_conformity_reused
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.bridge_premise_indispensable' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.bridge_premise_indispensable
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.single_route_exclusion_not_bridge' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.single_route_exclusion_not_bridge
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.single_eub_route_exclusion_not_bridge' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.single_eub_route_exclusion_not_bridge
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.minimal_not_broad' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.minimal_not_broad
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.nonempty_minimal_not_broad' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.nonempty_minimal_not_broad
+
+/-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.old_constructors_and_projections' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.SharedBridge.old_constructors_and_projections

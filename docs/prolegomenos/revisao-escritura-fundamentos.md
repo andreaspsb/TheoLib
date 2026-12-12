@@ -4,6 +4,8 @@ Data do inventário inicial: 10 de dezembro de 2026. Revisão de acompanhamento:
 
 **Estado:** inventário inicial concluído, seguido das implementações de C1, do exemplo de Efésios 4:25, dos limites à imposição salvífica, de S1 nos dois perfis dos Artigos, do perfil parcial de clareza de Westminster da [API compartilhada de S1](suficiencia-compartilhada-resultados.md) e da [clareza mínima compartilhada com ponte de Westminster](clareza-compartilhada-resultados.md) em Prolegômenos. O [balanço da sexta etapa](balanco-sexta-etapa.md) distingue o conteúdo compartilhado, os perfis e as investigações restantes. A etapa permanece em andamento; as seções históricas abaixo registram a sequência dos incrementos.
 
+**Atualização em 12/12/2026:** o limite mínimo à imposição de exigências religiosas meramente humanas foi aprovado como compartilhado, com pontes e complemento documental delimitados. O [contrato](../specs/limites-imposicao-compartilhados/spec.md) recebeu aprovação explícita; a implementação e validação constam das [fichas](limites-imposicao-compartilhados-resultados.md). A lei ampla continua nos perfis; as classificações históricas abaixo não substituem esse estado.
+
 ## Finalidade da revisão
 
 Identificar quais necessidades teológicas já são atendidas pela biblioteca atual e quais ainda merecem desenvolvimento. O legado serve como inventário histórico das intenções anteriores; seu conteúdo não obriga a manter nomes, repetir formulações ou corrigir o arquivo histórico.
