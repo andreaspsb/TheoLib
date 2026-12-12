@@ -32,3 +32,23 @@ import TheoLib.Core.Knowledge
 /-- error: Unknown identifier `TheoLib.Legacy.Person` -/
 #guard_msgs in
 #check TheoLib.Legacy.Person
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineKnowledge.BiblicalKnowledgeContext` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineKnowledge.BiblicalKnowledgeContext
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineKnowledge.Claim` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineKnowledge.Claim
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineKnowledge.scripture` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineKnowledge.scripture
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineKnowledge.BiblicalKnowledgePremises` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineKnowledge.BiblicalKnowledgePremises
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineKnowledge.KnowledgeRepresentation` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineKnowledge.KnowledgeRepresentation

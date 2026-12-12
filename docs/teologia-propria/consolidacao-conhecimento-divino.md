@@ -14,6 +14,8 @@ A formulação foi admitida como mínima compartilhada mediante as seis pontes d
 
 O qualificativo “mínima” diz respeito às propriedades selecionadas: alcance do conhecimento. Não torna pequenos os domínios nem nega os qualificadores adicionais das fontes. O alcance da frase não deve ser reduzido silenciosamente a corações humanos; a extensão da evidência anglicana a toda verdade é uma ponte interpretativa específica, exposta abaixo para decisão.
 
+**Base bíblica:** a [revisão posterior das passagens](revisao-base-biblica-conhecimento-divino.md), autorizada pelo usuário, identifica proposições candidatas e as pontes pendentes entre Escritura e lei formal. Esta consolidação aprovada documenta a comparação confessional; não certifica sozinha essa derivação bíblica.
+
 ## 2. Evidência reaproveitada e conferência adicional
 
 A revisão registra URLs, exemplares/edições, localizadores, data, sínteses e limites das seis famílias. Esta consolidação reaproveita aquela conferência de 12/12/2026; não a apresenta como seis novas consultas diretas.

@@ -33,6 +33,8 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 - [Inventário de atributos divinos](teologia-propria/inventario-atributos-divinos.md): revisão do legado e dos recursos atuais.
 - [Conhecimento divino/onisciência nas seis famílias](teologia-propria/revisao-conhecimento-divino.md): revisão concluída. A [consolidação aprovada](teologia-propria/consolidacao-conhecimento-divino.md) registra a formulação compartilhada, as seis pontes e os usos complementares; o [contrato formal aprovado](specs/conhecimento-divino-minimo/spec.md) foi implementado, com [resultados e controles](teologia-propria/conhecimento-divino-resultados.md).
 
+- [Base bíblica do conhecimento divino](teologia-propria/revisao-base-biblica-conhecimento-divino.md): sete passagens conferidas; leituras de PB-K1–PB-K4 e recorte inicial aprovados. O [contrato aprovado da ligação bíblica](specs/base-biblica-conhecimento-divino/spec.md) foi implementado com premissas nomeadas e alcance para um par indicado. As [fichas](teologia-propria/base-biblica-conhecimento-resultados.md) registram validação e limites; a generalização universal permanece pendente.
+
 ## Perfis confessionais
 
 ### Batismo

@@ -2,6 +2,7 @@ import TheoLib.Core
 import TheoLib.Prolegomena
 import TheoLib.Profiles
 import TheoLib.TheologyProper
+import TheoLib.Scripture
 
 /-!
 # TheoLib

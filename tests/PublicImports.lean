@@ -8,6 +8,14 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.TheologyProper.DivineKnowledgeCoverage
 #check TheoLib.TheologyProper.known_of_true_of_divine_nature
 #check TheoLib.TheologyProper.not_true_of_not_known_of_divine_nature
+#check TheoLib.Scripture.DivineKnowledge.BiblicalKnowledgeContext
+#check TheoLib.Scripture.DivineKnowledge.Claim
+#check TheoLib.Scripture.DivineKnowledge.scripture
+#check TheoLib.Scripture.DivineKnowledge.BiblicalKnowledgePremises
+#check TheoLib.Scripture.DivineKnowledge.KnowledgeRepresentation
+#check TheoLib.Scripture.DivineKnowledge.biblical_knowledge_claim_holds
+#check TheoLib.Scripture.DivineKnowledge.selected_content_known_of_first_john
+#check TheoLib.Scripture.DivineKnowledge.selected_knowledge_coverage_of_first_john
 #check TheoLib.Ontology
 #check TheoLib.TemporalModel
 #check TheoLib.StateModel
