@@ -80,3 +80,18 @@ Sequência aprovada e executada:
 6. Registrar fontes por referência à consolidação, limites e validação real nas fichas; atualizar tema, plano e índice. Não consultar o GitHub; commit e push não integram esse desenho.
 
 As seis atividades foram concluídas. A validação integral e seus limites estão nas [fichas do recorte](prolegomenos/verdade-ensino-salvacao-resultados.md); API anterior e filtros do workflow foram preservados. Sem commit, push ou consulta ao GitHub.
+
+## Exemplo salvífico integrado: Efésios 2:8–9
+
+**Estado em 12/12/2026:** implementação autorizada pela solicitação de continuidade após apresentação da [revisão](exemplos/revisao-efesios-2-8-9.md) e do [contrato](specs/exemplo-efesios-2-8-9/spec.md). Código e controles implementados; validação nas [fichas](exemplos/efesios-2-8-9-resultados.md).
+
+Sequência autorizada e executada:
+
+1. Criar os controles de `tests/Ephesians289.lean` e confirmar a ausência da API do exemplo, preservando os 21 arquivos atuais.
+2. Implementar `Examples/Ephesians289.lean` com contexto, fórmula composta, dois componentes de ensino e controle sem ligação; receber `necessary` e o modelo de atribuição divina separadamente.
+3. Demonstrar o lema de coerência formal e as quatro aplicações, mantendo a fidelidade como argumento explícito e sem prover automaticamente leis ou necessidade salvífica.
+4. Verificar os controles da spec, incluindo caso salvo não vazio, obras como fundamento versus prática, escopo, vacuidade, salvação pessoal e procedência diferente de equivalência de significado.
+5. Incluir o novo teste no workflow preservando filtros e verificar que a raiz não importa o exemplo. Rodar no WSL build, os 22 testes e a demonstração com avisos como erros; auditar os cinco resultados e os controles novos.
+6. Registrar fichas com a fonte, interpretação, hipóteses e validação obtida; atualizar tema, plano e índice. Sem consulta ao GitHub; commit e push não integram o desenho.
+
+As seis atividades foram concluídas. A regressão prevista passou no WSL; fontes, hipóteses e resultados efetivos constam das fichas do exemplo. A API anterior, os filtros do workflow e a importação explícita foram preservados. Sem commit, push ou consulta ao GitHub.

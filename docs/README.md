@@ -55,6 +55,7 @@ Os perfis são documentais e parciais; importar seus registros não fornece suas
 
 - [Contrato interpretativo de Efésios 4:25](exemplos/contrato-efesios-4-25.md).
 - [Resultados, controles e limites](exemplos/efesios-4-25-resultados.md).
+- Efésios 2:8–9: [revisão interpretativa](exemplos/revisao-efesios-2-8-9.md), [contrato implementado](specs/exemplo-efesios-2-8-9/spec.md) e [resultados](exemplos/efesios-2-8-9-resultados.md), com fidelidade e necessidade salvífica explícitas, sob importação própria.
 
 ## Histórico
 

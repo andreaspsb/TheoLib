@@ -30,6 +30,8 @@ A etapa 6 desenvolve conteúdo teológico nos módulos atuais, usando o legado c
 
 O primeiro exemplo de aplicação a uma passagem real está em `TheoLib.Examples.Ephesians425`, sob importação explícita. O [contrato aprovado de Efésios 4:25](docs/exemplos/contrato-efesios-4-25.md) e suas [fichas](docs/exemplos/efesios-4-25-resultados.md) documentam fonte, interpretação comunitária, premissas e limites. O exemplo distingue dever de falar a verdade, endosso do ensinamento e prática efetiva. Passaram localmente build de 72 tarefas, doze arquivos de testes e demonstração; a CI remota não foi consultada.
 
+O exemplo `TheoLib.Examples.Ephesians289` integra S1, comunicação divina e verdade restrita em Efésios 2:8–9, com necessidade salvífica e fidelidade fornecidas explicitamente. As [fichas](docs/exemplos/efesios-2-8-9-resultados.md) registram os cinco resultados e seus limites; a importação permanece explícita.
+
 A [revisão documental da suficiência](docs/perfis/escritura/revisao-suficiencia-escrituras.md) compara o conteúdo necessário à salvação, os limites à imposição e as formulações amplas de fé e prática. O [recorte de imposição salvífica aprovado](docs/perfis/escritura/contrato-limites-imposicao-salvacao.md) está implementado nos perfis anglicano, dos Artigos metodistas e EUB, com premissas explícitas e [fichas próprias](docs/perfis/escritura/limites-imposicao-salvacao-resultados.md). Passaram no WSL o build de 84 tarefas, treze arquivos de testes e demonstração. Isso não formaliza toda a suficiência ou altera o núcleo comum; a CI remota não foi consultada.
 
 A [suficiência do conteúdo necessário à salvação](docs/perfis/escritura/contrato-suficiencia-conteudo-salvacao.md) está implementada nos perfis dos Artigos anglicanos e metodistas, com premissa própria e dois resultados condicionais, independentes da imposição. As [fichas](docs/perfis/escritura/suficiencia-conteudo-salvacao-resultados.md) registram build de 84 tarefas, quatorze arquivos de testes e demonstração aprovados no WSL. A EUB permanece em cotejo documental para este incremento; S1 não é promovida ao núcleo comum.
@@ -79,7 +81,8 @@ TheoLib/
 │   ├── Scripture.lean      -- Afirmação, interpretação e premissa de veracidade
 │   └── Contexts.lean       -- Designadores e premissas de distinção e exaustividade
 ├── Examples/
-│   └── Ephesians425.lean   -- Aplicação interpretativa de C1, com importação explícita
+│   ├── Ephesians425.lean   -- Aplicação interpretativa de C1, com importação explícita
+│   └── Ephesians289.lean   -- Exemplo salvífico integrado, sob importação explícita
 ├── Legacy.lean             -- Entrada histórica, com importação explícita
 └── Legacy/                 -- Nove módulos anteriores em TheoLib.Legacy
     ├── Prolegomena/
@@ -195,6 +198,7 @@ lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
 lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
 lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
 lake env lean -DwarningAsError=true tests/Ephesians425.lean
+lake env lean -DwarningAsError=true tests/Ephesians289.lean
 lake env lean -DwarningAsError=true tests/SalvationImposition.lean
 lake env lean -DwarningAsError=true tests/SalvationSufficiency.lean
 lake env lean -DwarningAsError=true tests/ScriptureClarity.lean

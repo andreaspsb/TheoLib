@@ -146,3 +146,7 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Prolegomena.truthful_communication_witness_of_necessary
 #check TheoLib.Prolegomena.salvation_communication_truthfulness_of_divine_truthfulness
 #check TheoLib.Prolegomena.necessary_teaching_holds_of_salvation_communication_truthfulness
+
+/-- error: Unknown identifier `TheoLib.Examples.Ephesians289.SalvationContext` -/
+#guard_msgs in
+#check TheoLib.Examples.Ephesians289.SalvationContext

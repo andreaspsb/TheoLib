@@ -151,6 +151,8 @@ Aprovar um perfil não o promove ao núcleo comum. O silêncio de uma fonte ou a
 
 **Verdade mínima do ensino salvífico, em 11/12/2026:** após a [revisão](prolegomenos/revisao-veracidade-ensino-salvacao.md) e a [consolidação das seis famílias](prolegomenos/consolidacao-verdade-ensino-salvacao-seis-familias.md), o usuário aprovou a formulação mínima, as seis pontes e os usos complementares como compartilhados. O [contrato formal](specs/verdade-ensino-salvacao-compartilhada/spec.md) foi aprovado e implementado com testemunha verdadeira para o ensino necessário comunicado e fidelidade separada; as [fichas](prolegomenos/verdade-ensino-salvacao-resultados.md) registram quatro resultados, controles e validação local. B universal e inerrância ampla permanecem em investigação. As aprovações e APIs anteriores foram preservadas.
 
+**Exemplo salvífico integrado de Efésios 2:8–9:** [revisão interpretativa](exemplos/revisao-efesios-2-8-9.md) e [contrato](specs/exemplo-efesios-2-8-9/spec.md) apresentados em 11/12/2026; implementação autorizada pela solicitação de continuidade em 12/12. O exemplo aplica S1, CD e verdade restrita com necessidade e fidelidade explícitas; os cinco resultados, controles e validação estão nas [fichas](exemplos/efesios-2-8-9-resultados.md). Não há nova classificação comum de necessidade salvífica ou identificação de salvação com justificação.
+
 ### Demais conteúdos e conclusão
 
 Usar o legado como referência histórica das intenções anteriores. Desenvolver definições, premissas e provas nos módulos atuais; não há obrigação de recriar nomes ou corrigir placeholders históricos.
