@@ -12,6 +12,8 @@ Status: primeira etapa concluída e aprovada pelo usuário em 10/12/2026. Estão
 
 **Limite mínimo à imposição, aprovado em 12/12/2026:** “Não se devem impor exigências religiosas meramente humanas como condições necessárias à salvação.” A aprovação inclui as seis pontes e o complemento de Augsburgo XXVIII da [consolidação](../perfis/escritura/consolidacao-limites-imposicao-seis-familias.md), com o [contrato próprio](../specs/limites-imposicao-compartilhados/spec.md). Classificação documental, proibição normativa e cumprimento permanecem distintos; não se promove a lei ampla dos perfis. As [fichas](../prolegomenos/limites-imposicao-compartilhados-resultados.md) registram a implementação e os controles.
 
+**Dimensão normativa da conduta, aprovada em 12/12/2026:** “As Escrituras do Antigo e do Novo Testamento constituem norma para avaliar a fé e a conduta cristãs.” Formulação complementar, seis pontes e usos delimitados aprovados na [consolidação](../perfis/escritura/consolidacao-suficiencia-fe-vida-pratica.md), incluindo Epítome VI. Não renumera C1–C6 nem reescreve C1 vigente; o [contrato operacional](../specs/autoridade-fe-conduta/spec.md) recebeu aprovação própria para aplicar C1 a juízos de fé e de dever, com controles específicos. Completude material ampla permanece em investigação.
+
 ## Propósito e público
 
 O TheoLib é uma biblioteca de teologia sistemática em Lean 4. Seu objetivo é representar conceitos com precisão, explicitar as premissas adotadas e verificar consequências lógicas, permitindo comparar formulações confessionais sem apagar suas diferenças.

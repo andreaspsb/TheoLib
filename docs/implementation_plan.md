@@ -110,3 +110,17 @@ Sequência aprovada:
 6. Registrar fichas por referência à consolidação e atualizar tema, plano e índice com resultados reais. Não consultar o GitHub; commit e push dependem de solicitação própria.
 
 As seis atividades foram concluídas. Passaram no WSL o build de 125 tarefas, os 23 arquivos de testes e a demonstração, com avisos tratados como erros. Os 29 controles novos e as 33 auditorias passaram sem dependência de axiomas. A API anterior dos perfis, a separação entre regra mínima e lei ampla, as fronteiras de importação e os filtros do workflow foram preservados. Limites e evidência nas fichas. Sem commit, push ou consulta ao GitHub; a sexta etapa permanece em andamento.
+
+## Autoridade sobre juízos de fé e conduta
+
+**Estado em 12/12/2026:** formulação normativa, seis pontes e usos complementares da [consolidação](perfis/escritura/consolidacao-suficiencia-fe-vida-pratica.md) aprovados. O [contrato operacional](specs/autoridade-fe-conduta/spec.md) recebeu aprovação própria em resposta posterior; a implementação dos controles foi autorizada. Validação nas [fichas](prolegomenos/autoridade-fe-conduta-resultados.md). A completude material ampla segue em investigação.
+
+Sequência aprovada:
+
+1. Criar `tests/FaithConductAuthority.lean`, com modelo sintético que diferencie juízos de fé, juízos de dever e comportamento efetivo, importando diretamente a API de C1.
+2. Aplicar os quatro resultados existentes aos dois domínios e verificar os contramodelos de autoridade, conformidade, verdade, prática, escopo, atribuição, vínculos, coerência e vacuidade. Não criar registros ou wrappers públicos redundantes.
+3. Auditar os quatro resultados reutilizados e as novas declarações de controle sem dependência de axiomas; preservar API, exemplos e perfis. Como a API já existe, não se exige falha inicial de declaração ausente.
+4. Incluir o novo teste no workflow conservando filtros; rodar no WSL o novo arquivo, build, os 23 testes atuais e demonstração, com avisos como erros. Total previsto: 24 arquivos.
+5. Publicar fichas com fontes por referência, hipóteses, limites e validação real; atualizar o estado. Não consultar o GitHub; commit e push dependem de solicitação própria.
+
+As cinco atividades foram concluídas. Passaram no WSL o novo arquivo, o build de 125 tarefas, os 23 testes anteriores e a demonstração, com avisos tratados como erros: total de 24 arquivos. Os 33 controles e as 37 auditorias novas passaram sem dependência de axiomas. A biblioteca, os exemplos e os perfis não foram editados; o workflow preservou seus filtros. Fontes e limites estão nas fichas. Sem commit, push ou consulta ao GitHub; a completude material ampla e a sexta etapa permanecem em andamento.

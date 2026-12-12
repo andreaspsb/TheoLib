@@ -8,6 +8,8 @@ Data de consulta: 10 de dezembro de 2026.
 
 Esta análise continua a sexta etapa do [plano](../../plano-longo-prazo.md#6-desenvolver-o-conteúdo-teológico-dos-módulos-atuais) e o [inventário de Escritura e fundamentos](../../prolegomenos/revisao-escritura-fundamentos.md). Aplica o critério dos [fundamentos](../../fundamentos/fundamentos.md): apoio positivo no corpus das seis famílias, significado compatível e ausência de divergência relevante não resolvida. Ausência de evidência não é negação; redações diferentes não são divergência por si mesmas.
 
+**Desenvolvimentos posteriores em 12/12/2026:** o [limite mínimo de imposição](consolidacao-limites-imposicao-seis-familias.md) foi aprovado e implementado sob contrato próprio. O alcance amplo S3 recebeu [revisão específica de fé e vida/prática](revisao-suficiencia-fe-vida-pratica.md), com distinção entre norma, completude material e circunstâncias. A revisão inicial abaixo continua como registro histórico; não representa o estado atual desses dois desenvolvimentos.
+
 ## 1. Resultado principal
 
 A revisão distingue três afirmações: a presença do conteúdo necessário à salvação, os limites à imposição de artigos de fé ou requisitos salvíficos e as formulações de alcance mais amplo sobre fé e vida/prática. Elas não serão reunidas em um único predicado de suficiência sem explicação.

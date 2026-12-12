@@ -57,6 +57,8 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
       - name: Check C1 normative authority
         run: lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
+      - name: Check authority over faith and conduct judgments
+        run: lake env lean -DwarningAsError=true tests/FaithConductAuthority.lean
       - name: Check interpreted Ephesians 4:25 example
         run: lake env lean -DwarningAsError=true tests/Ephesians425.lean
       - name: Check salvation-imposition profiles

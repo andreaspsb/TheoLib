@@ -90,6 +90,10 @@ As fontes primárias, edições, localizadores e pontes estão vinculados na con
 
 Em 12/12/2026 o usuário aprovou a formulação mínima, as seis pontes e o uso complementar de Augsburgo XXVIII §§34–35 e 50–56 da [consolidação das seis famílias](../perfis/escritura/consolidacao-limites-imposicao-seis-familias.md). A admissão é delimitada ao recorte; não equivale a aprovar o artigo inteiro. Fontes, edições, localizadores e diferenças estão na consolidação, sem repetir ou alargar suas conferências. O [contrato](../specs/limites-imposicao-compartilhados/spec.md) foi aprovado separadamente da consulta documental. A lei ampla dos perfis não é classificada como comum por essa aprovação.
 
+## Fé e conduta: explicitação normativa aprovada
+
+Em 12/12/2026 o usuário concordou com a formulação normativa, as seis pontes e os usos complementares da [consolidação de fé e vida/prática](../perfis/escritura/consolidacao-suficiencia-fe-vida-pratica.md). Inclui o uso de Epítome VI §§1–4 e 7 e os usos anglicano/metodista identificados, com os limites e estatutos ali registrados. A aprovação não abrange a completude material ampla, todas as teses do terceiro uso da lei ou equivalência de autoridades documentais. C1 e S1 anteriores permanecem preservados; a tradução operacional é objeto de contrato próprio.
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |
