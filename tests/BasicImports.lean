@@ -89,3 +89,11 @@ import TheoLib.Basic
 #check TheoLib.Prolegomena.not_necessary_for_faith_life_of_unsupported
 #check TheoLib.Prolegomena.faith_life_sufficiency_of_grounding_inclusion
 #check TheoLib.Prolegomena.salvation_sufficiency_of_faith_life_sufficiency
+
+-- Partial documentary veracity profiles and conditional representation.
+#check TheoLib.Prolegomena.represented_scriptural_claim_holds
+#check TheoLib.Prolegomena.scripture_truthfulness_of_representation
+#check TheoLib.Profiles.Bfm2000.ScriptureVeracity
+#check TheoLib.Profiles.Ag2015.OriginalScriptureContext
+#check TheoLib.Profiles.Ag2015.OriginalScriptureVeracity
+#check TheoLib.Profiles.Ag2015.original_scripture_truthfulness

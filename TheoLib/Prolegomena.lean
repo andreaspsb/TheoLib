@@ -1,4 +1,5 @@
 import TheoLib.Prolegomena.Scripture
+import TheoLib.Prolegomena.ScriptureRepresentation
 import TheoLib.Prolegomena.Authority
 import TheoLib.Prolegomena.Sufficiency
 import TheoLib.Prolegomena.FaithLifeSufficiency

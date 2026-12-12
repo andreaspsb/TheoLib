@@ -98,6 +98,10 @@ Em 12/12/2026 o usuário concordou com a formulação normativa, as seis pontes 
 
 Em 12/12/2026 o usuário aprovou a formulação material, as seis pontes e os usos delimitados da [consolidação](../perfis/escritura/consolidacao-suficiencia-fe-vida-pratica.md#7-formulação-material-aprovada). A admissão inclui Catecismo Maior I §311 e II §§1–6 e 70; Regras Gerais metodistas, conclusão e contexto das três regras, exemplar UMC 2016; 1689 I.6; e os usos materiais da primeira homilia anglicana, parte I, e introdução do art. V das AG 2025. URLs, edições, datas e limites de cada exemplar estão na [investigação complementar](../perfis/escritura/revisao-suficiencia-fe-vida-pratica.md#6-investigação-material-complementar-em-12122026). Não equipara esses documentos, suas vias de fundamento ou todas as suas teses. O [contrato formal](../specs/suficiencia-fe-vida/spec.md) recebeu aprovação própria; resultados e validação nas [fichas materiais](../prolegomenos/suficiencia-fe-vida-resultados.md).
 
+## Perfis parciais de veracidade: BFM I e AG 2015
+
+Em 12/12/2026 o usuário aprovou as formulações operacionais, os alcances e o [contrato comparativo](../specs/inerrancia-bfm-ag/spec.md) da [consolidação BFM I × AG 2015](../perfis/escritura/consolidacao-inerrancia-bfm-ag.md). Trata-se de perfis documentais parciais e ponte lógica condicionada, sem definição técnica comum às seis famílias. Objetos, originalidade, atribuição, cobertura e transporte semântico permanecem distintos. Resultados e validação nas [fichas](../perfis/escritura/inerrancia-bfm-ag-resultados.md). Não admite por essa decisão o uso pendente da conclusão da homilia anglicana nem representa as outras quatro famílias por esses dois documentos.
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |

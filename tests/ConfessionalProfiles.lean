@@ -1,4 +1,5 @@
 import TheoLib.Profiles
+import TheoLib.Prolegomena.ScriptureRepresentation
 
 /-!
 # Partial confessional profile controls
@@ -247,3 +248,198 @@ theorem infant_alone_does_not_force_admission :
 #print axioms infant_alone_does_not_force_admission
 
 end TheoLib.Tests.ConfessionalProfiles
+
+
+namespace TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity
+
+open TheoLib.Prolegomena
+
+def source : ScriptureModel where
+  Claim := Unit
+  meaning _ := True
+  affirmed _ := True
+
+def faithfulCopy : ScriptureModel where
+  Claim := Bool
+  meaning _ := True
+  affirmed _ := True
+
+def badCopy : ScriptureModel where
+  Claim := Unit
+  meaning _ := False
+  affirmed _ := True
+
+theorem source_truth : ScriptureTruthfulness source := ⟨fun _ _ => True.intro⟩
+theorem bfm_profile : Bfm2000.ScriptureVeracity source := ⟨source_truth⟩
+
+theorem bfm_old_api : source.meaning () :=
+  affirmed_claim_holds source bfm_profile.truthfulness () True.intro
+
+def corresponds (_ : faithfulCopy.Claim) (_ : source.Claim) : Prop := True
+
+theorem coverage : ∀ t, faithfulCopy.affirmed t → ∃ s, source.affirmed s ∧ corresponds t s :=
+  fun _ _ => ⟨(), True.intro, True.intro⟩
+
+theorem meaning_transport : ∀ t s, faithfulCopy.affirmed t → source.affirmed s →
+    corresponds t s → source.meaning s → faithfulCopy.meaning t :=
+  fun _ _ _ _ _ _ => True.intro
+
+theorem bfm_additional_transport : ScriptureTruthfulness faithfulCopy :=
+  scripture_truthfulness_of_representation source faithfulCopy corresponds bfm_profile.truthfulness
+    coverage meaning_transport
+
+theorem bfm_not_automatic : ¬ Bfm2000.ScriptureVeracity badCopy :=
+  fun h => h.truthfulness.sound () True.intro
+
+theorem bfm_not_arbitrary_destination :
+    Bfm2000.ScriptureVeracity source ∧ ¬ ScriptureTruthfulness badCopy :=
+  ⟨bfm_profile, fun h => h.sound () True.intro⟩
+
+inductive Text where
+  | original | faithful | bad
+
+def context : Ag2015.OriginalScriptureContext where
+  Text := Text
+  scripture
+    | .original => source
+    | .faithful => faithfulCopy
+    | .bad => badCopy
+  isOriginal
+    | .original => True
+    | .faithful | .bad => False
+
+theorem ag_profile : Ag2015.OriginalScriptureVeracity context where
+  originalsTruthful text ho := by
+    cases text with
+    | original => exact source_truth
+    | faithful | bad => exact False.elim ho
+
+theorem selected_original : ScriptureTruthfulness (context.scripture .original) :=
+  Ag2015.original_scripture_truthfulness context ag_profile .original True.intro
+
+theorem original_claim : (context.scripture .original).meaning () :=
+  affirmed_claim_holds (context.scripture .original) selected_original () True.intro
+
+theorem faithful_destination :
+    ScriptureTruthfulness (context.scripture .faithful) ∧ ¬ context.isOriginal .faithful :=
+  ⟨scripture_truthfulness_of_representation (context.scripture .original)
+      (context.scripture .faithful) corresponds selected_original coverage meaning_transport,
+    fun h => h⟩
+
+theorem ag_not_all_texts :
+    Ag2015.OriginalScriptureVeracity context ∧ ¬ context.isOriginal .bad ∧
+    ¬ ScriptureTruthfulness (context.scripture .bad) :=
+  ⟨ag_profile, (fun h => h), fun h => h.sound () True.intro⟩
+
+def allOriginal : Ag2015.OriginalScriptureContext :=
+  { context with isOriginal := fun _ => True }
+
+theorem classification_not_veracity :
+    allOriginal.isOriginal .bad ∧ ¬ Ag2015.OriginalScriptureVeracity allOriginal :=
+  ⟨True.intro, fun h => (h.originalsTruthful .bad True.intro).sound () True.intro⟩
+
+def noOriginal : Ag2015.OriginalScriptureContext :=
+  { context with isOriginal := fun _ => False }
+
+theorem no_original_vacuity :
+    Ag2015.OriginalScriptureVeracity noOriginal ∧ ¬ (∃ t, noOriginal.isOriginal t) :=
+  ⟨⟨fun _ ho => False.elim ho⟩, fun ⟨_, ho⟩ => ho⟩
+
+def emptyContext : Ag2015.OriginalScriptureContext where
+  Text := Empty
+  scripture text := nomatch text
+  isOriginal text := nomatch text
+
+theorem empty_text_vacuity :
+    Ag2015.OriginalScriptureVeracity emptyContext ∧ ¬ (∃ _ : emptyContext.Text, True) :=
+  ⟨⟨fun text => nomatch text⟩, fun ⟨text, _⟩ => nomatch text⟩
+
+def quiet : ScriptureModel := { badCopy with affirmed := fun _ => False }
+
+theorem no_assertions_bfm_vacuity : Bfm2000.ScriptureVeracity quiet ∧ ¬ quiet.meaning () :=
+  ⟨⟨⟨fun _ hc => False.elim hc⟩⟩, fun h => h⟩
+
+universe u v
+
+theorem generic_original (C : Ag2015.OriginalScriptureContext.{u, v})
+    (h : Ag2015.OriginalScriptureVeracity C) (text : C.Text) (ho : C.isOriginal text) :
+    ScriptureTruthfulness (C.scripture text) :=
+  Ag2015.original_scripture_truthfulness C h text ho
+
+end TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity
+
+/-- info: 'TheoLib.Profiles.Ag2015.original_scripture_truthfulness' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Profiles.Ag2015.original_scripture_truthfulness
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.source_truth' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.source_truth
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_profile' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_profile
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_old_api' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_old_api
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.coverage' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.coverage
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.meaning_transport' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.meaning_transport
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_additional_transport' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_additional_transport
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_not_automatic' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_not_automatic
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_not_arbitrary_destination' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.bfm_not_arbitrary_destination
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.ag_profile' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.ag_profile
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.selected_original' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.selected_original
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.original_claim' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.original_claim
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.faithful_destination' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.faithful_destination
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.ag_not_all_texts' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.ag_not_all_texts
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.classification_not_veracity' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.classification_not_veracity
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.no_original_vacuity' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.no_original_vacuity
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.empty_text_vacuity' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.empty_text_vacuity
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.no_assertions_bfm_vacuity' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.no_assertions_bfm_vacuity
+
+/-- info: 'TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.generic_original' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ConfessionalProfiles.ScriptureVeracity.generic_original

@@ -55,6 +55,8 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ProlegomenaModels.lean
       - name: Check confessional profiles
         run: lake env lean -DwarningAsError=true tests/ConfessionalProfiles.lean
+      - name: Check conditional scriptural representation
+        run: lake env lean -DwarningAsError=true tests/ScriptureRepresentation.lean
       - name: Check C1 normative authority
         run: lake env lean -DwarningAsError=true tests/ScriptureAuthority.lean
       - name: Check authority over faith and conduct judgments

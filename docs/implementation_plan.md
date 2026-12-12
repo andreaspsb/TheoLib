@@ -139,3 +139,18 @@ Sequência aprovada:
 6. Publicar fichas com fontes por referência, domínio, hipóteses, limites e validação real; atualizar tema, índice e plano. Não consultar o GitHub; commit e push dependem de solicitação própria.
 
 As seis atividades foram concluídas. Passaram no WSL o build de 128 tarefas, os 25 arquivos de testes e a demonstração, com avisos tratados como erros. Os 37 controles novos e as 41 auditorias passaram sem dependência de axiomas. O novo registro e os quatro resultados foram exportados, preservando S1, C1, perfis, exemplos e filtros da CI. Fontes, hipóteses e limites constam das fichas. Sem commit, push ou consulta ao GitHub; a sexta etapa permanece em andamento.
+
+## Veracidade nos perfis BFM I e AG 2015
+
+**Estado em 12/12/2026:** recorte comparativo aprovado e [consolidado](perfis/escritura/consolidacao-inerrancia-bfm-ag.md). As formulações operacionais, o alcance do transporte e o [contrato formal](specs/inerrancia-bfm-ag/spec.md) receberam aprovação própria, autorizando implementação. Resultados e validação nas [fichas](perfis/escritura/inerrancia-bfm-ag-resultados.md). Sem nova definição técnica comum das seis famílias.
+
+Sequência aprovada:
+
+1. Criar `tests/ScriptureRepresentation.lean` e os controles de perfil no arquivo existente, confirmando a ausência da API antes de implementá-la. Preservar os 25 arquivos atuais.
+2. Implementar ponte genérica em `Prolegomena/ScriptureRepresentation.lean`, recebendo correspondência, cobertura e direção semântica separadamente, com dois resultados.
+3. Implementar perfil BFM em modelo identificado e perfil AG em contexto de textos com originalidade fornecida, incluindo o único resultado específico de seleção de original. Não criar wrappers públicos redundantes para transporte.
+4. Verificar os contramodelos de cobertura, direção semântica, veracidade, atribuição, relato, originalidade e vacuidade; preservar as APIs e os outros perfis. Auditar os três resultados e as novas declarações de controle sem dependência de axiomas.
+5. Exportar pelos agregadores adequados e incluir o novo teste no workflow mantendo filtros. Rodar no WSL build, os 26 arquivos de testes previstos e demonstração, com avisos tratados como erros.
+6. Publicar fichas com fonte, escopo, hipóteses e validação real; atualizar tema, plano e índice. Não consultar o GitHub; commit e push dependem de solicitação própria.
+
+As seis atividades foram concluídas. Passaram no WSL o build de 137 tarefas, os 26 arquivos de testes e a demonstração, com avisos tratados como erros. Os 42 controles novos e as 45 auditorias passaram sem dependência de axiomas. Foram preservados os alcances BFM/AG, as APIs anteriores, os outros perfis e os filtros da CI. Fontes, hipóteses e limites constam das fichas. Sem commit, push ou consulta ao GitHub; as pendências das demais famílias e a sexta etapa permanecem em andamento.

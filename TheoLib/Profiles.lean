@@ -1,6 +1,8 @@
 import TheoLib.Profiles.Baptism
 import TheoLib.Profiles.Westminster.Baptism
 import TheoLib.Profiles.Bfm2000.Baptism
+import TheoLib.Profiles.Bfm2000.Scripture
+import TheoLib.Profiles.Ag2015.Scripture
 import TheoLib.Profiles.Comparison.BaptismRecipients
 import TheoLib.Profiles.Salvation
 import TheoLib.Profiles.Comparison.SalvationImposition
