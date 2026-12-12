@@ -21,6 +21,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 |---|---|---|
 | Atribuição divina e veracidade | [Piloto de referência](prolegomenos/piloto-prolegomenos.md) | [Fichas](prolegomenos/prolegomenos-resultados.md) |
 | Comunicação divina mínima compartilhada | [Revisão inicial](prolegomenos/revisao-inspiracao-atribuicao-divina.md), [consolidação aprovada](prolegomenos/consolidacao-comunicacao-divina-seis-familias.md) e [contrato formal aprovado](specs/comunicacao-divina-compartilhada/spec.md) | [Resultados e controles](prolegomenos/comunicacao-divina-compartilhada-resultados.md); implementação em Prolegômenos, com A universal e B separadas |
+| Verdade mínima do ensino salvífico compartilhada | [Revisão](prolegomenos/revisao-veracidade-ensino-salvacao.md), [consolidação aprovada](prolegomenos/consolidacao-verdade-ensino-salvacao-seis-familias.md) e [contrato formal aprovado](specs/verdade-ensino-salvacao-compartilhada/spec.md) | [Resultados e controles](prolegomenos/verdade-ensino-salvacao-resultados.md); implementação em Prolegômenos, com fidelidade interpretativa separada |
 | Autoridade normativa de C1 | [Contrato](prolegomenos/contrato-autoridade-normativa.md) | [Fichas](prolegomenos/autoridade-normativa-resultados.md) |
 | Suficiência mínima compartilhada — S1 | [Contrato formal aprovado](specs/suficiencia-compartilhada/spec.md) | [Resultados, compatibilidade e controles](prolegomenos/suficiencia-compartilhada-resultados.md) |
 | Clareza mínima compartilhada | [Contrato formal aprovado](specs/clareza-compartilhada/spec.md) | [Resultados, ponte e controles](prolegomenos/clareza-compartilhada-resultados.md) |
@@ -71,6 +72,8 @@ Esses registros conservam contexto de fases anteriores. Versões, arquitetura, p
 - [Contrato aprovado de comunicação divina mínima](specs/comunicacao-divina-compartilhada/spec.md), implementado com testemunha por ensino, ponte para S1 e separação explícita de veracidade; [fichas](prolegomenos/comunicacao-divina-compartilhada-resultados.md).
 
 ## Convenção de manutenção
+
+O [AGENTS.md da raiz](../AGENTS.md) registra o fluxo econômico aprovado para as próximas etapas e novos chats, preservando o rigor das fontes e dos testes.
 
 Novos documentos devem entrar no grupo correspondente e neste índice. Contratos registram interpretações e hipóteses; fichas registram enunciados, limites e validações efetivamente executadas. O plano acompanha o estado das etapas, sem transformar planos ou exemplos em provas concluídas.
 

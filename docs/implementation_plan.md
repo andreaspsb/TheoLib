@@ -65,3 +65,18 @@ Sequência aprovada e executada:
 7. Publicar fichas com fontes, escolha de quantificação, limites e resultados realmente obtidos; atualizar o acompanhamento. A revisão de conformidade e validação corresponde ao escopo de `$squad-quality`.
 
 As sete atividades foram concluídas sob a aprovação formal. Passaram no WSL o build de 114 tarefas, os vinte arquivos de testes e a demonstração, com avisos tratados como erros. Os 28 controles novos e as 32 auditorias passaram sem dependência de axiomas. API anterior, fronteiras de importação e filtros do workflow foram preservados. O GitHub não foi consultado; não houve commit ou push. As alterações documentais anteriores do checkout foram preservadas.
+
+## Verdade mínima do ensino salvífico
+
+**Estado em 11/12/2026:** formulação, seis pontes e usos complementares aprovados documentalmente como compartilhados. O [contrato formal](specs/verdade-ensino-salvacao-compartilhada/spec.md) recebeu aprovação própria e foi implementado; ver [fichas](prolegomenos/verdade-ensino-salvacao-resultados.md).
+
+Sequência aprovada e executada:
+
+1. Criar `tests/SharedSalvationTruthfulness.lean`, confirmando a ausência da API prevista e preservando os vinte arquivos existentes.
+2. Implementar `Prolegomena/SalvationTruthfulness.lean`: testemunha verdadeira e lei restrita condicionada à comunicação, sem incorporar CD ou fidelidade no registro.
+3. Demonstrar os quatro resultados da spec, com ponte de B e conclusão sobre o ensino apenas sob CD, veracidade restrita e transporte semântico explícitos.
+4. Implementar os contramodelos exigidos, especialmente coincidência das quatro condições, troca de testemunha, ausência isolada de veracidade ou fidelidade, vacuidade, escopo e não implicação de B universal.
+5. Exportar pelo agregador, conferir a API antiga e atualizar o workflow preservando filtros. Rodar no WSL o novo teste, os vinte atuais, build e demonstração com avisos como erros; auditar axiomas.
+6. Registrar fontes por referência à consolidação, limites e validação real nas fichas; atualizar tema, plano e índice. Não consultar o GitHub; commit e push não integram esse desenho.
+
+As seis atividades foram concluídas. A validação integral e seus limites estão nas [fichas do recorte](prolegomenos/verdade-ensino-salvacao-resultados.md); API anterior e filtros do workflow foram preservados. Sem commit, push ou consulta ao GitHub.

@@ -75,5 +75,7 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/CanonUses.lean
       - name: Check shared minimal divine communication
         run: lake env lean -DwarningAsError=true tests/SharedDivineCommunication.lean
+      - name: Check shared minimal salvation truthfulness
+        run: lake env lean -DwarningAsError=true tests/SharedSalvationTruthfulness.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

@@ -139,3 +139,10 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Prolegomena.salvation_sufficiency_of_divine_communication
 #check TheoLib.Prolegomena.salvation_divine_communication_of_sufficiency_and_attribution
 #check TheoLib.Prolegomena.necessary_teaching_holds_of_divine_truthfulness
+
+#check TheoLib.Prolegomena.TruthfullyDivinelyCommunicated
+#check TheoLib.Prolegomena.SalvationCommunicationTruthfulness
+#check TheoLib.Prolegomena.divine_communication_of_truthful_communication
+#check TheoLib.Prolegomena.truthful_communication_witness_of_necessary
+#check TheoLib.Prolegomena.salvation_communication_truthfulness_of_divine_truthfulness
+#check TheoLib.Prolegomena.necessary_teaching_holds_of_salvation_communication_truthfulness

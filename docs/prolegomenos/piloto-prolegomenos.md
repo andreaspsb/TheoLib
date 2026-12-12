@@ -88,7 +88,7 @@ Essa conferência não atribui negação de A ou B a nenhuma família. Identific
 | Premissa B | Formulação aprovada para uso condicional; classificação confessional em investigação | Registro de hipótese implementado e verificado; sua verdade não é afirmada para todo modelo |
 | Consequências A/B | Raciocínio condicional reutilizável; não inclusão automática das premissas no núcleo doutrinário | Verificadas formalmente no WSL, sob as hipóteses documentadas |
 
-As consequências sob A e B foram verificadas sem declarar que elas são consensuais. Nenhum perfil é instanciado automaticamente, e este piloto não altera as cinco formulações documentais aprovadas.
+As consequências sob A e B foram verificadas sem declarar que elas são consensuais. Nenhum perfil é instanciado automaticamente, e este piloto não altera as cinco formulações documentais aprovadas. A [revisão posterior de veracidade do ensino salvífico](revisao-veracidade-ensino-salvacao.md) confere as seis famílias e propõe uma candidata mínima; não promove B universal, não certifica interpretações e não altera a API deste piloto.
 
 ## Três resultados implementados
 
