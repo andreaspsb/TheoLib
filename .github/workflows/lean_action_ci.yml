@@ -69,6 +69,8 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/SalvationSufficiency.lean
       - name: Check shared salvation-content sufficiency
         run: lake env lean -DwarningAsError=true tests/SharedSalvationSufficiency.lean
+      - name: Check shared material sufficiency for faith and life
+        run: lake env lean -DwarningAsError=true tests/FaithLifeSufficiency.lean
       - name: Check conditional Westminster clarity
         run: lake env lean -DwarningAsError=true tests/ScriptureClarity.lean
       - name: Check shared minimal Scripture clarity

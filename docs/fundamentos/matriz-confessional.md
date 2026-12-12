@@ -94,6 +94,10 @@ Em 12/12/2026 o usuário aprovou a formulação mínima, as seis pontes e o uso 
 
 Em 12/12/2026 o usuário concordou com a formulação normativa, as seis pontes e os usos complementares da [consolidação de fé e vida/prática](../perfis/escritura/consolidacao-suficiencia-fe-vida-pratica.md). Inclui o uso de Epítome VI §§1–4 e 7 e os usos anglicano/metodista identificados, com os limites e estatutos ali registrados. A aprovação não abrange a completude material ampla, todas as teses do terceiro uso da lei ou equivalência de autoridades documentais. C1 e S1 anteriores permanecem preservados; a tradução operacional é objeto de contrato próprio.
 
+## Suficiência material para fé e vida: complementos aprovados
+
+Em 12/12/2026 o usuário aprovou a formulação material, as seis pontes e os usos delimitados da [consolidação](../perfis/escritura/consolidacao-suficiencia-fe-vida-pratica.md#7-formulação-material-aprovada). A admissão inclui Catecismo Maior I §311 e II §§1–6 e 70; Regras Gerais metodistas, conclusão e contexto das três regras, exemplar UMC 2016; 1689 I.6; e os usos materiais da primeira homilia anglicana, parte I, e introdução do art. V das AG 2025. URLs, edições, datas e limites de cada exemplar estão na [investigação complementar](../perfis/escritura/revisao-suficiencia-fe-vida-pratica.md#6-investigação-material-complementar-em-12122026). Não equipara esses documentos, suas vias de fundamento ou todas as suas teses. O [contrato formal](../specs/suficiencia-fe-vida/spec.md) recebeu aprovação própria; resultados e validação nas [fichas materiais](../prolegomenos/suficiencia-fe-vida-resultados.md).
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |

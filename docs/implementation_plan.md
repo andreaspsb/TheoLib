@@ -124,3 +124,18 @@ Sequência aprovada:
 5. Publicar fichas com fontes por referência, hipóteses, limites e validação real; atualizar o estado. Não consultar o GitHub; commit e push dependem de solicitação própria.
 
 As cinco atividades foram concluídas. Passaram no WSL o novo arquivo, o build de 125 tarefas, os 23 testes anteriores e a demonstração, com avisos tratados como erros: total de 24 arquivos. Os 33 controles e as 37 auditorias novas passaram sem dependência de axiomas. A biblioteca, os exemplos e os perfis não foram editados; o workflow preservou seus filtros. Fontes e limites estão nas fichas. Sem commit, push ou consulta ao GitHub; a completude material ampla e a sexta etapa permanecem em andamento.
+
+## Suficiência material para fé e vida
+
+**Estado em 12/12/2026:** formulação material, seis pontes e usos complementares explicitamente aprovados como compartilhados na [consolidação](perfis/escritura/consolidacao-suficiencia-fe-vida-pratica.md#7-formulação-material-aprovada). O [contrato formal](specs/suficiencia-fe-vida/spec.md) recebeu aprovação própria em 12/12/2026, autorizando implementação. Resultados e validação nas [fichas](prolegomenos/suficiencia-fe-vida-resultados.md).
+
+Sequência aprovada:
+
+1. Acrescentar `tests/FaithLifeSufficiency.lean` com os controles previstos e confirmar a ausência da API, preservando os 24 arquivos atuais.
+2. Implementar `Prolegomena/FaithLifeSufficiency.lean`: tipo de candidatos recebido, predicados explícitos e lei material sem novo contexto redundante; demonstrar os quatro resultados propostos.
+3. Testar separadamente inclusão do domínio e inclusão de fundamento da ponte para S1; manter vias confessionais distintas e acrescentar controles de independência nos testes existentes apropriados.
+4. Exportar pelo agregador de Prolegômenos, conferir entradas públicas e compatibilidade e incluir o teste no workflow preservando filtros.
+5. Rodar no WSL teste novo, build, os 24 arquivos anteriores e demonstração, com avisos tratados como erros. Total previsto: 25 arquivos; auditar resultados e controles novos sem dependência de axiomas.
+6. Publicar fichas com fontes por referência, domínio, hipóteses, limites e validação real; atualizar tema, índice e plano. Não consultar o GitHub; commit e push dependem de solicitação própria.
+
+As seis atividades foram concluídas. Passaram no WSL o build de 128 tarefas, os 25 arquivos de testes e a demonstração, com avisos tratados como erros. Os 37 controles novos e as 41 auditorias passaram sem dependência de axiomas. O novo registro e os quatro resultados foram exportados, preservando S1, C1, perfis, exemplos e filtros da CI. Fontes, hipóteses e limites constam das fichas. Sem commit, push ou consulta ao GitHub; a sexta etapa permanece em andamento.

@@ -1,6 +1,7 @@
 import TheoLib.Prolegomena.Scripture
 import TheoLib.Prolegomena.Authority
 import TheoLib.Prolegomena.Sufficiency
+import TheoLib.Prolegomena.FaithLifeSufficiency
 import TheoLib.Prolegomena.SalvationImposition
 import TheoLib.Prolegomena.Clarity
 import TheoLib.Prolegomena.DivineCommunication

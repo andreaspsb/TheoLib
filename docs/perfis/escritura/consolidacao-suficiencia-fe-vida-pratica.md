@@ -2,7 +2,7 @@
 
 Data: 12 de dezembro de 2026.
 
-**Estado em 12/12/2026:** o usuário concordou com a formulação normativa, as seis pontes e os usos complementares apresentados, admitidos como compartilhados no corpus com os limites desta consolidação. A completude material ampla permanece em investigação. O [contrato operacional](../../specs/autoridade-fe-conduta/spec.md) recebeu aprovação própria e autorizou controles específicos com reutilização de C1; resultados e validação nas [fichas](../../prolegomenos/autoridade-fe-conduta-resultados.md). Sem consulta ao GitHub.
+**Estado em 12/12/2026:** o usuário concordou com a formulação normativa, as seis pontes e os usos complementares apresentados, admitidos como compartilhados no corpus com os limites desta consolidação. A formulação material, as seis pontes e os usos complementares da seção 7 foram aprovados explicitamente como compartilhados em resposta posterior; seu contrato formal recebeu aprovação própria e autorizou implementação; resultados e validação nas [fichas materiais](../../prolegomenos/suficiencia-fe-vida-resultados.md). O [contrato operacional](../../specs/autoridade-fe-conduta/spec.md) recebeu aprovação própria e autorizou controles específicos com reutilização de C1; resultados e validação nas [fichas](../../prolegomenos/autoridade-fe-conduta-resultados.md). Sem consulta ao GitHub.
 
 ## 1. Duas perguntas, resultados diferentes
 
@@ -42,6 +42,8 @@ Também não se acrescentam exclusividade uniforme de fontes, um mecanismo unive
 
 ## 4. Completude material ampla: hipótese de pesquisa
 
+**Diagnóstico anterior ao levantamento complementar:** conservado para rastrear as lacunas que motivaram a pesquisa. A seção 7 registra as evidências posteriores e a aprovação documental da formulação material.
+
 Para comparar evidências, conservar a pergunta de trabalho:
 
 > **Os ensinos necessários à fé e à vida cristãs encontram fundamento nas Escrituras?**
@@ -75,6 +77,48 @@ Em 12/12/2026 o usuário concordou com o conjunto apresentado: formulação norm
 
 O [contrato operacional aprovado](../../specs/autoridade-fe-conduta/spec.md) reutiliza C1 para juízos de fé e de dever, com controles de escopo e separação entre endosso e comportamento. Sua aprovação foi recebida separadamente; o incremento técnico acrescenta controles com a API existente. Resultados e limites estão nas fichas.
 
-O levantamento material futuro deve buscar apoio específico para as lacunas luterana e metodista e testar a ponte batista de plenitude, conservando as leituras anglicana/assembleiana e os qualificadores de Westminster. Só depois dessa comparação cabe decidir formulação material comum ou desenvolvimento de perfis sob contratos próprios.
+O levantamento material subsequente examinou essas lacunas e a ponte batista; a seção 7 registra o resultado e a aprovação posterior da formulação material, das seis pontes e dos complementos. A aprovação normativa não forneceu automaticamente essa decisão material.
 
 C1, S1 e os perfis anteriores permanecem preservados. A consolidação inicial foi documental. O incremento posterior autorizado acrescenta testes, sem mudar a API pública; sua validação real está nas fichas. Sem commit, push ou consulta ao GitHub. A sexta etapa continua em andamento.
+
+## 7. Formulação material aprovada
+
+**Formulação, seis pontes e usos complementares aprovados explicitamente como compartilhados em 12/12/2026:**
+
+> As Escrituras fornecem o ensino necessário à fé e à vida cristãs.
+
+A [investigação complementar](revisao-suficiencia-fe-vida-pratica.md#6-investigação-material-complementar-em-12122026) registra as novas conferências, edições, localizadores e limites. A seção 4 conserva o diagnóstico anterior à pesquisa; o quadro abaixo registra o avanço da proposta. O usuário aprovou a formulação, as pontes e os usos documentais apresentados; a representação formal e seus controles são objeto do [contrato aprovado](../../specs/suficiencia-fe-vida/spec.md), sem alterar C1, S1 ou as APIs.
+
+### Domínio e sentido de fundamento
+
+“Vida cristã” designa aqui o ensino necessário para viver como cristão, incluindo princípios de conduta; não todo conhecimento sobre a existência ou a prescrição individual de cada circunstância. “Fornecem” indica disponibilidade de conteúdo com fundamento escriturístico, não salvação pessoal, domínio efetivo da doutrina, execução automática do dever ou verdade de qualquer interpretação recebida.
+
+A candidata não é a afirmação de que a Bíblia contém todo saber técnico, que uma confissão exaure a Bíblia ou que só se podem usar palavras literalmente presentes no texto. Não fixa uma teoria comum de prova e dedução. A representação futura exigirá uma classe delimitada de ensinamentos e juízos de fundamento documentados.
+
+### Seis pontes materiais aprovadas
+
+| Família | Ponte material aprovada | O que permanece específico ou limitado |
+|---|---|---|
+| Luterana | Ler em conjunto o alcance didático do Catecismo Maior sobre dever e fé — I §311; II §§1–6 e 70 — e o vínculo com a Escritura de Epítome, Regra e Norma §5. A abrangência do ensino catequético oferece apoio ao domínio necessário, além da simples supremacia normativa | É ponte interpretativa composta, não uma frase luterana idêntica à candidata. Não requer saber tudo, não dispensa crescimento de compreensão e não incorpora todas as teses catequéticas |
+| Reformada/presbiteriana | Especializar o domínio de Westminster I.6 ao ensino necessário para fé e vida, preservando fundamento expresso ou por consequência boa e necessária | Conservar iluminação, circunstâncias e prudência. Não transferir para todas as famílias a formulação sobre novas adições ou uma teoria completa da dedução |
+| Anglicana | Ler o alcance da primeira homilia, parte I, sobre crer, fazer e evitar, como ensino suficiente para fé e vida, em conjunto com os limites dos Artigos | Não ampliar VI apenas por trocar o seu domínio salvífico. A transcrição da homilia e seu estatuto permanecem identificados, sem colação crítica |
+| Wesleyana/metodista | Relacionar a suficiência declarada nas Regras Gerais com sua afirmação de fundamento escrito das regras de vida cristã; os Artigos e a EUB conservam os respectivos alcances. Assim a ponte não parte apenas da autoridade do guia | A suficiência da regra é interpretada em relação ao conteúdo para esse fim; não implica concordância sobre cada regra concreta ou sanção. O exemplar das Regras é UMC 2016 |
+| Batista | Usar o apoio expresso de 1689 I.6 para o domínio necessário de fé e vida, com suas vias documentais. Manter BFM I como apoio de plenitude e norma cujo alcance material exige interpretação adicional | Não declarar BFM e 1689 equivalentes nem atribuir à BFM a redação de I.6. Apoio no corpus da família não representa todas as igrejas batistas |
+| Pentecostal trinitária | Ler a suficiência para fé/prática da introdução do art. V das AG como adequação do conteúdo bíblico ao fim cristão indicado, preservando a diferença entre Bíblia e declaração de comunhão | Esta é a ponte de regra suficiente para conteúdo suficiente para esse fim, não uma consequência da mera autoridade de §1. Não importa o mecanismo de Westminster ou exaustividade confessional |
+
+### Usos complementares aprovados
+
+- Catecismo Maior I §311 e II §§1–6 e 70: novos localizadores de obra admitida anteriormente em usos delimitados; admissão aprovada apenas para esta ponte material.
+- Regras Gerais da Igreja Metodista, conclusão e contexto das três regras, publicação UMC 2016: novo documento admitido no recorte, preservando sua função e os limites da lista concreta.
+- Confissão Batista de 1689 I.6: novo localizador do documento já usado em clareza e cânon; sua consulta não incorpora todas as teses da confissão.
+- Primeira homilia anglicana, parte I, no alcance delimitado anteriormente, e introdução do art. V das AG: novo uso material dos localizadores conferidos. Sua admissão para normatividade não aprovou automaticamente a ponte material, recebida em decisão posterior própria.
+
+A nova leitura de BFM I não é condição de fazer 1689 coincidir com ela. Uma futura formalização pode conservar ambas em perfis diferentes; uma leitura mais forte da BFM só deverá entrar sob justificativa e aprovação identificadas.
+
+### Decisão e contrato formal
+
+O usuário aprovou explicitamente a formulação material, as seis pontes e os usos complementares como compartilhados e autorizou o desenho do contrato. As pontes luterana e metodista combinam enunciados e fins didáticos; a assembleiana explicita o sentido material atribuído à suficiência da regra. A aprovação acolhe essas leituras delimitadas, não as converte em citações literais ou consequências Lean.
+
+O [contrato formal aprovado](../../specs/suficiencia-fe-vida/spec.md) recebe tipo de candidatos, necessidade e fundamento separadamente. A ponte para S1 exige inclusão explícita do ensino necessário à salvação e uma relação entre fundamentos; não deriva essas premissas de nomes ou da aprovação documental. As vias confessionais e as APIs existentes serão preservadas.
+
+Formulação documental aprovada não fornece necessidade, fundamento, clareza ou fidelidade para um modelo real. A API e os controles do contrato receberam aprovação própria e foram implementados; as fichas registram a validação real. Sem commit, push ou consulta ao GitHub neste incremento. A sexta etapa permanece em andamento.

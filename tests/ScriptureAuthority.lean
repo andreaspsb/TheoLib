@@ -1,4 +1,5 @@
 import TheoLib.Prolegomena.Authority
+import TheoLib.Prolegomena.FaithLifeSufficiency
 
 /-!
 # C1 normative authority controls
@@ -303,3 +304,54 @@ theorem aligned_truth_with_extra_premises : teaching.meaning .affirmation := by
 #print axioms aligned_truth_with_extra_premises
 
 end TheoLib.Tests.ScriptureAuthority
+
+
+namespace TheoLib.Tests.ScriptureAuthority.FaithLife
+
+def necessary : teaching.Teaching → Prop
+  | .affirmation => True
+  | .denial | .unlinked | .outside => False
+
+def absentGrounding (_ : teaching.Teaching) : Prop := False
+def presentGrounding (_ : teaching.Teaching) : Prop := True
+def activePractice (_ : teaching.Teaching) : Prop := True
+def noPosition (_ : teaching.Teaching) : Prop := False
+def noPractice (_ : teaching.Teaching) : Prop := False
+
+theorem authority_truth_practice_not_grounding :
+    ScriptureNormativeAuthority scripture teaching norm ∧
+    ConformsToTeachingNorm teaching norm position ∧ ScriptureTruthfulness scripture ∧
+    scripture.affirmed () ∧ teaching.expresses .affirmation () ∧
+    teaching.meaning .affirmation ∧ activePractice .affirmation ∧
+    ¬ FaithLifeContentSufficiency teaching.Teaching necessary absentGrounding :=
+  ⟨authority, conformity, ⟨fun _ _ => True.intro⟩, True.intro, True.intro,
+    True.intro, True.intro, fun h => h.supportsNecessary .affirmation True.intro⟩
+
+def emptyNorm : TeachingNorm teaching := ⟨(fun _ => False), fun _ => False⟩
+
+theorem material_not_authority :
+    FaithLifeContentSufficiency teaching.Teaching necessary presentGrounding ∧
+    ¬ emptyNorm.requiresEndorsement .affirmation ∧
+    ¬ emptyNorm.forbidsEndorsement .denial ∧
+    ¬ ScriptureNormativeAuthority scripture teaching emptyNorm :=
+  ⟨⟨fun _ _ => True.intro⟩, (fun h => h), (fun h => h),
+    fun h => h.requiresExpression () .affirmation True.intro True.intro True.intro⟩
+
+theorem material_not_endorsement_or_behavior :
+    FaithLifeContentSufficiency teaching.Teaching necessary presentGrounding ∧
+    necessary .affirmation ∧ ¬ noPosition .affirmation ∧ ¬ noPractice .affirmation :=
+  ⟨⟨fun _ _ => True.intro⟩, True.intro, (fun h => h), fun h => h⟩
+
+end TheoLib.Tests.ScriptureAuthority.FaithLife
+
+/-- info: 'TheoLib.Tests.ScriptureAuthority.FaithLife.authority_truth_practice_not_grounding' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureAuthority.FaithLife.authority_truth_practice_not_grounding
+
+/-- info: 'TheoLib.Tests.ScriptureAuthority.FaithLife.material_not_authority' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureAuthority.FaithLife.material_not_authority
+
+/-- info: 'TheoLib.Tests.ScriptureAuthority.FaithLife.material_not_endorsement_or_behavior' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ScriptureAuthority.FaithLife.material_not_endorsement_or_behavior

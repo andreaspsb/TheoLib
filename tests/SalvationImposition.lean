@@ -1,4 +1,5 @@
 import TheoLib.Profiles
+import TheoLib.Prolegomena.FaithLifeSufficiency
 
 /-! Synthetic controls for the approved salvation-imposition contract.
 No candidate here is identified with an actual disputed religious teaching. -/
@@ -460,3 +461,25 @@ end TheoLib.Tests.SalvationImposition.SharedBridge
 /-- info: 'TheoLib.Tests.SalvationImposition.SharedBridge.old_constructors_and_projections' does not depend on any axioms -/
 #guard_msgs in
 #print axioms TheoLib.Tests.SalvationImposition.SharedBridge.old_constructors_and_projections
+
+
+namespace TheoLib.Tests.SalvationImposition.FaithLife
+
+def emptyNorm : SalvationImpositionNorm context := ⟨fun _ => False⟩
+
+theorem material_not_imposition_norm :
+    TheoLib.Prolegomena.FaithLifeContentSufficiency context.Teaching
+      articles.supported articles.supported ∧
+    articles.supported .read ∧
+    ¬ TheoLib.Prolegomena.HumanSalvationImpositionLimit context SharedBridge.human
+      emptyNorm.forbidsAsNecessary ∧
+    ¬ SalvationImpositionLimit context articles.supported emptyNorm :=
+  ⟨⟨fun _ h => h⟩, Or.inl True.intro,
+    (fun h => h.forbidsHuman .unsupported True.intro),
+    fun h => h.forbidsUnsupported .unsupported unsupported_absent⟩
+
+end TheoLib.Tests.SalvationImposition.FaithLife
+
+/-- info: 'TheoLib.Tests.SalvationImposition.FaithLife.material_not_imposition_norm' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.SalvationImposition.FaithLife.material_not_imposition_norm

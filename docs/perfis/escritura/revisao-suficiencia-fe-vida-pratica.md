@@ -66,6 +66,32 @@ Esta é análise de requisitos interpretativos, não assinatura formal aprovada.
 
 Esta revisão está concluída. A [consolidação posterior](consolidacao-suficiencia-fe-vida-pratica.md), autorizada e concluída, separa as duas noções e registra a aprovação posterior da formulação normativa, pontes e usos complementares, com conferência adicional de Epítome VI. A completude material ampla permanece em investigação; o [contrato operacional](../../specs/autoridade-fe-conduta/spec.md) recebeu aprovação própria, com controles e validação nas [fichas](../../prolegomenos/autoridade-fe-conduta-resultados.md). Não houve alteração Lean, build, teste, commit ou push. A sexta etapa permanece em andamento.
 
+## 6. Investigação material complementar em 12/12/2026
+
+Após o encerramento e push dos controles normativos, o usuário autorizou continuar a sexta etapa. Foram investigadas as lacunas de completude material luterana e metodista e a ponte batista. **Decisão posterior:** o usuário aprovou explicitamente a formulação material, as seis pontes e os usos complementares da consolidação como compartilhados. A consulta inicial não forneceu essa aprovação automaticamente; o registro abaixo conserva a fundamentação da decisão.
+
+### Conferências diretas novas
+
+| Fonte e exemplar | Localizador conferido e apoio | Limite |
+|---|---|---|
+| [Catecismo Maior, Os Dez Mandamentos](https://bookofconcord.org/large-catechism/ten-commandments/), tradução inglesa BookOfConcord.org; identificação editorial reaproveitada da revisão | I §311 apresenta o Decálogo como síntese de doutrina para a vida agradável a Deus e fonte das boas obras | Abrangência dos princípios de conduta, sem prescrição de cada escolha particular; não aprovar todas as interpretações dos mandamentos |
+| [Catecismo Maior, O Credo Apostólico](https://bookofconcord.org/large-catechism/apostles-creed/), mesmo exemplar | II §§1–6 relaciona o dever ensinado antes e o conteúdo da fé, com referência aos pontos escriturísticos; §70 conserva fundamento catequético e crescimento de compreensão | Síntese didática não exaure todo conhecimento. A ponte material usa esse alcance junto do vínculo catecismo/Escritura já conferido em Fórmula de Concórdia, Epítome, Regra e Norma §5 |
+| [Regras Gerais da Igreja Metodista](https://www.umc.org/content/the-general-rules-of-the-methodist-church), UMC, página identificada como Book of Discipline **2016** | Conclusão após a lista dos meios de graça, iniciada por “These are the General Rules”: relaciona todas as regras à Palavra escrita e afirma sua suficiência para fé e prática. O contexto contempla evitar o mal, fazer o bem e os meios de graça | Documento novo no recorte, com função de regra das sociedades; não confundir com os Artigos, EUB IV ou ¶105. Não aprovar a lista inteira de aplicações ou disciplina como consenso comum |
+| [Confissão Batista de 1689 I.6](https://baptistconfession.org/1.6), transcrição inglesa BaptistConfession.org | Bloco principal de I.6, antes dos comparativos editoriais: necessário para glória de Deus, salvação, fé e vida expresso ou necessariamente contido na Escritura; iluminação e prudência circunstancial preservadas | Localizador novo de documento já usado em outros temas. A redação de contenção necessária não será definida automaticamente como idêntica à consequência boa e necessária de Westminster |
+| [BFM 2000 I](https://bfm.sbc.net/bfm2000/), publicação SBC | Reaberta a articulação entre plenitude da instrução, fim salvífico e avaliação de conduta/credos | A passagem de instrução plena para todos os ensinos necessários à fé/vida ainda exige juízo interpretativo. O fim salvífico não autoriza sozinho ampliar S1. I.6 de 1689 oferece apoio material mais explícito dentro da família, sem reescrever a BFM |
+
+As Regras Gerais não foram presumidas como edição 2020/2024: o exemplar consultado identifica 2016. A página de 1689 contém versões, notas e comparações; a leitura documental acima usa o texto principal do parágrafo, não o bloco de Westminster ou o texto com marcas de alteração.
+
+Não houve nova consulta às fontes reformada, anglicana e pentecostal: os localizadores e limites da conferência anterior são reaproveitados. Esta revisão não substitui uma fonte por outra como se fossem versões do mesmo documento. Compara testemunhos identificados dentro da família.
+
+### Resultado e passagem à candidata material
+
+Os complementos oferecem apoio positivo mais específico, fundamentando a formulação material posteriormente aprovada sob pontes explícitas na [consolidação](consolidacao-suficiencia-fe-vida-pratica.md#7-formulação-material-aprovada). Isso supera a mera constatação de alcance normativo, sem dispensar avaliação do domínio e das inferências.
+
+O domínio proposto é o ensino cristão necessário à fé e à vida, incluindo princípios de dever. Não é um catálogo de todas as decisões individuais ou conhecimento técnico. Não se estabelece identidade de todo conteúdo dos catecismos, regras metodistas, homilia e confissões, nem equivalência entre suas vias de fundamento.
+
+A formulação, as pontes materiais e a admissão dos novos usos receberam aprovação explícita própria. A aprovação normativa anterior, inclusive do novo uso de Epítome VI, não forneceu automaticamente essa passagem material. O [contrato formal](../../specs/suficiencia-fe-vida/spec.md) recebeu aprovação própria e foi implementado; as [fichas materiais](../../prolegomenos/suficiencia-fe-vida-resultados.md) registram controles e validação posterior à consulta documental.
+
 [L]: https://bookofconcord.org/epitome/rule-and-norm/
 [R]: https://www.opc.org/wcf.html
 [A]: https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion

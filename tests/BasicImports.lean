@@ -82,3 +82,10 @@ import TheoLib.Basic
 #check TheoLib.Prolegomena.not_imposed_as_necessary_of_human_requirement
 #check TheoLib.Prolegomena.human_imposition_limit_of_class_inclusion
 #check TheoLib.Profiles.Comparison.human_imposition_limit_of_unsupported
+
+-- Material sufficiency for faith/life, with explicit inclusions for S1.
+#check TheoLib.Prolegomena.FaithLifeContentSufficiency
+#check TheoLib.Prolegomena.supported_of_necessary_for_faith_life
+#check TheoLib.Prolegomena.not_necessary_for_faith_life_of_unsupported
+#check TheoLib.Prolegomena.faith_life_sufficiency_of_grounding_inclusion
+#check TheoLib.Prolegomena.salvation_sufficiency_of_faith_life_sufficiency
