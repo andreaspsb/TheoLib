@@ -101,5 +101,13 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/SharedSalvationTruthfulness.lean
       - name: Check interpreted Ephesians 2:8-9 example
         run: lake env lean -DwarningAsError=true tests/Ephesians289.lean
+      - name: Check biblical soundness source boundary
+        run: lake env lean -DwarningAsError=true tests/KnowledgeSoundnessScriptureImports.lean
+      - name: Check knowledge soundness law boundary
+        run: lake env lean -DwarningAsError=true tests/KnowledgeSoundnessLawImports.lean
+      - name: Check knowledge soundness bridge boundary
+        run: lake env lean -DwarningAsError=true tests/KnowledgeSoundnessBridgeImports.lean
+      - name: Check knowledge soundness and countermodels
+        run: lake env lean -DwarningAsError=true tests/KnowledgeSoundness.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

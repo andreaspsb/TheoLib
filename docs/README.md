@@ -37,6 +37,8 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 
 - [Atribuição trinitária do conhecimento e cobertura dos pares](teologia-propria/revisao-atribuicao-trinitaria-conhecimento.md): revisão concluída. A [consolidação aprovada da atribuição e do índice canônico](teologia-propria/consolidacao-atribuicao-trinitaria-conhecimento.md) registra a formulação compartilhada e a convenção estrutural; o [contrato formal aprovado](specs/conhecimento-trinitario-compartilhado/spec.md) foi implementado, com [resultados da ponte até a lei geral](teologia-propria/conhecimento-trinitario-resultados.md).
 
+- [Correção do conhecimento divino](teologia-propria/revisao-correcao-conhecimento-divino.md): revisão bíblica e das seis famílias concluída; distingue factividade, crença e fala e recomenda condição de correção separada dos dados. A [consolidação aprovada](teologia-propria/consolidacao-correcao-conhecimento-divino.md) registra a formulação compartilhada, seis pontes, três complementos e correção separada dos dados; o [contrato aprovado](specs/correcao-conhecimento-divino/spec.md) foi implementado, com [fichas dos resultados e controles](teologia-propria/correcao-conhecimento-resultados.md); validação concluída no WSL em 13/12/2026.
+
 ## Perfis confessionais
 
 ### Batismo

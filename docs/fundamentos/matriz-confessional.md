@@ -110,6 +110,10 @@ Em 12/12/2026, foram aprovados a formulação “Nenhuma verdade está oculta ao
 
 A atribuição de conhecimento de toda verdade ao Pai, ao Filho e ao Espírito segundo a única natureza divina foi aprovada em 12/12/2026, com as três pontes pessoais, seis pontes confessionais e usos delimitados na [consolidação](../teologia-propria/consolidacao-atribuicao-trinitaria-conhecimento.md). O documento principal conserva os localizadores e qualificações, incluindo Marcos sem harmonização, fala de Pedro e alcance interpretado de 1Coríntios. A convenção de índice canônico para os pares possuídos é decisão de representação separada dessa classificação teológica. O [contrato](../specs/conhecimento-trinitario-compartilhado/spec.md) recebeu aprovação própria posterior, autorizando a implementação. As [fichas](../teologia-propria/conhecimento-trinitario-resultados.md) registram a validação da ponte e seus pressupostos, sem harmonização de Marcos ou autenticação dos referentes.
 
+## Correção mínima do conhecimento: aprovação compartilhada
+
+A formulação “O conhecimento divino é isento de erro” foi aprovada em 12/12/2026, no sentido mínimo e com as seis pontes da [consolidação](../teologia-propria/consolidacao-correcao-conhecimento-divino.md). Foram admitidos PB-K9 como leitura de perfeição/correção na fala de Eliú, PB-K10 como apoio contextual e os complementos delimitados de Lutero, Tillotson e Edgar R. Lee, com suas funções autorais preservadas. O documento principal distingue fontes normativas, sermão e artigo e não atribui à AG a resolução da ETS citada. O [contrato formal](../specs/correcao-conhecimento-divino/spec.md) recebeu aprovação separada e foi implementado, mantendo correção como condição explícita sobre os dados. As [fichas](../teologia-propria/correcao-conhecimento-resultados.md) documentam os seis resultados, controles e validação concluída no WSL em 13/12/2026; a classificação comum não amplia os escopos confessionais das fontes.
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |

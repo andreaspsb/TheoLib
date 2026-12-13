@@ -196,3 +196,18 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Profiles.Ag2015.OriginalScriptureContext
 #check TheoLib.Profiles.Ag2015.OriginalScriptureVeracity
 #check TheoLib.Profiles.Ag2015.original_scripture_truthfulness
+
+-- Separate biblical soundness premise, target law and integrated bridge.
+#check TheoLib.Scripture.KnowledgeSoundness.KnowledgeSoundnessContext
+#check TheoLib.Scripture.KnowledgeSoundness.Claim
+#check TheoLib.Scripture.KnowledgeSoundness.scripture
+#check TheoLib.Scripture.KnowledgeSoundness.BiblicalKnowledgeSoundness
+#check TheoLib.Scripture.KnowledgeSoundness.biblical_knowledge_soundness_holds
+#check TheoLib.TheologyProper.DivineKnowledgeSoundness
+#check TheoLib.TheologyProper.known_content_holds_of_divine_nature
+#check TheoLib.TheologyProper.known_iff_true_of_divine_nature
+#check TheoLib.TheologyProper.KnowledgeSoundnessRepresentation
+#check TheoLib.TheologyProper.content_true_of_biblical_knowledge
+#check TheoLib.TheologyProper.divine_knowledge_soundness_of_named_soundness
+#check TheoLib.TheologyProper.divine_knowledge_soundness_of_scripture
+#check TheoLib.TheologyProper.CanonicalPossessedDivineNature
