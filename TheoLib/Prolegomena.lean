@@ -7,5 +7,6 @@ import TheoLib.Prolegomena.SalvationImposition
 import TheoLib.Prolegomena.Clarity
 import TheoLib.Prolegomena.DivineCommunication
 import TheoLib.Prolegomena.SalvationTruthfulness
+import TheoLib.Prolegomena.BiblicalDivineTruthfulness
 
 /-! Prolegomena with explicit truthfulness, authority, sufficiency, clarity and communication premises. -/

@@ -211,3 +211,13 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.TheologyProper.divine_knowledge_soundness_of_named_soundness
 #check TheoLib.TheologyProper.divine_knowledge_soundness_of_scripture
 #check TheoLib.TheologyProper.CanonicalPossessedDivineNature
+
+-- The biblical assertion bridge produces the existing premise B.
+#check TheoLib.Scripture.DivineTruthfulness.DivineTruthfulnessContext
+#check TheoLib.Scripture.DivineTruthfulness.Claim
+#check TheoLib.Scripture.DivineTruthfulness.scripture
+#check TheoLib.Scripture.DivineTruthfulness.BiblicalDivineTruthfulness
+#check TheoLib.Scripture.DivineTruthfulness.biblical_divine_truthfulness_holds
+#check TheoLib.Prolegomena.DivineAffirmationRepresentation
+#check TheoLib.Prolegomena.divinely_affirmed_content_holds_of_biblical_premise
+#check TheoLib.Prolegomena.divine_truthfulness_of_biblical_premise

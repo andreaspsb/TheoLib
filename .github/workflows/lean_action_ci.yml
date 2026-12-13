@@ -109,5 +109,13 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/KnowledgeSoundnessBridgeImports.lean
       - name: Check knowledge soundness and countermodels
         run: lake env lean -DwarningAsError=true tests/KnowledgeSoundness.lean
+      - name: Check biblical assertive truthfulness source boundary
+        run: lake env lean -DwarningAsError=true tests/DivineTruthfulnessScriptureImports.lean
+      - name: Check biblical truthfulness bridge boundary
+        run: lake env lean -DwarningAsError=true tests/BiblicalDivineTruthfulnessImports.lean
+      - name: Check original truthfulness pilot boundary
+        run: lake env lean -DwarningAsError=true tests/DivineTruthfulnessPilotImports.lean
+      - name: Check biblical assertive truthfulness and countermodels
+        run: lake env lean -DwarningAsError=true tests/BiblicalDivineTruthfulness.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

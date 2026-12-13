@@ -39,6 +39,8 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 
 - [Correção do conhecimento divino](teologia-propria/revisao-correcao-conhecimento-divino.md): revisão bíblica e das seis famílias concluída; distingue factividade, crença e fala e recomenda condição de correção separada dos dados. A [consolidação aprovada](teologia-propria/consolidacao-correcao-conhecimento-divino.md) registra a formulação compartilhada, seis pontes, três complementos e correção separada dos dados; o [contrato aprovado](specs/correcao-conhecimento-divino/spec.md) foi implementado, com [fichas dos resultados e controles](teologia-propria/correcao-conhecimento-resultados.md); validação concluída no WSL em 13/12/2026.
 
+- [Veracidade das afirmações divinas](teologia-propria/revisao-veracidade-afirmacoes-divinas.md): revisão bíblica e das seis famílias concluída; distingue conhecimento, fala, intenção e impossibilidade modal. A [consolidação aprovada](teologia-propria/consolidacao-veracidade-afirmacoes-divinas.md) registra a formulação compartilhada, três leituras bíblicas, seis pontes e usos delimitados de Tillotson, Gill e Wesley. O [contrato aprovado](specs/veracidade-afirmacoes-divinas/spec.md) foi implementado, com [fichas dos resultados e controles](teologia-propria/veracidade-afirmacoes-resultados.md), preservando A separada; validação concluída no WSL em 13/12/2026.
+
 ## Perfis confessionais
 
 ### Batismo

@@ -92,3 +92,35 @@ import TheoLib.Core.Knowledge
 /-- error: Unknown identifier `TheoLib.TheologyProper.divine_knowledge_soundness_of_scripture` -/
 #guard_msgs in
 #check TheoLib.TheologyProper.divine_knowledge_soundness_of_scripture
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineTruthfulness.DivineTruthfulnessContext` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineTruthfulness.DivineTruthfulnessContext
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineTruthfulness.Claim` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineTruthfulness.Claim
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineTruthfulness.scripture` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineTruthfulness.scripture
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineTruthfulness.BiblicalDivineTruthfulness` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineTruthfulness.BiblicalDivineTruthfulness
+
+/-- error: Unknown identifier `TheoLib.Scripture.DivineTruthfulness.biblical_divine_truthfulness_holds` -/
+#guard_msgs in
+#check TheoLib.Scripture.DivineTruthfulness.biblical_divine_truthfulness_holds
+
+/-- error: Unknown identifier `TheoLib.Prolegomena.DivineAffirmationRepresentation` -/
+#guard_msgs in
+#check TheoLib.Prolegomena.DivineAffirmationRepresentation
+
+/-- error: Unknown identifier `TheoLib.Prolegomena.divinely_affirmed_content_holds_of_biblical_premise` -/
+#guard_msgs in
+#check TheoLib.Prolegomena.divinely_affirmed_content_holds_of_biblical_premise
+
+/-- error: Unknown identifier `TheoLib.Prolegomena.divine_truthfulness_of_biblical_premise` -/
+#guard_msgs in
+#check TheoLib.Prolegomena.divine_truthfulness_of_biblical_premise
