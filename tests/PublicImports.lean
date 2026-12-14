@@ -221,3 +221,15 @@ Check the root API and reject implicit imports of the historical implementation.
 #check TheoLib.Prolegomena.DivineAffirmationRepresentation
 #check TheoLib.Prolegomena.divinely_affirmed_content_holds_of_biblical_premise
 #check TheoLib.Prolegomena.divine_truthfulness_of_biblical_premise
+
+-- Explicit human mediation and the biblical route to the existing A.
+#check TheoLib.Scripture.Inspiration.ScripturalAuthorshipContext
+#check TheoLib.Scripture.Inspiration.Claim
+#check TheoLib.Scripture.Inspiration.scripture
+#check TheoLib.Scripture.Inspiration.BiblicalScriptureInspiration
+#check TheoLib.Scripture.Inspiration.InspiredHumanMediation
+#check TheoLib.Scripture.Inspiration.biblical_scripture_inspiration_holds
+#check TheoLib.Prolegomena.ScripturalAuthorshipRepresentation
+#check TheoLib.Prolegomena.human_mediation_of_scriptural_claim
+#check TheoLib.Prolegomena.scriptural_claim_is_divine_of_biblical_inspiration
+#check TheoLib.Prolegomena.scriptural_affirmations_are_divine_of_biblical_inspiration

@@ -4,6 +4,8 @@ Data: 11 de dezembro de 2026.
 
 **Estado:** revisão documental solicitada e concluída, após aprovação do recorte pelo usuário. A [consolidação posterior das seis famílias](consolidacao-comunicacao-divina-seis-familias.md) foi autorizada e concluída, recomendando a candidata mínima, as seis pontes e os usos complementares para avaliação. Posteriormente, o usuário aprovou a formulação mínima, as pontes e os usos complementares como compartilhados; o [contrato formal](../specs/comunicacao-divina-compartilhada/spec.md) também foi aprovado e implementado, com [fichas dos controles e validação](comunicacao-divina-compartilhada-resultados.md). As recomendações iniciais abaixo conservam o contexto anterior à aprovação. A veracidade permanece separada. O GitHub não foi consultado.
 
+**Continuidade em 13/12/2026:** a pergunta de alcance mais amplo foi retomada na [revisão própria de atribuição divina](revisao-atribuicao-divina-ampla.md), após a implementação da ligação bíblica até B. O novo documento não altera a aprovação anterior de CD mínima. A ampla recebeu posteriormente aprovação documental própria e contrato separado, aprovado e implementado, com [fichas](atribuicao-divina-ampla-resultados.md); não foi classificada por ampliação automática de CD mínima.
+
 ## Pergunta e método
 
 O [piloto de Prolegômenos](piloto-prolegomenos.md) já distingue duas premissas: A atribui a Deus as afirmações atribuídas à Escritura; B afirma que o significado das afirmações divinas vale. Esta revisão investiga o fundamento documental de A nas seis famílias, sem pressupor que autoridade normativa, inspiração, revelação e veracidade sejam equivalentes.
