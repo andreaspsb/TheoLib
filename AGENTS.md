@@ -41,3 +41,10 @@ Orientação aprovada pelo usuário em 11/12/2026: reduzir trabalho redundante e
 ### Operações externas
 
 - Respeitar o escopo autorizado pelo usuário para commit, push e consultas remotas. Quando solicitado “sem consultar o GitHub”, não consultar páginas, APIs ou resultados da CI; push continua permitido quando explicitamente solicitado.
+
+### Trabalho paralelo entre ferramentas
+
+- Ao trabalhar em recortes independentes em paralelo (por exemplo, Codex e Antigravity), isolar cada recorte em `git worktree` e branch próprios (`recorte/<tema>`), evitando escrita concorrente no mesmo checkout. Manter operações de `git` no Windows e builds `lake` no WSL.
+- Dar a cada worktree um symlink `.lake` dedicado em `~/.cache/theolib-wsl/` (podendo copiar o cache existente para reaproveitar dependências), sem compartilhar o mesmo diretório `.lake` entre execuções simultâneas do Lean/Lake.
+- Na fase documental, restringir cada branch aos arquivos do próprio recorte (`revisao-*`, `consolidacao-*`, `spec.md`, `*-resultados.md`). Integrar à `main` um branch por vez ao alterar arquivos compartilhados (`docs/plano-longo-prazo.md`, `docs/README.md`, `docs/implementation_plan.md`, agregadores Lean e workflow da CI), fazendo rebase na `main` atualizada e revalidação no WSL no segundo branch antes do merge.
+- Atualizar a memória externa do projeto (Obsidian) apenas após o merge na `main` ou aprovação de decisão transversal, evitando edições simultâneas.
