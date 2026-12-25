@@ -169,5 +169,17 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/AscensionImports.lean
       - name: Check bodily Ascension and countermodels
         run: lake env lean -DwarningAsError=true tests/Ascension.lean
+      - name: Check Original Sin source boundary
+        run: lake env lean -DwarningAsError=true tests/OriginalSinScriptureImports.lean
+      - name: Check Original Sin law boundary
+        run: lake env lean -DwarningAsError=true tests/OriginalSinLawImports.lean
+      - name: Check Original Sin bridge boundary
+        run: lake env lean -DwarningAsError=true tests/BiblicalOriginalSinImports.lean
+      - name: Check Original Sin (H1-H3) and countermodels
+        run: lake env lean -DwarningAsError=true tests/OriginalSin.lean
+      - name: Check Original Sin profiles import boundary
+        run: lake env lean -DwarningAsError=true tests/OriginalSinProfilesImports.lean
+      - name: Check Original Sin comparative profiles and countermodels
+        run: lake env lean -DwarningAsError=true tests/OriginalSinProfiles.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

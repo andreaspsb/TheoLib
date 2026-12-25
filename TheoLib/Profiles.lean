@@ -20,5 +20,12 @@ import TheoLib.Profiles.CommunicatioIdiomatum
 import TheoLib.Profiles.FormulaOfConcord.CommunicatioIdiomatum
 import TheoLib.Profiles.Westminster.CommunicatioIdiomatum
 import TheoLib.Profiles.Comparison.CommunicatioIdiomatum
+import TheoLib.Profiles.OriginalSin
+import TheoLib.Profiles.Westminster.OriginalSin
+import TheoLib.Profiles.Augsburg.OriginalSin
+import TheoLib.Profiles.ThirtyNineArticles.OriginalSin
+import TheoLib.Profiles.Wesleyan.OriginalSin
+import TheoLib.Profiles.BFM.OriginalSin
+import TheoLib.Profiles.Comparison.OriginalSin
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

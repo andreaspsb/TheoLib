@@ -51,6 +51,8 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Criação humana (Candidata A) | [Consolidação](antropologia/consolidacao-imago-dei-criacao.md) e [contrato](specs/imago-dei-criacao/spec.md) | [Fichas e validação](antropologia/imago-dei-criacao-resultados.md) (22 auditorias sem axiomas) |
 | Pós-queda × retidão original (Candidata B, Opção 1: B1 × B2) | [Consolidação](antropologia/consolidacao-imago-dei-pos-queda.md) e [contrato](specs/imago-dei-pos-queda/spec.md) | [Fichas e validação](antropologia/imago-dei-pos-queda-resultados.md) (29 auditorias sem axiomas) |
 | Dignidade e ponte ética (Candidata C, Opção 1: C1a × C1b × C2) | [Consolidação](antropologia/consolidacao-imago-dei-dignidade.md) e [contrato](specs/imago-dei-dignidade/spec.md) | [Fichas e validação](antropologia/imago-dei-dignidade-resultados.md) (32 auditorias sem axiomas) |
+| Pecado e Pecado Original (H1–H3) | [Revisão](antropologia/revisao-pecado-original.md), [consolidação](antropologia/consolidacao-pecado-original.md) e [contrato](specs/pecado-original/spec.md) | [Fichas e validação](antropologia/pecado-original-resultados.md) (48 auditorias sem axiomas) |
+| Perfis comparados de Pecado Original (Opção B: 5 perfis) | [Revisão comparada](antropologia/revisao-perfis-pecado-original.md) e [contrato](specs/perfis-pecado-original/spec.md) | [Fichas e validação](antropologia/perfis-pecado-original-resultados.md) (30 auditorias sem axiomas) |
 
 ## Cristologia
 

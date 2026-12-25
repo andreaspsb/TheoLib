@@ -211,3 +211,27 @@ import TheoLib.Basic
 #check TheoLib.Christology.resurrection_and_ascension_moments_distinct
 #check TheoLib.Christology.son_ascended_and_exalted_bodily
 #check TheoLib.Christology.son_exists_at_death_resurrection_and_ascension
+
+-- Anthropology: Original Sin (H1–H3) and five comparative confessional profiles (Option B).
+#check TheoLib.Scripture.OriginalSin.OriginalSinContext
+#check TheoLib.Scripture.OriginalSin.BiblicalOriginalSinPremise
+#check TheoLib.Scripture.OriginalSin.biblical_original_sin_holds
+#check TheoLib.Anthropology.OriginalSinModel
+#check TheoLib.Anthropology.HistoricalFallAndSinEntry
+#check TheoLib.Anthropology.PostFallCorruptionAndGraceNeed
+#check TheoLib.Anthropology.PostFallUniversalityOfSin
+#check TheoLib.Anthropology.post_fall_hamartiology_combined
+#check TheoLib.Anthropology.OriginalSinRepresentation
+#check TheoLib.Anthropology.post_fall_corruption_of_ephesians2
+#check TheoLib.Anthropology.post_fall_universality_of_first_john1
+#check TheoLib.Profiles.OriginalSinProfileData
+#check TheoLib.Profiles.SharedOriginalSinCore
+#check TheoLib.Profiles.Westminster.WestminsterOriginalSinProfile
+#check TheoLib.Profiles.Augsburg.AugsburgOriginalSinProfile
+#check TheoLib.Profiles.ThirtyNineArticles.ArticlesIXToXProfile
+#check TheoLib.Profiles.Wesleyan.WesleyanOriginalSinProfile
+#check TheoLib.Profiles.BFM.BFMOriginalSinProfile
+#check TheoLib.Profiles.Comparison.westminster_and_wesleyan_incompatible_on_unregenerate_prevenient_grace
+#check TheoLib.Profiles.Comparison.augsburg_and_bfm_incompatible_on_unreborn_incapable_infant
+#check TheoLib.Profiles.Comparison.anglican_and_bfm_incompatible_on_unreborn_incapable_infant
+#check TheoLib.Profiles.Comparison.westminster_and_anglican_incompatible_on_unregenerate_prevenient_grace
