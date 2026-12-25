@@ -147,5 +147,21 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/BiblicalImagoDeiEthicsImports.lean
       - name: Check Imago Dei ethics and countermodels
         run: lake env lean -DwarningAsError=true tests/ImagoDeiEthics.lean
+      - name: Check Incarnation source boundary
+        run: lake env lean -DwarningAsError=true tests/IncarnationScriptureImports.lean
+      - name: Check Incarnation import boundary
+        run: lake env lean -DwarningAsError=true tests/IncarnationImports.lean
+      - name: Check Incarnation and countermodels
+        run: lake env lean -DwarningAsError=true tests/Incarnation.lean
+      - name: Check communicatio idiomatum import boundary
+        run: lake env lean -DwarningAsError=true tests/CommunicatioIdiomatumImports.lean
+      - name: Check communicatio idiomatum profiles and comparison
+        run: lake env lean -DwarningAsError=true tests/CommunicatioIdiomatum.lean
+      - name: Check Resurrection source boundary
+        run: lake env lean -DwarningAsError=true tests/ResurrectionScriptureImports.lean
+      - name: Check Resurrection import boundary
+        run: lake env lean -DwarningAsError=true tests/ResurrectionImports.lean
+      - name: Check bodily Resurrection and countermodels
+        run: lake env lean -DwarningAsError=true tests/Resurrection.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

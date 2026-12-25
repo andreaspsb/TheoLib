@@ -6,5 +6,7 @@ import TheoLib.Scripture.Inspiration
 import TheoLib.Scripture.ImagoDeiCreation
 import TheoLib.Scripture.ImagoDeiPostFall
 import TheoLib.Scripture.ImagoDeiEthics
+import TheoLib.Scripture.Incarnation
+import TheoLib.Scripture.Resurrection
 
 /-! Interpreted biblical premises and explicit bridges to theological models. -/

@@ -16,5 +16,9 @@ import TheoLib.Profiles.Canon
 import TheoLib.Profiles.Westminster.Canon
 import TheoLib.Profiles.Anglican.Canon
 import TheoLib.Profiles.Comparison.CanonUses
+import TheoLib.Profiles.CommunicatioIdiomatum
+import TheoLib.Profiles.FormulaOfConcord.CommunicatioIdiomatum
+import TheoLib.Profiles.Westminster.CommunicatioIdiomatum
+import TheoLib.Profiles.Comparison.CommunicatioIdiomatum
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

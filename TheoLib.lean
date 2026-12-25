@@ -4,6 +4,7 @@ import TheoLib.Profiles
 import TheoLib.TheologyProper
 import TheoLib.Scripture
 import TheoLib.Anthropology
+import TheoLib.Christology
 
 /-!
 # TheoLib

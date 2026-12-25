@@ -52,6 +52,14 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Pós-queda × retidão original (Candidata B, Opção 1: B1 × B2) | [Consolidação](antropologia/consolidacao-imago-dei-pos-queda.md) e [contrato](specs/imago-dei-pos-queda/spec.md) | [Fichas e validação](antropologia/imago-dei-pos-queda-resultados.md) (29 auditorias sem axiomas) |
 | Dignidade e ponte ética (Candidata C, Opção 1: C1a × C1b × C2) | [Consolidação](antropologia/consolidacao-imago-dei-dignidade.md) e [contrato](specs/imago-dei-dignidade/spec.md) | [Fichas e validação](antropologia/imago-dei-dignidade-resultados.md) (32 auditorias sem axiomas) |
 
+## Cristologia
+
+| Recorte | Revisão e contrato aprovados | Resultados |
+|---|---|---|
+| Encarnação (C3) | [Revisão](cristologia/revisao-encarnacao.md) e [contrato](specs/encarnacao/spec.md) | [Fichas e validação](cristologia/encarnacao-resultados.md) (37 auditorias sem axiomas) |
+| *Communicatio idiomatum* (Epítome VIII × Westminster VIII.7) | [Revisão comparativa](cristologia/revisao-communicatio-idiomatum.md) e [contrato](specs/communicatio-idiomatum/spec.md) | [Fichas e validação](cristologia/communicatio-idiomatum-resultados.md) (23 auditorias sem axiomas) |
+| Ressurreição corporal (C4) | [Revisão](cristologia/revisao-ressurreicao.md) e [contrato](specs/ressurreicao/spec.md) | [Fichas e validação](cristologia/ressurreicao-resultados.md) (31 auditorias sem axiomas) |
+
 ## Perfis confessionais
 
 ### Batismo

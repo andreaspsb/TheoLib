@@ -179,3 +179,26 @@ import TheoLib.Basic
 #check TheoLib.Anthropology.ImagoDeiGroundsInherentDignity
 #check TheoLib.Anthropology.unjust_killing_prohibition_of_genesis96
 #check TheoLib.Anthropology.cursing_prohibition_of_james39
+
+-- Christology: Incarnation (C3), Communicatio Idiomatum profiles, and Resurrection (C4).
+#check TheoLib.Scripture.Incarnation.IncarnationBiblicalContext
+#check TheoLib.Scripture.Incarnation.IncarnationPremises
+#check TheoLib.Scripture.Incarnation.incarnation_claim_holds
+#check TheoLib.Christology.IncarnationModel
+#check TheoLib.Christology.IncarnationConfession
+#check TheoLib.Christology.incarnation_confession_of_scripture
+#check TheoLib.Christology.son_is_divine_and_human_of_incarnation
+#check TheoLib.Profiles.PropertyModel
+#check TheoLib.Profiles.SharedPredicationCore
+#check TheoLib.Profiles.FormulaOfConcord.EpitomeVIIIProfile
+#check TheoLib.Profiles.Westminster.WestminsterVIII7Profile
+#check TheoLib.Profiles.Comparison.lutheran_and_reformed_profiles_incompatible_on_majestic_property
+#check TheoLib.Scripture.Resurrection.ResurrectionBiblicalContext
+#check TheoLib.Scripture.Resurrection.ResurrectionPremises
+#check TheoLib.Scripture.Resurrection.resurrection_claim_holds
+#check TheoLib.Christology.ResurrectionModel
+#check TheoLib.Christology.ResurrectionConfession
+#check TheoLib.Christology.resurrection_confession_of_scripture
+#check TheoLib.Christology.death_and_resurrection_moments_distinct
+#check TheoLib.Christology.son_died_and_rose_bodily
+#check TheoLib.Christology.son_exists_at_death_and_resurrection
