@@ -202,3 +202,12 @@ import TheoLib.Basic
 #check TheoLib.Christology.death_and_resurrection_moments_distinct
 #check TheoLib.Christology.son_died_and_rose_bodily
 #check TheoLib.Christology.son_exists_at_death_and_resurrection
+#check TheoLib.Scripture.Ascension.AscensionBiblicalContext
+#check TheoLib.Scripture.Ascension.AscensionPremises
+#check TheoLib.Scripture.Ascension.ascension_claim_holds
+#check TheoLib.Christology.AscensionModel
+#check TheoLib.Christology.AscensionConfession
+#check TheoLib.Christology.ascension_confession_of_scripture
+#check TheoLib.Christology.resurrection_and_ascension_moments_distinct
+#check TheoLib.Christology.son_ascended_and_exalted_bodily
+#check TheoLib.Christology.son_exists_at_death_resurrection_and_ascension

@@ -8,5 +8,6 @@ import TheoLib.Scripture.ImagoDeiPostFall
 import TheoLib.Scripture.ImagoDeiEthics
 import TheoLib.Scripture.Incarnation
 import TheoLib.Scripture.Resurrection
+import TheoLib.Scripture.Ascension
 
 /-! Interpreted biblical premises and explicit bridges to theological models. -/

@@ -59,6 +59,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Encarnação (C3) | [Revisão](cristologia/revisao-encarnacao.md) e [contrato](specs/encarnacao/spec.md) | [Fichas e validação](cristologia/encarnacao-resultados.md) (37 auditorias sem axiomas) |
 | *Communicatio idiomatum* (Epítome VIII × Westminster VIII.7) | [Revisão comparativa](cristologia/revisao-communicatio-idiomatum.md) e [contrato](specs/communicatio-idiomatum/spec.md) | [Fichas e validação](cristologia/communicatio-idiomatum-resultados.md) (23 auditorias sem axiomas) |
 | Ressurreição corporal (C4) | [Revisão](cristologia/revisao-ressurreicao.md) e [contrato](specs/ressurreicao/spec.md) | [Fichas e validação](cristologia/ressurreicao-resultados.md) (31 auditorias sem axiomas) |
+| Ascensão | [Revisão](cristologia/revisao-ascensao.md) e [contrato](specs/ascensao/spec.md) | [Fichas e validação](cristologia/ascensao-resultados.md) (38 auditorias sem axiomas) |
 
 ## Perfis confessionais
 

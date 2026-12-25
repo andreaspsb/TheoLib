@@ -163,5 +163,11 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/ResurrectionImports.lean
       - name: Check bodily Resurrection and countermodels
         run: lake env lean -DwarningAsError=true tests/Resurrection.lean
+      - name: Check Ascension source boundary
+        run: lake env lean -DwarningAsError=true tests/AscensionScriptureImports.lean
+      - name: Check Ascension import boundary
+        run: lake env lean -DwarningAsError=true tests/AscensionImports.lean
+      - name: Check bodily Ascension and countermodels
+        run: lake env lean -DwarningAsError=true tests/Ascension.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib
