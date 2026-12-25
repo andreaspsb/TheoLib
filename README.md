@@ -3,8 +3,8 @@
 > **Uma biblioteca de teologia sistemática formalizada em Lean 4.**  
 > Teologia sistemática com premissas explícitas, provas verificadas pelo Lean e diferenças confessionais identificadas.
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue)](https://lean-lang.org)
-[![Mathlib](https://img.shields.io/badge/Mathlib-v4.36.0-green)](https://github.com/leanprover-community/mathlib4)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.37.0-blue)](https://lean-lang.org)
+[![Mathlib](https://img.shields.io/badge/Mathlib-v4.37.0-green)](https://github.com/leanprover-community/mathlib4)
 
 ---
 
@@ -139,8 +139,8 @@ import TheoLib.Legacy
 
 | Dependência | Versão  | Uso |
 |-------------|---------|-----|
-| Lean 4      | v4.36.0 | Linguagem principal |
-| Mathlib4    | v4.36.0 | Dependência disponível para futuras formalizações; os módulos atuais usam apenas Lean |
+| Lean 4      | v4.37.0 | Linguagem principal |
+| Mathlib4    | v4.37.0 | Dependência disponível para futuras formalizações; os módulos atuais usam apenas Lean |
 
 ## Build
 
