@@ -185,7 +185,7 @@ A seleção de temas permanece:
 1. Escritura e fundamentos — primeiro ciclo encerrado, com adiamentos aprovados.
 2. Atributos divinos — conhecimento mínimo aprovado e implementado; primeiro recorte da ligação bíblica aprovado e implementado para um par indicado, com validação nas fichas antes de novo atributo. A ponte até a lei geral foi aprovada, implementada e validada sob premissas bíblicas pessoais, transportes, exaustividade e índice canônico; correção mínima, pontes e contrato aprovados, com implementação validada no WSL em 13/12/2026; demais temas/extensões abertos.
 3. Trindade.
-4. Antropologia e pecado.
+4. Antropologia e pecado — recorte *Imago Dei* concluído e integrado em 25/12/2026 (Candidatas [A — criação](antropologia/imago-dei-criacao-resultados.md), [B — pós-queda, Opção 1: B1 × B2](antropologia/imago-dei-pos-queda-resultados.md) e [C — dignidade e ponte ética, Opção 1: C1a × C1b × C2](antropologia/imago-dei-dignidade-resultados.md); 9 módulos Lean, 12 testes novos e 83 auditorias sem axiomas); pecado, 1Co 11:7, renovação da imagem em Cristo e demais temas antropológicos seguem em aberto.
 5. Encarnação.
 6. Expiação.
 7. Justificação.

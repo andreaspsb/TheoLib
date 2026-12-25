@@ -42,6 +42,16 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 
 - [Veracidade das afirmações divinas](teologia-propria/revisao-veracidade-afirmacoes-divinas.md): revisão bíblica e das seis famílias concluída; distingue conhecimento, fala, intenção e impossibilidade modal. A [consolidação aprovada](teologia-propria/consolidacao-veracidade-afirmacoes-divinas.md) registra a formulação compartilhada, três leituras bíblicas, seis pontes e usos delimitados de Tillotson, Gill e Wesley. O [contrato aprovado](specs/veracidade-afirmacoes-divinas/spec.md) foi implementado, com [fichas dos resultados e controles](teologia-propria/veracidade-afirmacoes-resultados.md), preservando A separada; validação concluída no WSL em 13/12/2026.
 
+## Antropologia
+
+- [*Imago Dei*: revisão bíblica e confessional inicial](antropologia/revisao-imago-dei.md), cobrindo as seis famílias, silêncios literais, `PB-ID1`–`PB-ID4` e relação com `Ontology` e o legado.
+
+| Recorte | Consolidação e contrato aprovados | Resultados |
+|---|---|---|
+| Criação humana (Candidata A) | [Consolidação](antropologia/consolidacao-imago-dei-criacao.md) e [contrato](specs/imago-dei-criacao/spec.md) | [Fichas e validação](antropologia/imago-dei-criacao-resultados.md) (22 auditorias sem axiomas) |
+| Pós-queda × retidão original (Candidata B, Opção 1: B1 × B2) | [Consolidação](antropologia/consolidacao-imago-dei-pos-queda.md) e [contrato](specs/imago-dei-pos-queda/spec.md) | [Fichas e validação](antropologia/imago-dei-pos-queda-resultados.md) (29 auditorias sem axiomas) |
+| Dignidade e ponte ética (Candidata C, Opção 1: C1a × C1b × C2) | [Consolidação](antropologia/consolidacao-imago-dei-dignidade.md) e [contrato](specs/imago-dei-dignidade/spec.md) | [Fichas e validação](antropologia/imago-dei-dignidade-resultados.md) (32 auditorias sem axiomas) |
+
 ## Perfis confessionais
 
 ### Batismo

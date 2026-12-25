@@ -123,5 +123,29 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/BiblicalAuthorshipImports.lean
       - name: Check biblical authorship and human mediation
         run: lake env lean -DwarningAsError=true tests/BiblicalAuthorship.lean
+      - name: Check Imago Dei creation source boundary
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiCreationScriptureImports.lean
+      - name: Check Imago Dei creation law boundary
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiCreationLawImports.lean
+      - name: Check Imago Dei creation bridge boundary
+        run: lake env lean -DwarningAsError=true tests/BiblicalImagoDeiCreationImports.lean
+      - name: Check Imago Dei creation and countermodels
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiCreation.lean
+      - name: Check Imago Dei post-Fall source boundary
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiPostFallScriptureImports.lean
+      - name: Check Imago Dei post-Fall law boundary
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiPostFallLawImports.lean
+      - name: Check Imago Dei post-Fall bridge boundary
+        run: lake env lean -DwarningAsError=true tests/BiblicalImagoDeiPostFallImports.lean
+      - name: Check Imago Dei post-Fall and countermodels
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiPostFall.lean
+      - name: Check Imago Dei ethics source boundary
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiEthicsScriptureImports.lean
+      - name: Check Imago Dei ethics law boundary
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiEthicsLawImports.lean
+      - name: Check Imago Dei ethics bridge boundary
+        run: lake env lean -DwarningAsError=true tests/BiblicalImagoDeiEthicsImports.lean
+      - name: Check Imago Dei ethics and countermodels
+        run: lake env lean -DwarningAsError=true tests/ImagoDeiEthics.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

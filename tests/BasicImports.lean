@@ -158,3 +158,24 @@ import TheoLib.Basic
 #check TheoLib.Prolegomena.human_mediation_of_scriptural_claim
 #check TheoLib.Prolegomena.scriptural_claim_is_divine_of_biblical_inspiration
 #check TheoLib.Prolegomena.scriptural_affirmations_are_divine_of_biblical_inspiration
+
+-- Anthropology: Imago Dei (Candidates A, B [Option 1], and C [Option 1]).
+#check TheoLib.Scripture.ImagoDeiCreation.ImagoDeiCreationContext
+#check TheoLib.Scripture.ImagoDeiCreation.BiblicalImagoDeiCreation
+#check TheoLib.Anthropology.ImagoDeiCreationModel
+#check TheoLib.Anthropology.CreatedHumanityBearsImagoDei
+#check TheoLib.Anthropology.created_humanity_bears_imago_dei_of_biblical_premise
+#check TheoLib.Scripture.ImagoDeiPostFall.ImagoDeiPostFallContext
+#check TheoLib.Scripture.ImagoDeiPostFall.BiblicalImagoDeiPostFall
+#check TheoLib.Anthropology.ImagoDeiPostFallModel
+#check TheoLib.Anthropology.PostFallCreaturehoodWithoutOriginalRighteousness
+#check TheoLib.Anthropology.PostFallHumanityBearsBroadImagoDei
+#check TheoLib.Anthropology.post_fall_humanity_bears_broad_imago_dei_of_biblical_premise
+#check TheoLib.Scripture.ImagoDeiEthics.ImagoDeiEthicsContext
+#check TheoLib.Scripture.ImagoDeiEthics.BiblicalImagoDeiEthics
+#check TheoLib.Anthropology.ImagoDeiEthicsModel
+#check TheoLib.Anthropology.ImagoDeiGroundsUnjustKillingProhibition
+#check TheoLib.Anthropology.ImagoDeiGroundsCursingProhibition
+#check TheoLib.Anthropology.ImagoDeiGroundsInherentDignity
+#check TheoLib.Anthropology.unjust_killing_prohibition_of_genesis96
+#check TheoLib.Anthropology.cursing_prohibition_of_james39

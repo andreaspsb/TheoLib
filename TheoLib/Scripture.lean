@@ -3,5 +3,8 @@ import TheoLib.Scripture.TrinitarianKnowledge
 import TheoLib.Scripture.KnowledgeSoundness
 import TheoLib.Scripture.DivineTruthfulness
 import TheoLib.Scripture.Inspiration
+import TheoLib.Scripture.ImagoDeiCreation
+import TheoLib.Scripture.ImagoDeiPostFall
+import TheoLib.Scripture.ImagoDeiEthics
 
 /-! Interpreted biblical premises and explicit bridges to theological models. -/

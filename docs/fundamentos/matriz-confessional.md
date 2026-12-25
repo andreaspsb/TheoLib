@@ -118,6 +118,14 @@ A formulação “O conhecimento divino é isento de erro” foi aprovada em 12/
 
 **Pesquisa de atribuição divina ampla, em 13/12/2026:** a [revisão autorizada](../prolegomenos/revisao-atribuicao-divina-ampla.md) compara as seis famílias sobre inspiração e participação humana, com a passagem de Palavra/testemunho para atribuição assertiva explicitada como ponte. A [consolidação autorizada](../prolegomenos/consolidacao-atribuicao-divina-ampla.md) está concluída para avaliação da candidata ampla, quatro leituras bíblicas, seis pontes e usos delimitados de Tillotson CXL, Notes de Wesley e fontes já identificadas. A candidata, quatro leituras, seis pontes e usos delimitados foram aprovados posteriormente como fundamento da formulação compartilhada, com participação humana, limites e efeito de A+B. O [contrato](../specs/atribuicao-divina-ampla/spec.md) recebeu aprovação própria e foi implementado, com [fichas](../prolegomenos/atribuicao-divina-ampla-resultados.md) e validação concluída no WSL, registrada em 14/12/2026; explicita testemunhas humanas e separa premissa bíblica de ponte interpretativa. Não foi adotado mecanismo uniforme de composição. A e B continuam distintas.
 
+## Antropologia — *Imago Dei*: aprovações e complementos
+
+Em 25/12/2026 foram aprovados, implementados e validados no WSL os três recortes incrementais de *Imago Dei*, mantendo silêncios literais, diferenças terminológicas e limites documentados nas respectivas consolidações:
+
+- **Candidata A (criação humana):** [consolidação](../antropologia/consolidacao-imago-dei-criacao.md) e [resultados](../antropologia/imago-dei-criacao-resultados.md). Admissões delimitadas: *Apology* II §§18–19 (contexto em *SD* I §11), *WSC* Q. 10, *1689* 4.2, *Homily Concerning the Nativity* (parte I, sem colação crítica; corrigindo menção provisória a *Whitsunday*) e Wesley *Sermon 45* I.1.
+- **Candidata B (pós-queda, Opção 1: B1 × B2 independentes):** [consolidação](../antropologia/consolidacao-imago-dei-pos-queda.md) e [resultados](../antropologia/imago-dei-pos-queda-resultados.md). Admissões delimitadas: *SD* I §11 / *Epitome* I, Wesley *Sermon 45* I.1–I.2, AG *Sanctity of Human Life* (2010, sem bioética) e *Canons of Dort* III/IV, Art. 4.
+- **Candidata C (dignidade e ponte ética, Opção 1: C1a × C1b × C2 independentes):** [consolidação](../antropologia/consolidacao-imago-dei-dignidade.md) e [resultados](../antropologia/imago-dei-dignidade-resultados.md). Admissões delimitadas: AG *Sanctity of Human Life* (2010, sem bioética), *Large Catechism* V, *WLC* Q. 135–136, *BCP Catechism* (*Duty towards my Neighbour*) e Wesley *Explanatory Notes* em Gn 9:6 e Tg 3:9 (sem colação crítica). Excluídos: pena capital judicial, bioética aplicada e extensão da expiação (BFM III).
+
 ## Batismo
 
 | Fonte do perfil | Síntese do ponto relevante | Destinação proposta |
