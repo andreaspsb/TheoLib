@@ -187,7 +187,7 @@ A seleção de temas permanece:
 3. Trindade.
 4. Antropologia e pecado — recorte *Imago Dei* concluído e integrado em 25/12/2026 (Candidatas [A — criação](antropologia/imago-dei-criacao-resultados.md), [B — pós-queda, Opção 1: B1 × B2](antropologia/imago-dei-pos-queda-resultados.md) e [C — dignidade e ponte ética, Opção 1: C1a × C1b × C2](antropologia/imago-dei-dignidade-resultados.md); 9 módulos Lean, 12 testes novos e 83 auditorias sem axiomas); recorte Pecado e Pecado Original concluído e integrado em 25/12/2026 ([núcleo H1–H3](antropologia/pecado-original-resultados.md) e [5 perfis comparados, Opção B](antropologia/perfis-pecado-original-resultados.md); 10 módulos Lean, 6 testes novos e 78 auditorias sem axiomas; `AG 2025 §4` preservado como silêncio aberto); 1Co 11:7, renovação da imagem em Cristo, definição de pecado/lei (`1Jo 3:4`), penalidade de morte (`Rm 6:23`) e teorias finas de transmissão seguem em aberto.
 5. Encarnação, ressurreição e ascensão — recortes concluídos e integrados em 25/12/2026 ([Encarnação / C3](cristologia/encarnacao-resultados.md), [perfis de *Communicatio Idiomatum*: Epítome VIII × Westminster VIII.7](cristologia/communicatio-idiomatum-resultados.md), [Ressurreição corporal / C4](cristologia/ressurreicao-resultados.md) e [Ascensão](cristologia/ascensao-resultados.md); 10 módulos Lean, 11 testes novos, 20 resultados públicos e 129 auditorias sem axiomas); mediação e demais temas cristológicos seguem em aberto.
-6. Expiação.
+6. Expiação — [morte na cruz pelos nossos pecados](soteriologia/expiacao-resultados.md) aprovada, implementada e validada localmente no WSL com continuidade de C4. Mecanismo, alcance e aplicação seguem abertos.
 7. Justificação.
 
 Essa ordem poderá mudar conforme as necessidades de modelagem.

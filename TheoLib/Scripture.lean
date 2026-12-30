@@ -8,6 +8,7 @@ import TheoLib.Scripture.ImagoDeiPostFall
 import TheoLib.Scripture.ImagoDeiEthics
 import TheoLib.Scripture.Incarnation
 import TheoLib.Scripture.Resurrection
+import TheoLib.Scripture.Atonement
 import TheoLib.Scripture.Ascension
 import TheoLib.Scripture.OriginalSin
 

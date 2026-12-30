@@ -181,5 +181,11 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/OriginalSinProfilesImports.lean
       - name: Check Original Sin comparative profiles and countermodels
         run: lake env lean -DwarningAsError=true tests/OriginalSinProfiles.lean
+      - name: Check Atonement source boundary
+        run: lake env lean -DwarningAsError=true tests/AtonementScriptureImports.lean
+      - name: Check Atonement import boundary
+        run: lake env lean -DwarningAsError=true tests/AtonementImports.lean
+      - name: Check Atonement and continuity with C4
+        run: lake env lean -DwarningAsError=true tests/Atonement.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib
