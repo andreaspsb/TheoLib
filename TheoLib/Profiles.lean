@@ -27,5 +27,9 @@ import TheoLib.Profiles.ThirtyNineArticles.OriginalSin
 import TheoLib.Profiles.Wesleyan.OriginalSin
 import TheoLib.Profiles.BFM.OriginalSin
 import TheoLib.Profiles.Comparison.OriginalSin
+import TheoLib.Profiles.Imputation
+import TheoLib.Profiles.Augsburg.Imputation
+import TheoLib.Profiles.Westminster.Imputation
+import TheoLib.Profiles.Comparison.Imputation
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

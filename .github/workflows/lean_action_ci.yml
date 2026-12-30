@@ -193,5 +193,12 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/JustificationImports.lean
       - name: Check Justification and continuity with Atonement
         run: lake env lean -DwarningAsError=true tests/Justification.lean
+      - name: Check imputation boundaries and comparative witnesses
+        run: |
+          lake env lean -DwarningAsError=true tests/ImputationImports.lean
+          lake env lean -DwarningAsError=true tests/AugsburgImputationImports.lean
+          lake env lean -DwarningAsError=true tests/WestminsterImputationImports.lean
+          lake env lean -DwarningAsError=true tests/ImputationComparisonImports.lean
+          lake env lean -DwarningAsError=true tests/Imputation.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib
