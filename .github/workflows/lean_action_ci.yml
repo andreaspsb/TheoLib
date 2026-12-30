@@ -200,5 +200,12 @@ jobs:
           lake env lean -DwarningAsError=true tests/WestminsterImputationImports.lean
           lake env lean -DwarningAsError=true tests/ImputationComparisonImports.lean
           lake env lean -DwarningAsError=true tests/Imputation.lean
+      - name: Check sanctification, continuity and confessional comparison
+        run: |
+          lake env lean -DwarningAsError=true tests/SanctificationScriptureImports.lean
+          lake env lean -DwarningAsError=true tests/SanctificationImports.lean
+          lake env lean -DwarningAsError=true tests/Sanctification.lean
+          lake env lean -DwarningAsError=true tests/SanctificationComparisonImports.lean
+          lake env lean -DwarningAsError=true tests/SanctificationComparison.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

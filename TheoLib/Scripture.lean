@@ -10,6 +10,7 @@ import TheoLib.Scripture.Incarnation
 import TheoLib.Scripture.Resurrection
 import TheoLib.Scripture.Atonement
 import TheoLib.Scripture.Justification
+import TheoLib.Scripture.Sanctification
 import TheoLib.Scripture.Ascension
 import TheoLib.Scripture.OriginalSin
 

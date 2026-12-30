@@ -202,7 +202,7 @@ Para cada tema selecionado, identificar o que já foi atendido e classificar o d
 
 Depois de consolidar os módulos atuais, avançar para:
 
-- Santificação e glorificação.
+- [Santificação](soteriologia/revisao-santificacao.md) com formulação, limites e [contrato](specs/santificacao/spec.md) aprovados em 30/12/2026. [Implementação validada no WSL](soteriologia/santificacao-resultados.md), com continuidade desde a Justificação e comparação de Westminster XIII e Confissão metodista XI sob hipóteses explícitas. Glorificação pendente.
 - Pneumatologia.
 - Eclesiologia e sacramentos.
 - Escatologia.

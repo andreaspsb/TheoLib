@@ -1,2 +1,3 @@
 import TheoLib.Soteriology.Atonement
 import TheoLib.Soteriology.Justification
+import TheoLib.Soteriology.Sanctification

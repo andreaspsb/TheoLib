@@ -31,5 +31,9 @@ import TheoLib.Profiles.Imputation
 import TheoLib.Profiles.Augsburg.Imputation
 import TheoLib.Profiles.Westminster.Imputation
 import TheoLib.Profiles.Comparison.Imputation
+import TheoLib.Profiles.Sanctification
+import TheoLib.Profiles.Westminster.Sanctification
+import TheoLib.Profiles.Wesleyan.Sanctification
+import TheoLib.Profiles.Comparison.Sanctification
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/
