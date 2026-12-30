@@ -63,6 +63,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Ressurreição corporal (C4) | [Revisão](cristologia/revisao-ressurreicao.md) e [contrato](specs/ressurreicao/spec.md) | [Fichas e validação](cristologia/ressurreicao-resultados.md) (31 auditorias sem axiomas) |
 | Ascensão | [Revisão](cristologia/revisao-ascensao.md) e [contrato](specs/ascensao/spec.md) | [Fichas e validação](cristologia/ascensao-resultados.md) (38 auditorias sem axiomas) |
 | Expiação | [Revisão](soteriologia/revisao-expiacao.md) e [contrato](specs/expiacao/spec.md) | [Continuidade com C4 e validação](soteriologia/expiacao-resultados.md) |
+| Justificação | [Revisão](soteriologia/revisao-justificacao.md) e [contrato](specs/justificacao/spec.md) | [Aplicação da Expiação e validação](soteriologia/justificacao-resultados.md) |
 
 ## Perfis confessionais
 

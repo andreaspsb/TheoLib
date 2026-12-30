@@ -187,5 +187,11 @@ jobs:
         run: lake env lean -DwarningAsError=true tests/AtonementImports.lean
       - name: Check Atonement and continuity with C4
         run: lake env lean -DwarningAsError=true tests/Atonement.lean
+      - name: Check Justification source boundary
+        run: lake env lean -DwarningAsError=true tests/JustificationScriptureImports.lean
+      - name: Check Justification import boundary
+        run: lake env lean -DwarningAsError=true tests/JustificationImports.lean
+      - name: Check Justification and continuity with Atonement
+        run: lake env lean -DwarningAsError=true tests/Justification.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib
