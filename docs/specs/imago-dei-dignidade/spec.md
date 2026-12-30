@@ -1,5 +1,7 @@
 # Contrato proposto: *Imago Dei* — dignidade e ponte ética (Candidata C, Opção 1)
 
+**Integração aprovada de B2 com C1a, C1b e C2.** [ImagoDeiPostFallEthics.lean](../../../TheoLib/Anthropology/ImagoDeiPostFallEthics.lean) reúne os módulos independentes. `BroadImageSupportsEthics` transporta a imagem ampla para o predicado ético no mesmo humano pós-queda. `post_fall_image_ethics` aplica separadamente as três leis a essa pessoa. Os testes `ethical_cain` e `nonemptyGap` verificam o caso positivo e a lacuna de uma leitura ética que reconhece somente Sete. O módulo ético isolado mantém suas fronteiras de importação.
+
 Data: 25 de dezembro de 2026.
 
 **Estado:** **Portão 2 aprovado pelo usuário em 25/12/2026**. Implementação e validação da **Candidata C** (**Opção 1**: **C1a**, **C1b** e **C2** independentes) concluídas no worktree isolado `..\TheoLib-imago-dei` (branch `recorte/imago-dei`, sobre o commit `4dd2c68` da Candidata B); ver fichas em [imago-dei-dignidade-resultados.md](../../antropologia/imago-dei-dignidade-resultados.md). Build dos 3 módulos (12 jobs), regressão `TheoLib theolib` (199 jobs), 4 testes com `-DwarningAsError=true` e 32 auditorias com zero axiomas aprovados no WSL. Nenhum arquivo das Candidatas A e B ou compartilhado/Obsidian foi alterado. Sem commit, sem push e sem consulta ao GitHub.

@@ -26,11 +26,13 @@ structure WestminsterOriginalSinProfile {O : Ontology.{u}}
     ∀ p, NonExemptPostFallHuman M p → D.hasImputedAdamicGuilt p
   concupiscenceSinInRegenerate :
     ∀ p, NonExemptPostFallHuman M p → D.isRegenerate p → D.concupiscenceIsProperlySin p
+  /-- IX.3 concerns spiritual good accompanying salvation by natural strength. -/
   totalSpiritualInabilityUnregenerate :
     ∀ p, NonExemptPostFallHuman M p → ¬ D.isRegenerate p →
-      D.hasTotalSpiritualInability p ∧ ¬ D.canExerciseFreeWillForGood p
+      D.hasTotalSpiritualInability p ∧ ¬ D.canWillSpiritualGoodByOwnStrength p
   electInfantsSaved :
-    ∀ p, NonExemptPostFallHuman M p → D.isInfant p → D.isElect p → D.isSavedInInfancy p
+    ∀ p, NonExemptPostFallHuman M p → D.isInfant p → D.isElect p →
+      D.diesInInfancy p → D.isRegenerate p ∧ D.isSavedInInfancy p
 
 /-- Unregenerate non-exempt post-Fall humans carry imputed Adamic guilt and
 total spiritual inability (R2). -/
@@ -40,7 +42,7 @@ theorem westminster_unregenerate_imputed_and_unable
     (p : O.Person) (hP : NonExemptPostFallHuman M p) (hUnreg : ¬ D.isRegenerate p) :
     D.hasImputedAdamicGuilt p ∧
       D.hasTotalSpiritualInability p ∧
-      ¬ D.canExerciseFreeWillForGood p :=
+      ¬ D.canWillSpiritualGoodByOwnStrength p :=
   let hInab := hProf.totalSpiritualInabilityUnregenerate p hP hUnreg
   ⟨hProf.imputedAdamicGuilt p hP, hInab.1, hInab.2⟩
 
@@ -50,8 +52,8 @@ theorem westminster_elect_infant_saved_without_universalism
     {O : Ontology.{u}} (M : OriginalSinModel.{u} O) (D : OriginalSinProfileData.{u} O)
     (hProf : WestminsterOriginalSinProfile M D)
     (p : O.Person) (hP : NonExemptPostFallHuman M p)
-    (hInf : D.isInfant p) (hEle : D.isElect p) :
+    (hInf : D.isInfant p) (hEle : D.isElect p) (hDeath : D.diesInInfancy p) :
     D.isSavedInInfancy p ∧ D.hasImputedAdamicGuilt p :=
-  ⟨hProf.electInfantsSaved p hP hInf hEle, hProf.imputedAdamicGuilt p hP⟩
+  ⟨(hProf.electInfantsSaved p hP hInf hEle hDeath).2, hProf.imputedAdamicGuilt p hP⟩
 
 end TheoLib.Profiles.Westminster

@@ -133,4 +133,4 @@ Esta entrega para no **Portão 1** (aprovação documental):
 [M1]: https://www.umc.org/en/content/articles-of-religion
 [M2]: https://www.umc.org/en/content/confession-of-faith
 [B]: https://bfm.sbc.net/bfm2000/
-[P]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=11
+[P]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=13

@@ -147,6 +147,7 @@ def positiveResModel : ResurrectionModel temporal states where
       | .goodFriday => False
       | .easterSunday => True
     | .easterSunday => False
+  onThirdDay a b := a = .goodFriday ∧ b = .easterSunday
   isBodilyState s :=
     match s with
     | .deadBuried => True
@@ -202,11 +203,18 @@ theorem exposed_john2027 :
 
 /-! ## 2. Modelo positivo fiel (resultados 2–5) -/
 
+theorem positive_order : StrictChronology positiveResModel where
+  irrefl := by intro a; cases a <;> exact fun h => h
+  trans := by
+    intro a b c hab hbc
+    cases a <;> cases b <;> cases c <;> first | exact True.intro | exact False.elim hab | exact False.elim hbc
+
 theorem positive_bridge :
     ResurrectionBridge positiveBiblical christology temporal states
       positiveResModel .goodFriday .easterSunday :=
   { diedBuriedToDeadState := fun _ => True.intro
-    roseThirdDayToRisenAndPrecedes := fun _ => ⟨True.intro, True.intro⟩
+    chronology := positive_order
+    roseThirdDayToRisenAndPrecedes := fun _ => ⟨True.intro, True.intro, rfl, rfl⟩
     fleshAndBonesToBodily := fun _ => True.intro
     marksToBodilyContinuity := fun _ => True.intro }
 
@@ -288,7 +296,7 @@ theorem collapsed_states_fails_confession :
         collapsedStatesResModel .goodFriday .easterSunday :=
   ⟨rfl, (fun h => h.distinctStates rfl)⟩
 
-/-! ## 7. Sem exclusividade, `tDead = tRisen` não é excluído -/
+/-! ## 7. Ordem estrita mesmo com estados não exclusivos -/
 
 def nonExclusiveStates : StateModel.{0, 0, 0} temporal where
   State := State
@@ -298,22 +306,22 @@ def sameMomentResModel : ResurrectionModel temporal nonExclusiveStates where
   deadBuriedState := .deadBuried
   bodilyRisenState := .bodilyRisen
   precedes _ _ := True
+  onThirdDay a b := a = .goodFriday ∧ b = .easterSunday
   isBodilyState _ := True
   sameBodyAcross _ _ _ := True
 
-theorem non_exclusive_allows_same_moment :
-    ResurrectionConfession incarnationModel trinity christology temporal nonExclusiveStates
-      sameMomentResModel .goodFriday .goodFriday ∧
-    ¬ nonExclusiveStates.Exclusive :=
-  ⟨{ incarnation := positive_incarnation
-     distinctStates := (by intro h; cases h)
-     deadAt := True.intro
-     risenAt := True.intro
-     precedes := True.intro
-     bodilyRisen := True.intro
-     bodilyContinuity := True.intro },
-   (fun hEx => by
-     cases hEx .son .goodFriday .deadBuried .bodilyRisen True.intro True.intro)⟩
+theorem collapsed :
+    ¬ ResurrectionConfession incarnationModel trinity christology temporal nonExclusiveStates
+      sameMomentResModel .goodFriday .goodFriday :=
+  fun h => h.chronology.irrefl _ h.precedes
+
+theorem third_day_preserved : positiveResModel.onThirdDay .goodFriday .easterSunday :=
+  positive_confession.thirdDay
+
+theorem wrong_day :
+    ¬ ResurrectionConfession incarnationModel trinity christology temporal states
+      { positiveResModel with onThirdDay := fun _ _ => False } .goodFriday .easterSunday :=
+  fun h => h.thirdDay
 
 /-! ## 8. Independência soteriológica -/
 
@@ -365,6 +373,7 @@ def liftedResModel : ResurrectionModel temporal liftedStates where
   deadBuriedState := ULift.up .deadBuried
   bodilyRisenState := ULift.up .bodilyRisen
   precedes := positiveResModel.precedes
+  onThirdDay := positiveResModel.onThirdDay
   isBodilyState s := positiveResModel.isBodilyState s.down
   sameBodyAcross := positiveResModel.sameBodyAcross
 
@@ -377,7 +386,8 @@ theorem lifted_bridge :
     ResurrectionBridge liftedBiblical christology temporal liftedStates
       liftedResModel .goodFriday .easterSunday :=
   { diedBuriedToDeadState := fun _ => True.intro
-    roseThirdDayToRisenAndPrecedes := fun _ => ⟨True.intro, True.intro⟩
+    chronology := ⟨positive_order.irrefl, positive_order.trans⟩
+    roseThirdDayToRisenAndPrecedes := fun _ => ⟨True.intro, True.intro, rfl, rfl⟩
     fleshAndBonesToBodily := fun _ => True.intro
     marksToBodilyContinuity := fun _ => True.intro }
 
@@ -490,9 +500,9 @@ theorem independent_universes :
 #guard_msgs in
 #print axioms TheoLib.Tests.Resurrection.collapsed_states_fails_confession
 
-/-- info: 'TheoLib.Tests.Resurrection.non_exclusive_allows_same_moment' does not depend on any axioms -/
+/-- info: 'TheoLib.Tests.Resurrection.collapsed' does not depend on any axioms -/
 #guard_msgs in
-#print axioms TheoLib.Tests.Resurrection.non_exclusive_allows_same_moment
+#print axioms TheoLib.Tests.Resurrection.collapsed
 
 /-- info: 'TheoLib.Tests.Resurrection.soteriology_independent' does not depend on any axioms -/
 #guard_msgs in
@@ -513,5 +523,17 @@ theorem independent_universes :
 /-- info: 'TheoLib.Tests.Resurrection.independent_universes' does not depend on any axioms -/
 #guard_msgs in
 #print axioms TheoLib.Tests.Resurrection.independent_universes
+
+/-- info: 'TheoLib.Tests.Resurrection.positive_order' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Resurrection.positive_order
+
+/-- info: 'TheoLib.Tests.Resurrection.wrong_day' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Resurrection.wrong_day
+
+/-- info: 'TheoLib.Tests.Resurrection.third_day_preserved' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Resurrection.third_day_preserved
 
 end TheoLib.Tests.Resurrection

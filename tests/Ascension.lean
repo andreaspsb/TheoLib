@@ -179,6 +179,7 @@ def positiveResModel : ResurrectionModel temporal states where
       | .easterSunday => False
       | .ascensionDay => True
     | .ascensionDay => False
+  onThirdDay a b := a = .goodFriday ∧ b = .easterSunday
   isBodilyState _ := True
   sameBodyAcross p t₁ t₂ :=
     match p with
@@ -199,6 +200,12 @@ def positiveResModel : ResurrectionModel temporal states where
     | .spirit => False
     | .adam => False
 
+theorem positive_order : StrictChronology positiveResModel where
+  irrefl := by intro a; cases a <;> exact fun h => h
+  trans := by
+    intro a b c hab hbc
+    cases a <;> cases b <;> cases c <;> first | exact True.intro | exact False.elim hab | exact False.elim hbc
+
 theorem positive_res_confession :
     ResurrectionConfession incarnationModel trinity christology temporal states
       positiveResModel .goodFriday .easterSunday :=
@@ -206,6 +213,8 @@ theorem positive_res_confession :
     distinctStates := (by intro h; cases h)
     deadAt := True.intro
     risenAt := True.intro
+    chronology := positive_order
+    thirdDay := ⟨rfl, rfl⟩
     precedes := True.intro
     bodilyRisen := True.intro
     bodilyContinuity := True.intro }
@@ -297,8 +306,9 @@ theorem exposed_heb13 :
 
 theorem positive_bridge :
     AscensionBridge positiveBiblical christology temporal states
-      positiveResModel positiveAscModel .easterSunday .ascensionDay :=
+      positiveResModel positiveAscModel .goodFriday .easterSunday .ascensionDay :=
   { liftedUpToAscendedStateAndPrecedes := fun _ => ⟨True.intro, True.intro⟩
+    composeContinuity := fun _ _ => True.intro
     visiblyTakenUpToBodilyContinuity := fun _ => ⟨True.intro, True.intro⟩
     goneToHeavenToAscendedPredicate := fun _ => True.intro
     seatedInHeavenliesAndMajestyToExalted := fun _ _ => True.intro
@@ -424,7 +434,7 @@ theorem collapsed_dead_ascended_fails :
         positiveResModel collapsedDeadAscModel .goodFriday .easterSunday .ascensionDay :=
   ⟨rfl, (fun h => h.distinctFromDead rfl)⟩
 
-/-! ## 7. Sem exclusividade, `tRisen = tAscended` não é excluído -/
+/-! ## 7. Ordem estrita mesmo com estados não exclusivos -/
 
 def nonExclusiveStates : StateModel.{0, 0, 0} temporal where
   State := State
@@ -434,6 +444,7 @@ def sameMomentResModel : ResurrectionModel temporal nonExclusiveStates where
   deadBuriedState := .deadBuried
   bodilyRisenState := .bodilyRisen
   precedes _ _ := True
+  onThirdDay a b := a = .goodFriday ∧ b = .easterSunday
   isBodilyState _ := True
   sameBodyAcross _ _ _ := True
 
@@ -443,29 +454,54 @@ def sameMomentAscModel : AscensionModel temporal nonExclusiveStates where
   isExaltedAtRightHand _ := True
   hasCosmicDominion _ _ := True
 
-theorem non_exclusive_allows_same_moment :
-    AscensionConfession incarnationModel trinity christology temporal nonExclusiveStates
-      sameMomentResModel sameMomentAscModel .goodFriday .easterSunday .easterSunday ∧
-    ¬ nonExclusiveStates.Exclusive :=
-  ⟨{ resurrection :=
-       { incarnation := positive_incarnation
-         distinctStates := (by intro h; cases h)
-         deadAt := True.intro
-         risenAt := True.intro
-         precedes := True.intro
-         bodilyRisen := True.intro
-         bodilyContinuity := True.intro }
-     distinctFromDead := (by intro h; cases h)
-     distinctFromRisen := (by intro h; cases h)
-     ascendedAt := True.intro
-     precedesAfterResurrection := True.intro
-     bodilyAscended := True.intro
-     bodilyContinuityFromResurrection := True.intro
-     ascendedToHeaven := True.intro
-     exaltedAtRightHand := True.intro
-     cosmicDominion := True.intro },
-   (fun hEx => by
-     cases hEx .son .easterSunday .bodilyRisen .ascendedExalted True.intro True.intro)⟩
+theorem collapsed :
+    ¬ AscensionConfession incarnationModel trinity christology temporal nonExclusiveStates
+      sameMomentResModel sameMomentAscModel .goodFriday .goodFriday .goodFriday :=
+  fun h => h.resurrection.chronology.irrefl _ h.precedesAfterResurrection
+
+theorem complete_timeline :
+    Moment.goodFriday ≠ Moment.easterSunday ∧ Moment.easterSunday ≠ Moment.ascensionDay ∧
+    Moment.goodFriday ≠ Moment.ascensionDay ∧ positiveResModel.precedes .goodFriday .ascensionDay ∧
+    positiveResModel.onThirdDay .goodFriday .easterSunday ∧
+    positiveResModel.sameBodyAcross christology.christ .goodFriday .ascensionDay :=
+  ascension_chronology_and_body positive_confession
+
+theorem simultaneous_rising_and_ascent :
+    ¬ AscensionConfession incarnationModel trinity christology temporal nonExclusiveStates
+      sameMomentResModel sameMomentAscModel .goodFriday .easterSunday .easterSunday :=
+  fun h => h.resurrection.chronology.irrefl _ h.precedesAfterResurrection
+
+/-- Each adjacent step holds, but the reverse edge closes a three-event cycle. -/
+def cycleModel : ResurrectionModel temporal states :=
+  { positiveResModel with precedes := fun a b =>
+      (a = .goodFriday ∧ b = .easterSunday) ∨ (a = .easterSunday ∧ b = .ascensionDay) ∨
+      (a = .ascensionDay ∧ b = .goodFriday) }
+
+theorem cycle_rejected :
+    ¬ AscensionConfession incarnationModel trinity christology temporal states
+      cycleModel positiveAscModel .goodFriday .easterSunday .ascensionDay := by
+  intro h
+  have order := h.resurrection.chronology
+  have reverse : cycleModel.precedes .ascensionDay .goodFriday := Or.inr (Or.inr ⟨rfl,rfl⟩)
+  exact order.irrefl .goodFriday
+    (order.trans _ _ _ (ascension_chronology_and_body h).2.2.2.1 reverse)
+
+/-- info: 'TheoLib.Tests.Ascension.cycle_rejected' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Ascension.cycle_rejected
+
+def brokenChainModel : ResurrectionModel temporal states :=
+  { positiveResModel with sameBodyAcross := fun _ a b =>
+      (a = .goodFriday ∧ b = .easterSunday) ∨ (a = .easterSunday ∧ b = .ascensionDay) }
+
+theorem brokenChain :
+    brokenChainModel.sameBodyAcross .son .goodFriday .easterSunday ∧
+    brokenChainModel.sameBodyAcross .son .easterSunday .ascensionDay ∧
+    ¬ AscensionConfession incarnationModel trinity christology temporal states
+      brokenChainModel positiveAscModel .goodFriday .easterSunday .ascensionDay := by
+  refine ⟨Or.inl ⟨rfl,rfl⟩, Or.inr ⟨rfl,rfl⟩, fun h => ?_⟩
+  have hBody := h.composeContinuity h.resurrection.bodilyContinuity h.bodilyContinuityFromResurrection
+  exact hBody.elim (fun x => nomatch x.2) (fun x => nomatch x.1)
 
 /-! ## 8. Independência de mediação, intercessão sacerdotal e expiação -/
 
@@ -544,6 +580,7 @@ def liftedResModel : ResurrectionModel temporal liftedStates where
   deadBuriedState := ULift.up .deadBuried
   bodilyRisenState := ULift.up .bodilyRisen
   precedes := positiveResModel.precedes
+  onThirdDay := positiveResModel.onThirdDay
   isBodilyState s := positiveResModel.isBodilyState s.down
   sameBodyAcross := positiveResModel.sameBodyAcross
 
@@ -562,8 +599,9 @@ theorem lifted_premises : AscensionPremises liftedBiblical :=
 
 theorem lifted_bridge :
     AscensionBridge liftedBiblical christology temporal liftedStates
-      liftedResModel liftedAscModel .easterSunday .ascensionDay :=
+      liftedResModel liftedAscModel .goodFriday .easterSunday .ascensionDay :=
   { liftedUpToAscendedStateAndPrecedes := fun _ => ⟨True.intro, True.intro⟩
+    composeContinuity := fun _ _ => True.intro
     visiblyTakenUpToBodilyContinuity := fun _ => ⟨True.intro, True.intro⟩
     goneToHeavenToAscendedPredicate := fun _ => True.intro
     seatedInHeavenliesAndMajestyToExalted := fun _ _ => True.intro
@@ -580,6 +618,8 @@ theorem independent_universes :
       distinctStates := (by intro h; cases h)
       deadAt := True.intro
       risenAt := True.intro
+      chronology := ⟨positive_order.irrefl, positive_order.trans⟩
+      thirdDay := ⟨rfl, rfl⟩
       precedes := True.intro
       bodilyRisen := True.intro
       bodilyContinuity := True.intro }
@@ -711,9 +751,9 @@ theorem independent_universes :
 #guard_msgs in
 #print axioms TheoLib.Tests.Ascension.collapsed_dead_ascended_fails
 
-/-- info: 'TheoLib.Tests.Ascension.non_exclusive_allows_same_moment' does not depend on any axioms -/
+/-- info: 'TheoLib.Tests.Ascension.collapsed' does not depend on any axioms -/
 #guard_msgs in
-#print axioms TheoLib.Tests.Ascension.non_exclusive_allows_same_moment
+#print axioms TheoLib.Tests.Ascension.collapsed
 
 /-- info: 'TheoLib.Tests.Ascension.mediation_atonement_independent' does not depend on any axioms -/
 #guard_msgs in
@@ -738,5 +778,25 @@ theorem independent_universes :
 /-- info: 'TheoLib.Tests.Ascension.independent_universes' does not depend on any axioms -/
 #guard_msgs in
 #print axioms TheoLib.Tests.Ascension.independent_universes
+
+/-- info: 'TheoLib.Tests.Ascension.positive_order' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Ascension.positive_order
+
+/-- info: 'TheoLib.Tests.Ascension.brokenChain' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Ascension.brokenChain
+
+/-- info: 'TheoLib.Tests.Ascension.simultaneous_rising_and_ascent' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Ascension.simultaneous_rising_and_ascent
+
+/-- info: 'TheoLib.Tests.Ascension.complete_timeline' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.Ascension.complete_timeline
+
+/-- info: 'TheoLib.Christology.ascension_chronology_and_body' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Christology.ascension_chronology_and_body
 
 end TheoLib.Tests.Ascension

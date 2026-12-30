@@ -180,4 +180,4 @@ Para avançar, peço sua decisão sobre os três pontos abaixo:
 [UMC1]: https://www.umc.org/en/content/articles-of-religion
 [UMC2]: https://www.umc.org/en/content/confession-of-faith
 [BFM]: https://bfm.sbc.net/bfm2000/
-[AG25]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=11
+[AG25]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=13

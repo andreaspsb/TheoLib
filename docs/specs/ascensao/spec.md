@@ -1,5 +1,7 @@
 # Contrato proposto: Cristologia — Ascensão
 
+**Revisão aprovada após os contramodelos.** A ponte recebe também o instante da morte. A composição da continuidade é uma hipótese local sobre o corpo do mesmo Cristo nos três momentos. `ascension_chronology_and_body` deriva a distinção par a par, a precedência entre morte e ascensão, a ressurreição no terceiro dia e a continuidade corporal entre os extremos.
+
 Data: 25 de dezembro de 2026.
 
 **Estado:** revisão bíblica e confessional aprovada no **Portão 1** ([revisao-ascensao.md](../../cristologia/revisao-ascensao.md)) e contrato aprovado no **Portão 2** pelo usuário em 25/12/2026. Dois módulos Lean, duas fronteiras de importação e controles implementados e validados no WSL sem avisos e sem axiomas nas provas auditadas; resultados e limites em [ascensao-resultados.md](../../cristologia/ascensao-resultados.md). Recorte isolado em `..\TheoLib-ascensao` (`recorte/ascensao`); `TheoLib/Core/*`, `Incarnation.lean`, `Resurrection.lean`, perfis de *communicatio idiomatum* e arquivos compartilhados permanecem inalterados; sem atualização do Obsidian e sem commit ou push.
@@ -99,6 +101,10 @@ structure AscensionConfession {O : Ontology.{v}}
   ascendedAt : SM.stateAt C.christ tAscended A.ascendedExaltedState
   precedesAfterResurrection : R.precedes tRisen tAscended
   bodilyAscended : R.isBodilyState A.ascendedExaltedState
+  composeContinuity :
+    R.sameBodyAcross C.christ tDead tRisen →
+    R.sameBodyAcross C.christ tRisen tAscended →
+    R.sameBodyAcross C.christ tDead tAscended
   bodilyContinuityFromResurrection : R.sameBodyAcross C.christ tRisen tAscended
   ascendedToHeaven : A.isAscendedToHeaven A.ascendedExaltedState
   exaltedAtRightHand : A.isExaltedAtRightHand A.ascendedExaltedState
@@ -113,10 +119,14 @@ structure AscensionBridge
     {O : Ontology.{v}} (C : ChristologyContext O)
     (TM : TemporalModel.{v, w} O) (SM : StateModel.{v, w, z} TM)
     (R : ResurrectionModel TM SM) (A : AscensionModel TM SM)
-    (tRisen tAscended : TM.Moment) : Prop where
+    (tDead tRisen tAscended : TM.Moment) : Prop where
   liftedUpToAscendedStateAndPrecedes :
     B.liftedUpToHeaven B.christ →
       SM.stateAt C.christ tAscended A.ascendedExaltedState ∧ R.precedes tRisen tAscended
+  composeContinuity :
+    R.sameBodyAcross C.christ tDead tRisen →
+    R.sameBodyAcross C.christ tRisen tAscended →
+    R.sameBodyAcross C.christ tDead tAscended
   visiblyTakenUpToBodilyContinuity :
     B.visiblyTakenUpToHeaven B.christ →
       R.isBodilyState A.ascendedExaltedState ∧ R.sameBodyAcross C.christ tRisen tAscended
@@ -139,7 +149,7 @@ structure AscensionBridge
 
 | # | Nome | Hipóteses principais | Conclusão |
 |---|---|---|---|
-| 2 | `ascension_confession_of_scripture` | `hPremises : AscensionPremises B`, `hBridge : AscensionBridge B C TM SM R A tRisen tAscended`, `hRes : ResurrectionConfession M T C TM SM R tDead tRisen`, `hDistinctDead : R.deadBuriedState ≠ A.ascendedExaltedState`, `hDistinctRisen : R.bodilyRisenState ≠ A.ascendedExaltedState` | `AscensionConfession M T C TM SM R A tDead tRisen tAscended` (usa efetivamente todos os campos de `PB-ASC1`–`PB-ASC5`) |
+| 2 | `ascension_confession_of_scripture` | `hPremises : AscensionPremises B`, `hBridge : AscensionBridge B C TM SM R A tDead tRisen tAscended`, `hRes : ResurrectionConfession M T C TM SM R tDead tRisen`, `hDistinctDead : R.deadBuriedState ≠ A.ascendedExaltedState`, `hDistinctRisen : R.bodilyRisenState ≠ A.ascendedExaltedState` | `AscensionConfession M T C TM SM R A tDead tRisen tAscended` (usa efetivamente todos os campos de `PB-ASC1`–`PB-ASC5`) |
 | 3 | `resurrection_and_ascension_moments_distinct` | `hAsc : AscensionConfession ...`, `hExclusive : SM.Exclusive` | `tDead ≠ tRisen ∧ tRisen ≠ tAscended ∧ tDead ≠ tAscended` (reutilizando `death_and_resurrection_moments_distinct` e `SM.moments_ne_of_distinct_states`) |
 | 4 | `son_ascended_and_exalted_bodily` | `hAsc : AscensionConfession ...` | `SM.stateAt T.son tAscended A.ascendedExaltedState ∧ R.sameBodyAcross T.son tRisen tAscended ∧ A.hasCosmicDominion T.son tAscended` (via `hAsc.resurrection.incarnation.samePersonAsSon`) |
 | 5 | `son_exists_at_death_resurrection_and_ascension` | `hAsc : AscensionConfession ...`, `hRespects : SM.RespectsExistence` | `TM.existsAt T.son tDead ∧ TM.existsAt T.son tRisen ∧ TM.existsAt T.son tAscended` |
@@ -162,7 +172,7 @@ Os testes devem usar modelos construtivos cobrindo os 12 grupos abaixo:
 | 4 | Ascensão desencarnada/simbólica rejeitada | `¬ R.isBodilyState A.ascendedExaltedState` refuta `AscensionConfession` |
 | 5 | Ruptura de continuidade corporal rejeitada | `¬ R.sameBodyAcross C.christ tRisen tAscended` refuta `AscensionConfession` |
 | 6 | Colapso de estados rejeitado | `R.bodilyRisenState = A.ascendedExaltedState` e `R.deadBuriedState = A.ascendedExaltedState` refutam `AscensionConfession` |
-| 7 | Exclusividade indispensável | Sem `SM.Exclusive`, existe modelo satisfazendo `AscensionConfession` com `tRisen = tAscended` |
+| 7 | Ordem e composição | Rejeitar colapso temporal, ciclo e ruptura corporal entre os extremos mesmo com as duas ligações adjacentes |
 | 8 | Independência de mediação, intercessão sacerdotal e expiação | Predicados auxiliares apenas nos testes verdadeiros ou falsos sob o mesmo `AscensionConfession` |
 | 9 | Independência de presença/localização espacial e de `PB-ASC6`/`PB-ASC7` | Predicados auxiliares apenas nos testes para circunscrição local, ubiquidade corporal, Atos 3:21 e Efésios 4:10 verdadeiros ou falsos sob o mesmo `AscensionConfession` |
 | 10 | Independência escatológica (*parousia* / juízo final) | Predicado auxiliar apenas nos testes verdadeiro ou falso sob o mesmo `AscensionConfession` |

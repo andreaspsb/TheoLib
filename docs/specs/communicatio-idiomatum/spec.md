@@ -1,5 +1,7 @@
 # Contrato proposto: Encarnação — Perfis de Communicatio Idiomatum
 
+**Revisão aprovada da comparação.** O núcleo compartilhado formaliza a atribuição à pessoa com preservação das propriedades essenciais. A negação da comunicação por união (`DeniesCommunicationByUnion`) é uma hipótese interpretativa adicional do perfil reformado. A comparação depende dessa hipótese e de uma propriedade selecionada no escopo da Epítome VIII. O modelo `compatibleCore` preserva o núcleo e admite comunicação. A posse pela união distingue-se do exercício durante a humilhação e da posse por essência humana. A prova de incompatibilidade vale para os perfis assim interpretados. Ver [revisão das fontes](../../cristologia/revisao-communicatio-idiomatum.md).
+
 Data: 25 de dezembro de 2026.
 
 **Estado:** revisão comparativa aprovada no Portão 1 ([revisao-communicatio-idiomatum.md](../../cristologia/revisao-communicatio-idiomatum.md)) e contrato aprovado no Portão 2 pelo usuário em 25/12/2026. Quatro módulos Lean, fronteira e controles implementados e validados no WSL sem avisos e sem axiomas nas provas auditadas; resultados e limites em [communicatio-idiomatum-resultados.md](../../cristologia/communicatio-idiomatum-resultados.md). Recorte isolado em `recorte/encarnacao`; núcleo compartilhado da Encarnação (`Incarnation.lean`) permanece inalterado; sem alteração de arquivos compartilhados, sem atualização do Obsidian e sem commit ou push.

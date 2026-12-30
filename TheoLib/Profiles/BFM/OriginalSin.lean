@@ -20,23 +20,28 @@ open TheoLib.Profiles
 structure BFMOriginalSinProfile {O : Ontology.{u}}
     (M : OriginalSinModel.{u} O) (D : OriginalSinProfileData.{u} O) : Prop where
   sharedCore : SharedOriginalSinCore M
-  condemnationUponMoralAction :
-    ∀ p, NonExemptPostFallHuman M p → D.isCapableOfMoralAction p → D.underCondemnation p
-  noCondemnationBeforeMoralAction :
+  transgressionAndCondemnationAtOnset :
+    ∀ p, NonExemptPostFallHuman M p → D.isCapableOfMoralAction p →
+      D.transgressesAtMoralOnset p ∧ D.entersCondemnationAtMoralOnset p
+
+/-- Additional reading of III used only in the infant comparison. -/
+def NoInfantCondemnationBeforeCapacity {O : Ontology.{u}}
+    (M : OriginalSinModel O) (D : OriginalSinProfileData O) : Prop :=
     ∀ p, NonExemptPostFallHuman M p → D.isInfant p → ¬ D.isCapableOfMoralAction p →
       ¬ D.underCondemnation p
 
 /-- Distinguishes an infant not yet capable of moral action from a morally
-capable transgressor under condemnation (R7). -/
+transgressor entering condemnation at moral onset (R7). -/
 theorem bfm_distinguishes_incapable_infant_from_moral_transgressor
     {O : Ontology.{u}} (M : OriginalSinModel.{u} O) (D : OriginalSinProfileData.{u} O)
     (hProf : BFMOriginalSinProfile M D)
+    (hBefore : NoInfantCondemnationBeforeCapacity M D)
     (inf adult : O.Person)
     (hInfP : NonExemptPostFallHuman M inf) (hInf : D.isInfant inf)
     (hIncap : ¬ D.isCapableOfMoralAction inf)
     (hAdultP : NonExemptPostFallHuman M adult) (hCap : D.isCapableOfMoralAction adult) :
-    ¬ D.underCondemnation inf ∧ D.underCondemnation adult :=
-  ⟨hProf.noCondemnationBeforeMoralAction inf hInfP hInf hIncap,
-   hProf.condemnationUponMoralAction adult hAdultP hCap⟩
+    ¬ D.underCondemnation inf ∧ D.entersCondemnationAtMoralOnset adult :=
+  ⟨hBefore inf hInfP hInf hIncap,
+   (hProf.transgressionAndCondemnationAtOnset adult hAdultP hCap).2⟩
 
 end TheoLib.Profiles.BFM

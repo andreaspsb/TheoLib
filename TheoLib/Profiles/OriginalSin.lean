@@ -25,13 +25,19 @@ structure OriginalSinProfileData (O : Ontology.{u}) where
   hasTotalSpiritualInability : O.Person → Prop
   retainsCivilRighteousness : O.Person → Prop
   hasPrevenientEnablingGrace : O.Person → Prop
-  canExerciseFreeWillForGood : O.Person → Prop
+  canWillSpiritualGoodByOwnStrength : O.Person → Prop
+  /-- Spiritual good accompanying salvation, distinct from civil righteousness. -/
+  canWillSpiritualGood : O.Person → Prop
   isCapableOfMoralAction : O.Person → Prop
+  transgressesAtMoralOnset : O.Person → Prop
+  entersCondemnationAtMoralOnset : O.Person → Prop
+  deservesCondemnation : O.Person → Prop
   underCondemnation : O.Person → Prop
   isInfant : O.Person → Prop
   isRegenerate : O.Person → Prop
   isBaptizedAndReborn : O.Person → Prop
   isElect : O.Person → Prop
+  diesInInfancy : O.Person → Prop
   isSavedInInfancy : O.Person → Prop
 
 /-- Explicit guard identifying non-exempt post-Fall humans (preserving Christ's

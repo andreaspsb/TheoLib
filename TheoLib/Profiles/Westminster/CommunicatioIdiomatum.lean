@@ -18,7 +18,11 @@ open TheoLib.Profiles
 
 universe v w
 
-/-- Profile of Westminster Confession VIII.2 and VIII.7.
+/-- Extra interpretive premise beyond VIII.7's personal predication. -/
+def DeniesCommunicationByUnion {O : Ontology.{v}} (P : PropertyModel.{v, w} O) : Prop :=
+  ∀ prop, P.isDivineMajestic prop → ¬ P.communicatedToHumanByUnion prop
+
+/-- Interpretive profile of Westminster Confession VIII.2 and VIII.7.
 Majestic properties are essential to the divine nature, attributed to the one
 person, and NOT communicated to the human nature. -/
 structure WestminsterVIII7Profile (O : Ontology.{v}) (M : IncarnationModel O)
@@ -27,8 +31,7 @@ structure WestminsterVIII7Profile (O : Ontology.{v}) (M : IncarnationModel O)
   sharedCore : SharedPredicationCore O M P T C
   majesticAreDivineEssential :
     ∀ prop, P.isDivineMajestic prop → P.essentialToNature C.divineNature prop
-  noMajesticCommunicatedToHuman :
-    ∀ prop, P.isDivineMajestic prop → ¬ P.communicatedToHumanByUnion prop
+  noMajesticCommunicatedToHuman : DeniesCommunicationByUnion P
 
 /-- Under the Reformed profile, a divine majestic property is attributed to
 `T.son`, is NOT an essential property of the human nature, and is NOT

@@ -1,3 +1,4 @@
+import TheoLib.Anthropology.ImagoDeiPostFallEthics
 import TheoLib.Anthropology.BiblicalImagoDeiPostFall
 
 /-!
@@ -600,5 +601,38 @@ theorem independent_universes : PostFallHumanityBearsBroadImagoDei.{2} modelU2 :
 /-- info: 'TheoLib.Tests.ImagoDeiPostFall.independent_universes' does not depend on any axioms -/
 #guard_msgs in
 #print axioms TheoLib.Tests.ImagoDeiPostFall.independent_universes
+
+def ethicalModel : ImagoDeiEthicsModel ont :=
+  ⟨model.bearsBroadImageOfGod, model.bearsBroadImageOfGod, model.bearsBroadImageOfGod, model.bearsBroadImageOfGod⟩
+
+theorem ethical_cain :
+    ethicalModel.unjustKillingProhibited .cain ∧ ethicalModel.cursingProhibited .cain ∧
+    ethicalModel.hasInherentDignity .cain :=
+  post_fall_image_ethics (E := ethicalModel) r6_from_genesis96 (fun _ _ _ h => h)
+    ⟨fun _ _ h => h⟩ ⟨fun _ _ h => h⟩ ⟨fun _ _ h => h⟩ .cain
+    ⟨.human, True.intro, True.intro⟩ True.intro
+
+def partialEthics : ImagoDeiEthicsModel ont :=
+  ⟨fun p => p = .seth, fun _ => True, fun _ => True, fun p => p = .seth⟩
+
+theorem nonemptyGap :
+    PostFallHumanityBearsBroadImagoDei model ∧ ImagoDeiGroundsInherentDignity partialEthics ∧
+    partialEthics.bearsImageOfGod .seth ∧
+    model.bearsBroadImageOfGod .cain ∧ ¬ partialEthics.hasInherentDignity .cain ∧
+    ¬ BroadImageSupportsEthics model partialEthics :=
+  ⟨r6_from_genesis96, ⟨fun _ _ h => h⟩, rfl, True.intro, (fun h => nomatch h),
+    fun link => nomatch link .cain ⟨.human, True.intro, True.intro⟩ True.intro True.intro⟩
+
+/-- info: 'TheoLib.Tests.ImagoDeiPostFall.ethical_cain' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ImagoDeiPostFall.ethical_cain
+
+/-- info: 'TheoLib.Tests.ImagoDeiPostFall.nonemptyGap' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.ImagoDeiPostFall.nonemptyGap
+
+/-- info: 'TheoLib.Anthropology.post_fall_image_ethics' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Anthropology.post_fall_image_ethics
 
 end TheoLib.Tests.ImagoDeiPostFall

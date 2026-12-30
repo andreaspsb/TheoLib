@@ -1,5 +1,7 @@
 # Contrato proposto: Cristologia — Ressurreição corporal (C4)
 
+**Revisão aprovada após os contramodelos.** A confissão preserva o terceiro dia de 1Co 15.4 mediante `onThirdDay`, com contagem inclusiva fornecida pelo modelo. A ponte transmite essa informação junto com a precedência. A ordem local é irreflexiva e transitiva. O resultado anterior com `Exclusive` segue disponível por compatibilidade.
+
 Data: 25 de dezembro de 2026.
 
 **Estado:** revisão bíblica e confessional aprovada no Portão 1 ([revisao-ressurreicao.md](../../cristologia/revisao-ressurreicao.md)) e contrato aprovado no Portão 2 pelo usuário em 25/12/2026. Dois módulos Lean, fronteiras e controles implementados e validados no WSL sem avisos e sem axiomas nas provas auditadas; resultados e limites em [ressurreicao-resultados.md](../../cristologia/ressurreicao-resultados.md). Recorte isolado em `recorte/encarnacao`; `TheoLib/Core/*` e módulos já validados permanecem inalterados; sem alteração de arquivos compartilhados, sem atualização do Obsidian e sem commit ou push.
@@ -79,8 +81,14 @@ structure ResurrectionModel {O : Ontology.{v}}
   deadBuriedState : SM.State
   bodilyRisenState : SM.State
   precedes : TM.Moment → TM.Moment → Prop
+  onThirdDay : TM.Moment → TM.Moment → Prop
   isBodilyState : SM.State → Prop
   sameBodyAcross : O.Person → TM.Moment → TM.Moment → Prop
+
+structure StrictChronology {O : Ontology.{v}} {TM : TemporalModel.{v, w} O}
+    {SM : StateModel.{v, w, z} TM} (R : ResurrectionModel TM SM) : Prop where
+  irrefl : ∀ t, ¬ R.precedes t t
+  trans : ∀ a b c, R.precedes a b → R.precedes b c → R.precedes a c
 
 structure ResurrectionConfession {O : Ontology.{v}}
     (M : IncarnationModel O) (T : TrinityContext O) (C : ChristologyContext O)
@@ -91,6 +99,8 @@ structure ResurrectionConfession {O : Ontology.{v}}
   distinctStates : R.deadBuriedState ≠ R.bodilyRisenState
   deadAt : SM.stateAt C.christ tDead R.deadBuriedState
   risenAt : SM.stateAt C.christ tRisen R.bodilyRisenState
+  chronology : StrictChronology R
+  thirdDay : R.onThirdDay tDead tRisen
   precedes : R.precedes tDead tRisen
   bodilyRisen : R.isBodilyState R.bodilyRisenState
   bodilyContinuity : R.sameBodyAcross C.christ tDead tRisen
@@ -108,9 +118,11 @@ structure ResurrectionBridge
   diedBuriedToDeadState :
     B.diedAndBuried B.christ →
       SM.stateAt C.christ tDead R.deadBuriedState
+  chronology : StrictChronology R
   roseThirdDayToRisenAndPrecedes :
     B.roseThirdDay B.christ →
-      SM.stateAt C.christ tRisen R.bodilyRisenState ∧ R.precedes tDead tRisen
+      SM.stateAt C.christ tRisen R.bodilyRisenState ∧ R.precedes tDead tRisen ∧
+        R.onThirdDay tDead tRisen
   fleshAndBonesToBodily :
     B.fleshAndBonesRisen B.christ →
       R.isBodilyState R.bodilyRisenState
@@ -147,7 +159,7 @@ Os testes devem usar modelos construtivos cobrindo os 11 grupos abaixo:
 | 4 | Leitura simbólica/docética rejeitada | `¬ R.isBodilyState R.bodilyRisenState` refuta `ResurrectionConfession` |
 | 5 | Substituição de corpo rejeitada | `¬ R.sameBodyAcross C.christ tDead tRisen` refuta `ResurrectionConfession` |
 | 6 | Colapso de estados rejeitado | `R.deadBuriedState = R.bodilyRisenState` refuta `ResurrectionConfession` |
-| 7 | Exclusividade indispensável | Sem `SM.Exclusive`, existe modelo satisfazendo `ResurrectionConfession` com `tDead = tRisen` |
+| 7 | Ordem estrita | Rejeitar instantes iguais mesmo com estados simultâneos e rejeitar ressurreição posterior fora do terceiro dia |
 | 8 | Independência soteriológica | Predicado auxiliar apenas nos testes (`atonementAccepted` verdadeiro ou falso sob o mesmo `ResurrectionConfession`) |
 | 9 | Independência de `PB-RES4` e `PB-RES5` | Predicados auxiliares apenas nos testes para 1Coríntios 15:44 e João 20:26 |
 | 10 | Universos independentes | `u = 1`, `v = 0`, `w = 0`, `z = 1` (com `ULift`) |

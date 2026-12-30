@@ -19,7 +19,7 @@ As conferências bíblicas (NAA © 2017 SBB, Bible.com / SBB) e das seis famíli
 |---|---|---|---|---|---|
 | 1 | `TheoLib.Scripture.Ascension.ascension_claim_holds` ([Scripture/Ascension.lean](../../TheoLib/Scripture/Ascension.lean)) | `PB-ASC1`–`PB-ASC5` | `C`, `hPremises : AscensionPremises C`, `claim` | `(scripture C).meaning claim` | Análise de casos e projeção. Não prova exegese, inspiração ou `ScriptureTruthfulness` universal |
 | 2 | `TheoLib.Christology.ascension_confession_of_scripture` ([Christology/Ascension.lean](../../TheoLib/Christology/Ascension.lean)) | Ascensão delimitada | `hPremises`, `hBridge`, `hRes`, `hDistinctDead`, `hDistinctRisen` | `AscensionConfession M T C TM SM R A tDead tRisen tAscended` | Usa efetivamente todos os campos de `PB-ASC1`–`PB-ASC5`. Não acopla mediação, intercessão, expiação, eclesiologia, *parousia* ou localização espacial |
-| 3 | `TheoLib.Christology.resurrection_and_ascension_moments_distinct` ([Christology/Ascension.lean](../../TheoLib/Christology/Ascension.lean)) | Separação temporal | `hAsc`, `hExclusive : SM.Exclusive` | `tDead ≠ tRisen ∧ tRisen ≠ tAscended ∧ tDead ≠ tAscended` | Reutiliza `death_and_resurrection_moments_distinct` e `SM.moments_ne_of_distinct_states`. Sem `SM.Exclusive`, `tRisen = tAscended` não é excluído |
+| 3 | `TheoLib.Christology.resurrection_and_ascension_moments_distinct` ([Christology/Ascension.lean](../../TheoLib/Christology/Ascension.lean)) | Separação temporal | `hAsc`, `hExclusive : SM.Exclusive` | `tDead ≠ tRisen ∧ tRisen ≠ tAscended ∧ tDead ≠ tAscended` | Reutiliza `death_and_resurrection_moments_distinct` e `SM.moments_ne_of_distinct_states`. A cronologia estrita também exclui a coincidência sem exclusividade de estados |
 | 4 | `TheoLib.Christology.son_ascended_and_exalted_bodily` ([Christology/Ascension.lean](../../TheoLib/Christology/Ascension.lean)) | Transferência pessoal | `hAsc` | `SM.stateAt T.son tAscended A.ascendedExaltedState ∧ R.sameBodyAcross T.son tRisen tAscended ∧ A.hasCosmicDominion T.son tAscended` | Usa `hAsc.resurrection.incarnation.samePersonAsSon`. Não impõe circunscrição local nem ubiquidade corporal |
 | 5 | `TheoLib.Christology.son_exists_at_death_resurrection_and_ascension` ([Christology/Ascension.lean](../../TheoLib/Christology/Ascension.lean)) | Existência temporal | `hAsc`, `hRespects : SM.RespectsExistence` | `TM.existsAt T.son tDead ∧ TM.existsAt T.son tRisen ∧ TM.existsAt T.son tAscended` | Usa `son_exists_at_death_and_resurrection`, `son_ascended_and_exalted_bodily` e `hRespects`. Não impõe linearidade ou persistência global |
 
@@ -35,7 +35,7 @@ As conferências bíblicas (NAA © 2017 SBB, Bible.com / SBB) e das seis famíli
 | 4 | Ascensão desencarnada/simbólica rejeitada | `non_bodily_ascension_fails` |
 | 5 | Ruptura de continuidade corporal rejeitada | `broken_bodily_continuity_fails` |
 | 6 | Colapso de estados rejeitado | `collapsed_risen_ascended_fails`, `collapsed_dead_ascended_fails` |
-| 7 | Exclusividade indispensável | `non_exclusive_allows_same_moment` |
+| 7 | Cronologia revisada e contramodelos auditados | `collapsed`, `simultaneous_rising_and_ascent`, `cycle_rejected`, `brokenChain`, `complete_timeline` |
 | 8 | Independência de mediação, intercessão sacerdotal e expiação | `mediation_atonement_independent` |
 | 9 | Independência de presença/localização espacial e de `PB-ASC6`/`PB-ASC7` | `spatial_presence_and_tensions_independent` |
 | 10 | Independência escatológica (*parousia* / juízo final) | `parousia_judgment_independent` |

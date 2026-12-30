@@ -19,7 +19,7 @@ As conferências bíblicas (NAA © 2017 SBB, Bible.com) e das seis famílias con
 |---|---|---|---|---|---|
 | 1 | `TheoLib.Scripture.Resurrection.resurrection_claim_holds` ([Scripture/Resurrection.lean](../../TheoLib/Scripture/Resurrection.lean)) | `PB-RES1`–`PB-RES3` | `C`, `hPremises : ResurrectionPremises C`, `claim` | `(scripture C).meaning claim` | Análise de casos e projeção. Não prova exegese, inspiração ou `ScriptureTruthfulness` universal |
 | 2 | `TheoLib.Christology.resurrection_confession_of_scripture` ([Christology/Resurrection.lean](../../TheoLib/Christology/Resurrection.lean)) | C4 delimitada | `hPremises`, `hBridge`, `hIncarnation`, `hDistinctStates` | `ResurrectionConfession M T C TM SM R tDead tRisen` | Usa efetivamente `PB-RES1`–`PB-RES3`. Não acopla soteriologia, *descensus ad inferos* ou ubiquidade pós-ascensão |
-| 3 | `TheoLib.Christology.death_and_resurrection_moments_distinct` ([Christology/Resurrection.lean](../../TheoLib/Christology/Resurrection.lean)) | Separação temporal | `hRes`, `hExclusive : SM.Exclusive` | `tDead ≠ tRisen` | Reutiliza `SM.moments_ne_of_distinct_states`. Sem `SM.Exclusive`, momentos coincidentes não são excluídos |
+| 3 | `TheoLib.Christology.death_and_resurrection_moments_distinct` ([Christology/Resurrection.lean](../../TheoLib/Christology/Resurrection.lean)) | Separação temporal | `hRes`, `hExclusive : SM.Exclusive` | `tDead ≠ tRisen` | Reutiliza `SM.moments_ne_of_distinct_states`. A cronologia estrita também exclui a coincidência sem exclusividade de estados |
 | 4 | `TheoLib.Christology.son_died_and_rose_bodily` ([Christology/Resurrection.lean](../../TheoLib/Christology/Resurrection.lean)) | Transferência pessoal | `hRes` | `SM.stateAt T.son tDead R.deadBuriedState ∧ SM.stateAt T.son tRisen R.bodilyRisenState ∧ R.sameBodyAcross T.son tDead tRisen` | Usa `hRes.incarnation.samePersonAsSon`. Não impõe teorias físicas de glorificação |
 | 5 | `TheoLib.Christology.son_exists_at_death_and_resurrection` ([Christology/Resurrection.lean](../../TheoLib/Christology/Resurrection.lean)) | Existência temporal | `hRes`, `hRespects : SM.RespectsExistence` | `TM.existsAt T.son tDead ∧ TM.existsAt T.son tRisen` | Usa `son_died_and_rose_bodily` e `hRespects`. Não impõe linearidade ou persistência global |
 
@@ -35,7 +35,7 @@ As conferências bíblicas (NAA © 2017 SBB, Bible.com) e das seis famílias con
 | 4 | Leitura simbólica/docética rejeitada | `non_bodily_fails_confession` |
 | 5 | Substituição de corpo rejeitada | `replaced_body_fails_confession` |
 | 6 | Colapso de estados rejeitado | `collapsed_states_fails_confession` |
-| 7 | Exclusividade indispensável | `non_exclusive_allows_same_moment` |
+| 7 | Cronologia revisada e contramodelos auditados | `collapsed`, `wrong_day`, `third_day_preserved` |
 | 8 | Independência soteriológica | `soteriology_independent` |
 | 9 | Independência de `PB-RES4` e `PB-RES5` | `tensions_1cor1544_john2026_independent` |
 | 10 | Universos independentes (`u = 1`, `v = 0`, `w = 0`, `z = 1`) | `lifted_premises`, `lifted_bridge`, `independent_universes` |

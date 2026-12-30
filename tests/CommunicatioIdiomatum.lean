@@ -131,6 +131,11 @@ theorem lutheran_profile :
       | crucified => exact hMaj
     majesticCommunicatedByUnion := fun _ hMaj => hMaj }
 
+theorem compatibleCore :
+    SharedPredicationCore ontology incarnationModel lutheranProps trinity christology ∧
+    ¬ DeniesCommunicationByUnion lutheranProps :=
+  ⟨lutheran_profile.sharedCore, fun h => h .omnipresence True.intro True.intro⟩
+
 theorem lutheran_son_attributed_majestic :
     lutheranProps.attributedToPerson trinity.son .omnipresence :=
   son_attributed_of_essential_nature_property lutheran_profile.sharedCore .omnipresence
@@ -424,5 +429,9 @@ theorem independent_universes_incompatible :
 /-- info: 'TheoLib.Tests.CommunicatioIdiomatum.independent_universes_incompatible' does not depend on any axioms -/
 #guard_msgs in
 #print axioms TheoLib.Tests.CommunicatioIdiomatum.independent_universes_incompatible
+
+/-- info: 'TheoLib.Tests.CommunicatioIdiomatum.compatibleCore' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.CommunicatioIdiomatum.compatibleCore
 
 end TheoLib.Tests.CommunicatioIdiomatum

@@ -4,9 +4,8 @@ import TheoLib.Profiles.Westminster.CommunicatioIdiomatum
 /-!
 # Comparison of Lutheran and Reformed *communicatio idiomatum* profiles
 
-Demonstrates that the two profiles are mutually incompatible whenever at least
-one divine majestic property exists, preserving their real confessional
-divergence outside the shared Incarnation core.
+The incompatibility uses the additional interpretive denial in the Reformed
+profile and a witness within the selected class of divine prerogatives.
 -/
 
 set_option autoImplicit false
@@ -21,7 +20,8 @@ open TheoLib.Profiles.Westminster
 
 universe v w
 
-/-- Given at least one divine majestic property, the Formula of Concord
+/-- Conditional on the interpretive denial in the Reformed profile and
+at least one selected divine majestic property, the Formula of Concord
 (Epitome VIII) and Westminster Confession (VIII.7) profiles cannot both hold
 for the same `PropertyModel`. -/
 theorem lutheran_and_reformed_profiles_incompatible_on_majestic_property

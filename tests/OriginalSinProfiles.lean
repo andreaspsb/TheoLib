@@ -157,19 +157,28 @@ def westUncondPred : Person → Prop
   | .unregen | .infNonElect | .adult => True
   | .father | .son | .spirit | .regen | .infElect => False
 
+def westRegen : Person → Prop
+  | .regen | .infElect => True
+  | .father | .son | .spirit | .unregen | .infNonElect | .adult => False
+
 def westminsterData : OriginalSinProfileData ont where
   hasImputedAdamicGuilt := fallenHumanPred
   concupiscenceIsProperlySin := fallenHumanPred
-  hasTotalSpiritualInability := notRegenFallenPred
+  hasTotalSpiritualInability := westUncondPred
   retainsCivilRighteousness := fun _ => False
   hasPrevenientEnablingGrace := unregenOnlyPred
-  canExerciseFreeWillForGood := isRegenPred
+  canWillSpiritualGoodByOwnStrength := isRegenPred
+  canWillSpiritualGood := westRegen
   isCapableOfMoralAction := isMoralPred
+  transgressesAtMoralOnset := isMoralPred
+  entersCondemnationAtMoralOnset := isMoralPred
+  deservesCondemnation := fallenHumanPred
   underCondemnation := westUncondPred
   isInfant := isInfantPred
-  isRegenerate := isRegenPred
+  isRegenerate := westRegen
   isBaptizedAndReborn := isBaptizedPred
   isElect := isElectPred
+  diesInInfancy := isInfantPred
   isSavedInInfancy := isElectPred
 
 theorem westminster_pos : WestminsterOriginalSinProfile sinModel westminsterData where
@@ -181,13 +190,16 @@ theorem westminster_pos : WestminsterOriginalSinProfile sinModel westminsterData
     | father | spirit => exact False.elim hP.2.1
     | son => exact False.elim (hP.2.2 True.intro)
     | regen => exact False.elim (hUnreg True.intro)
-    | unregen | infElect | infNonElect | adult => exact ⟨True.intro, (fun h => h)⟩
-  electInfantsSaved := fun p _ _ hEle => hEle
+    | infElect => exact False.elim (hUnreg True.intro)
+    | unregen | infNonElect | adult => exact ⟨True.intro, (fun h => h)⟩
+  electInfantsSaved := by
+    intro p _ _ hEle _
+    cases p <;> first | exact ⟨True.intro, True.intro⟩ | cases hEle
 
 theorem r2_westminster :
     westminsterData.hasImputedAdamicGuilt .unregen ∧
       westminsterData.hasTotalSpiritualInability .unregen ∧
-      ¬ westminsterData.canExerciseFreeWillForGood .unregen :=
+      ¬ westminsterData.canWillSpiritualGoodByOwnStrength .unregen :=
   westminster_unregenerate_imputed_and_unable sinModel westminsterData westminster_pos .unregen
     ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ (fun h => h)
 
@@ -195,7 +207,44 @@ theorem r3_westminster :
     westminsterData.isSavedInInfancy .infElect ∧
       westminsterData.hasImputedAdamicGuilt .infElect :=
   westminster_elect_infant_saved_without_universalism sinModel westminsterData westminster_pos .infElect
-    ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro True.intro
+    ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro True.intro True.intro
+
+def survivorData : OriginalSinProfileData ont :=
+  { westminsterData with
+    diesInInfancy := fun p => p = .infNonElect
+    isSavedInInfancy := fun _ => False }
+
+theorem survivor_profile : WestminsterOriginalSinProfile sinModel survivorData where
+  sharedCore := coreH123
+  imputedAdamicGuilt := westminster_pos.imputedAdamicGuilt
+  concupiscenceSinInRegenerate := westminster_pos.concupiscenceSinInRegenerate
+  totalSpiritualInabilityUnregenerate := westminster_pos.totalSpiritualInabilityUnregenerate
+  electInfantsSaved := by
+    intro p _ _ hElect hDeath
+    change p = .infNonElect at hDeath
+    subst p
+    cases hElect
+
+theorem survivor :
+    survivorData.isInfant .infElect ∧ survivorData.isElect .infElect ∧
+    ¬ survivorData.diesInInfancy .infElect ∧ ¬ survivorData.isSavedInInfancy .infElect ∧
+    WestminsterOriginalSinProfile sinModel survivorData :=
+  ⟨True.intro, True.intro, (fun h => nomatch h), (fun h => h), survivor_profile⟩
+
+theorem dying_elect_regenerated_and_saved :
+    westminsterData.isRegenerate .infElect ∧ westminsterData.isSavedInInfancy .infElect :=
+  westminster_pos.electInfantsSaved .infElect
+    ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro True.intro True.intro
+
+theorem missing_regeneration_rejected :
+    ¬ WestminsterOriginalSinProfile sinModel { westminsterData with isRegenerate := isRegenPred } :=
+  fun h => (h.electInfantsSaved .infElect
+    ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro True.intro True.intro).1
+
+theorem missing_salvation_rejected :
+    ¬ WestminsterOriginalSinProfile sinModel { westminsterData with isSavedInInfancy := fun _ => False } :=
+  fun h => (h.electInfantsSaved .infElect
+    ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro True.intro True.intro).2
 
 def augsburgData : OriginalSinProfileData ont where
   hasImputedAdamicGuilt := fun _ => False
@@ -203,13 +252,18 @@ def augsburgData : OriginalSinProfileData ont where
   hasTotalSpiritualInability := notRegenFallenPred
   retainsCivilRighteousness := notRegenFallenPred
   hasPrevenientEnablingGrace := fun _ => False
-  canExerciseFreeWillForGood := isRegenPred
+  canWillSpiritualGoodByOwnStrength := fun _ => False
+  canWillSpiritualGood := isRegenPred
   isCapableOfMoralAction := isMoralPred
+  transgressesAtMoralOnset := isMoralPred
+  entersCondemnationAtMoralOnset := isMoralPred
+  deservesCondemnation := fallenHumanPred
   underCondemnation := notRegenFallenPred
   isInfant := isInfantPred
   isRegenerate := isRegenPred
   isBaptizedAndReborn := isBaptizedPred
   isElect := fun _ => False
+  diesInInfancy := fun _ => False
   isSavedInInfancy := fun _ => False
 
 theorem augsburg_pos : AugsburgOriginalSinProfile sinModel augsburgData where
@@ -242,29 +296,29 @@ def anglicanData : OriginalSinProfileData ont where
   hasTotalSpiritualInability := fun _ => False
   retainsCivilRighteousness := fun _ => True
   hasPrevenientEnablingGrace := regenOrUnregenPred
-  canExerciseFreeWillForGood := regenOrUnregenPred
+  canWillSpiritualGoodByOwnStrength := fun _ => False
+  canWillSpiritualGood := regenOrUnregenPred
   isCapableOfMoralAction := isMoralPred
-  underCondemnation := notRegenFallenPred
+  transgressesAtMoralOnset := isMoralPred
+  entersCondemnationAtMoralOnset := isMoralPred
+  deservesCondemnation := fallenHumanPred
+  underCondemnation := fun _ => False
   isInfant := isInfantPred
   isRegenerate := isRegenPred
   isBaptizedAndReborn := isBaptizedPred
   isElect := fun _ => False
+  diesInInfancy := fun _ => False
   isSavedInInfancy := fun _ => False
 
 theorem anglican_pos : ArticlesIXToXProfile sinModel anglicanData where
   sharedCore := coreH123
-  birthSinDeservesCondemnation := fun p hP hUnreb => by
-    cases p with
-    | father | spirit => exact False.elim hP.2.1
-    | son => exact False.elim (hP.2.2 True.intro)
-    | regen => exact False.elim (hUnreb True.intro)
-    | unregen | infElect | infNonElect | adult => exact True.intro
+  birthSinDeservesCondemnation := fun p hP => fallen_of_non_exempt p hP
   concupiscenceSinInRegenerate := fun _ _ hReg => hReg
   prevenientGraceEnablesGoodWill := fun _ _ hGrace => hGrace
 
 theorem r5_anglican :
     anglicanData.concupiscenceIsProperlySin .regen ∧
-      anglicanData.canExerciseFreeWillForGood .regen :=
+      anglicanData.canWillSpiritualGood .regen :=
   anglican_combines_concupiscence_sin_and_prevenient_grace sinModel anglicanData anglican_pos
     .regen ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro True.intro
 
@@ -274,13 +328,18 @@ def wesleyanData : OriginalSinProfileData ont where
   hasTotalSpiritualInability := fun _ => False
   retainsCivilRighteousness := fun _ => True
   hasPrevenientEnablingGrace := regenOrUnregenPred
-  canExerciseFreeWillForGood := regenOrUnregenPred
+  canWillSpiritualGoodByOwnStrength := fun _ => False
+  canWillSpiritualGood := regenOrUnregenPred
   isCapableOfMoralAction := isMoralPred
+  transgressesAtMoralOnset := isMoralPred
+  entersCondemnationAtMoralOnset := isMoralPred
+  deservesCondemnation := fallenHumanPred
   underCondemnation := fun _ => False
   isInfant := isInfantPred
   isRegenerate := isRegenPred
   isBaptizedAndReborn := isBaptizedPred
   isElect := fun _ => False
+  diesInInfancy := fun _ => False
   isSavedInInfancy := fun _ => False
 
 theorem wesleyan_pos : WesleyanOriginalSinProfile sinModel wesleyanData where
@@ -289,7 +348,7 @@ theorem wesleyan_pos : WesleyanOriginalSinProfile sinModel wesleyanData where
   prevenientGraceRestoresResponsibleFreedom := fun _ _ hGrace => hGrace
 
 theorem r6_wesleyan :
-    wesleyanData.canExerciseFreeWillForGood .unregen ∧
+    wesleyanData.canWillSpiritualGood .unregen ∧
       sinModel.corruptedOrInclinedToSin .unregen ∧
       sinModel.needsDivineGrace .unregen :=
   wesleyan_prevenient_grace_enables_free_will_for_good sinModel wesleyanData wesleyan_pos
@@ -301,53 +360,95 @@ def bfmData : OriginalSinProfileData ont where
   hasTotalSpiritualInability := fun _ => False
   retainsCivilRighteousness := fun _ => True
   hasPrevenientEnablingGrace := fun _ => False
-  canExerciseFreeWillForGood := fun _ => False
+  canWillSpiritualGoodByOwnStrength := fun _ => False
+  canWillSpiritualGood := fun _ => False
   isCapableOfMoralAction := isMoralPred
-  underCondemnation := isMoralPred
+  transgressesAtMoralOnset := isMoralPred
+  entersCondemnationAtMoralOnset := isMoralPred
+  deservesCondemnation := fallenHumanPred
+  underCondemnation := fun p => isMoralPred p ∧ ¬ isRegenPred p
   isInfant := isInfantPred
   isRegenerate := isRegenPred
   isBaptizedAndReborn := isBaptizedPred
   isElect := fun _ => False
+  diesInInfancy := fun _ => False
   isSavedInInfancy := fun _ => False
 
 theorem bfm_pos : BFMOriginalSinProfile sinModel bfmData where
   sharedCore := coreH123
-  condemnationUponMoralAction := fun _ _ hCap => hCap
-  noCondemnationBeforeMoralAction := fun _ _ _ hIncap => hIncap
+  transgressionAndCondemnationAtOnset := fun _ _ hCap => ⟨hCap, hCap⟩
+
+theorem before_capacity : NoInfantCondemnationBeforeCapacity sinModel bfmData :=
+  fun _ _ _ hIncap h => hIncap h.1
+
+theorem regen_not_condemned :
+    bfmData.isRegenerate .regen ∧ bfmData.isCapableOfMoralAction .regen ∧
+    bfmData.entersCondemnationAtMoralOnset .regen ∧ ¬ bfmData.underCondemnation .regen :=
+  ⟨True.intro, True.intro, True.intro, fun h => h.2 True.intro⟩
 
 theorem r7_bfm :
-    ¬ bfmData.underCondemnation .infNonElect ∧ bfmData.underCondemnation .adult :=
-  bfm_distinguishes_incapable_infant_from_moral_transgressor sinModel bfmData bfm_pos
+    ¬ bfmData.underCondemnation .infNonElect ∧ bfmData.entersCondemnationAtMoralOnset .adult :=
+  bfm_distinguishes_incapable_infant_from_moral_transgressor sinModel bfmData bfm_pos before_capacity
     .infNonElect .adult
     ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro (fun h => h)
     ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro
 
-/-! ## 2. Four mutual incompatibilities on concrete non-empty witnesses (R8–R11) -/
+/-! ## 2. Conditional comparisons on concrete non-empty witnesses (R8–R11) -/
 
 theorem r8_applied :
     ¬ (WestminsterOriginalSinProfile sinModel westminsterData ∧
         WesleyanOriginalSinProfile sinModel westminsterData) :=
   westminster_and_wesleyan_incompatible_on_unregenerate_prevenient_grace sinModel westminsterData
+    (by intro p _ _ hGrace h; cases p <;> first | exact False.elim hGrace | exact False.elim h)
     ⟨.unregen, ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩, (fun h => h), True.intro⟩
 
+def graceData := { westminsterData with canWillSpiritualGood := unregenOnlyPred }
+
+theorem overlap :
+    WestminsterOriginalSinProfile sinModel graceData ∧ WesleyanOriginalSinProfile sinModel graceData ∧
+    ¬ graceData.isRegenerate .unregen ∧ graceData.hasPrevenientEnablingGrace .unregen ∧
+    ¬ graceData.canWillSpiritualGoodByOwnStrength .unregen ∧ graceData.canWillSpiritualGood .unregen :=
+  ⟨{ westminster_pos with electInfantsSaved := westminster_pos.electInfantsSaved },
+   ⟨coreH123, fun _ _ h => h, fun _ _ h => h⟩, fun h => h, True.intro, fun h => h, True.intro⟩
+
+theorem comparison_requires_bridge :
+    ¬ GraceAbilityImpliesNaturalAbility sinModel graceData :=
+  fun h => h .unregen ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun x => x)⟩
+    overlap.2.2.1 overlap.2.2.2.1 overlap.2.2.2.2.2
+
 theorem r9_applied :
-    ¬ (AugsburgOriginalSinProfile sinModel augsburgData ∧
-        BFMOriginalSinProfile sinModel augsburgData) :=
-  augsburg_and_bfm_incompatible_on_unreborn_incapable_infant sinModel augsburgData
+    ¬ (AugsburgOriginalSinProfile sinModel bfmData ∧ BFMOriginalSinProfile sinModel bfmData) :=
+  augsburg_and_bfm_incompatible_on_unreborn_incapable_infant sinModel bfmData before_capacity
     ⟨.infNonElect, ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩,
       True.intro, (fun h => h), (fun h => h)⟩
 
+/-- Augsburg and III admit the same witnesses when the extra infant reading is dropped. -/
+theorem r9_without_premise :
+    AugsburgOriginalSinProfile sinModel augsburgData ∧ BFMOriginalSinProfile sinModel augsburgData ∧
+    ¬ NoInfantCondemnationBeforeCapacity sinModel augsburgData :=
+  ⟨augsburg_pos, ⟨coreH123, fun _ _ h => ⟨h,h⟩⟩,
+   fun h => h .infNonElect ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun x => x)⟩
+     True.intro (fun x => x) True.intro⟩
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.r9_without_premise' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.r9_without_premise
+
 theorem r10_applied :
-    ¬ (ArticlesIXToXProfile sinModel anglicanData ∧
-        BFMOriginalSinProfile sinModel anglicanData) :=
-  anglican_and_bfm_incompatible_on_unreborn_incapable_infant sinModel anglicanData
-    ⟨.infNonElect, ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩,
-      True.intro, (fun h => h), (fun h => h)⟩
+    anglicanData.deservesCondemnation .infNonElect ∧ ¬ anglicanData.underCondemnation .infNonElect :=
+  anglican_and_bfm_distinguish_desert_from_status sinModel anglicanData anglican_pos
+    (fun _ _ _ _ h => h) .infNonElect
+    ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩ True.intro (fun h => h)
+
+theorem anglican_bfm_coexist :
+    ArticlesIXToXProfile sinModel anglicanData ∧ BFMOriginalSinProfile sinModel anglicanData :=
+  ⟨anglican_pos, ⟨coreH123, fun _ _ h => ⟨h,h⟩⟩⟩
 
 theorem r11_applied :
     ¬ (WestminsterOriginalSinProfile sinModel westminsterData ∧
         ArticlesIXToXProfile sinModel westminsterData) :=
   westminster_and_anglican_incompatible_on_unregenerate_prevenient_grace sinModel westminsterData
+    (by intro p _ _ hGrace h; cases p <;> first | exact False.elim hGrace | exact False.elim h)
     ⟨.unregen, ⟨⟨.human, True.intro, True.intro⟩, True.intro, (fun h => h)⟩, (fun h => h), True.intro⟩
 
 /-! ## 3. Indispensability of diverging witnesses (vacuous coexistence) -/
@@ -358,13 +459,18 @@ def vacuousData : OriginalSinProfileData ont where
   hasTotalSpiritualInability := fun _ => False
   retainsCivilRighteousness := fun _ => True
   hasPrevenientEnablingGrace := fun _ => False
-  canExerciseFreeWillForGood := fun _ => False
+  canWillSpiritualGoodByOwnStrength := fun _ => False
+  canWillSpiritualGood := fun _ => False
   isCapableOfMoralAction := fun _ => True
+  transgressesAtMoralOnset := fun _ => True
+  entersCondemnationAtMoralOnset := fun _ => True
+  deservesCondemnation := fun _ => True
   underCondemnation := fallenHumanPred
   isInfant := fun _ => False
   isRegenerate := fun _ => True
   isBaptizedAndReborn := fun _ => True
   isElect := fun _ => False
+  diesInInfancy := fun _ => False
   isSavedInInfancy := fun _ => False
 
 theorem all_five_coexist_without_diverging_witnesses :
@@ -377,10 +483,10 @@ theorem all_five_coexist_without_diverging_witnesses :
     (fun _ _ hUnreg => False.elim (hUnreg True.intro)), (fun _ _ hInf _ => False.elim hInf)⟩,
    ⟨coreH123, (fun p hP => fallen_of_non_exempt p hP), (fun _ _ hUnreb => False.elim (hUnreb True.intro)),
     (fun _ _ hUnreg => False.elim (hUnreg True.intro))⟩,
-   ⟨coreH123, (fun _ _ hUnreb => False.elim (hUnreb True.intro)), (fun p hP _ => fallen_of_non_exempt p hP),
+   ⟨coreH123, (fun _ _ => True.intro), (fun p hP _ => fallen_of_non_exempt p hP),
     (fun _ _ hGrace => False.elim hGrace)⟩,
    ⟨coreH123, (fun _ _ _ hCan => hCan), (fun _ _ hGrace => False.elim hGrace)⟩,
-   ⟨coreH123, (fun p hP _ => fallen_of_non_exempt p hP), (fun _ _ hInf _ => False.elim hInf)⟩⟩
+   ⟨coreH123, (fun _ _ _ => ⟨True.intro, True.intro⟩)⟩⟩
 
 /-! ## 4. Editorial omission in `UMC VII` preserved -/
 
@@ -456,13 +562,18 @@ def dataU1 : OriginalSinProfileData.{1} ontU1 where
   hasTotalSpiritualInability := fun _ => False
   retainsCivilRighteousness := fun _ => True
   hasPrevenientEnablingGrace := fun _ => True
-  canExerciseFreeWillForGood := fun _ => True
+  canWillSpiritualGoodByOwnStrength := fun _ => False
+  canWillSpiritualGood := fun _ => True
   isCapableOfMoralAction := fun _ => True
+  transgressesAtMoralOnset := fun _ => True
+  entersCondemnationAtMoralOnset := fun _ => True
+  deservesCondemnation := fun _ => True
   underCondemnation := fun _ => True
   isInfant := fun _ => False
   isRegenerate := fun _ => False
   isBaptizedAndReborn := fun _ => False
   isElect := fun _ => False
+  diesInInfancy := fun _ => False
   isSavedInInfancy := fun _ => False
 
 theorem universe_u1_wesleyan : WesleyanOriginalSinProfile sinModelU1 dataU1 :=
@@ -510,9 +621,9 @@ theorem universe_u1_wesleyan : WesleyanOriginalSinProfile sinModelU1 dataU1 :=
 #guard_msgs in
 #print axioms TheoLib.Profiles.Comparison.augsburg_and_bfm_incompatible_on_unreborn_incapable_infant
 
-/-- info: 'TheoLib.Profiles.Comparison.anglican_and_bfm_incompatible_on_unreborn_incapable_infant' does not depend on any axioms -/
+/-- info: 'TheoLib.Profiles.Comparison.anglican_and_bfm_distinguish_desert_from_status' does not depend on any axioms -/
 #guard_msgs in
-#print axioms TheoLib.Profiles.Comparison.anglican_and_bfm_incompatible_on_unreborn_incapable_infant
+#print axioms TheoLib.Profiles.Comparison.anglican_and_bfm_distinguish_desert_from_status
 
 /-- info: 'TheoLib.Profiles.Comparison.westminster_and_anglican_incompatible_on_unregenerate_prevenient_grace' does not depend on any axioms -/
 #guard_msgs in
@@ -593,5 +704,45 @@ theorem universe_u1_wesleyan : WesleyanOriginalSinProfile sinModelU1 dataU1 :=
 /-- info: 'TheoLib.Tests.OriginalSinProfiles.universe_u1_wesleyan' does not depend on any axioms -/
 #guard_msgs in
 #print axioms TheoLib.Tests.OriginalSinProfiles.universe_u1_wesleyan
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.survivor_profile' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.survivor_profile
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.survivor' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.survivor
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.dying_elect_regenerated_and_saved' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.dying_elect_regenerated_and_saved
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.missing_regeneration_rejected' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.missing_regeneration_rejected
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.missing_salvation_rejected' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.missing_salvation_rejected
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.regen_not_condemned' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.regen_not_condemned
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.overlap' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.overlap
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.comparison_requires_bridge' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.comparison_requires_bridge
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.anglican_bfm_coexist' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.anglican_bfm_coexist
+
+/-- info: 'TheoLib.Tests.OriginalSinProfiles.before_capacity' does not depend on any axioms -/
+#guard_msgs in
+#print axioms TheoLib.Tests.OriginalSinProfiles.before_capacity
 
 end TheoLib.Tests.OriginalSinProfiles

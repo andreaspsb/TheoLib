@@ -135,5 +135,5 @@ O desenho do contrato formal foi elaborado em [spec.md](../specs/imago-dei-pos-q
 [UMC1]: https://www.umc.org/en/content/articles-of-religion
 [UMC2]: https://www.umc.org/en/content/confession-of-faith
 [WES45]: https://www.resourceumc.org/en/content/sermon-45-the-new-birth
-[AG25]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=11
+[AG25]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=13
 [AGSOL]: https://ag.org/Beliefs/Position-Papers/Sanctity-of-Human-Life-Abortion

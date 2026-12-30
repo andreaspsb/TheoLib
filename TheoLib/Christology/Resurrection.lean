@@ -24,8 +24,16 @@ structure ResurrectionModel {O : Ontology.{v}}
   deadBuriedState : SM.State
   bodilyRisenState : SM.State
   precedes : TM.Moment → TM.Moment → Prop
+  /-- Inclusive day reckoning relative to the death, independent of elapsed hours. -/
+  onThirdDay : TM.Moment → TM.Moment → Prop
   isBodilyState : SM.State → Prop
   sameBodyAcross : O.Person → TM.Moment → TM.Moment → Prop
+
+/-- Local chronology. The general temporal model remains unrestricted. -/
+structure StrictChronology {O : Ontology.{v}} {TM : TemporalModel.{v, w} O}
+    {SM : StateModel.{v, w, z} TM} (R : ResurrectionModel TM SM) : Prop where
+  irrefl : ∀ t, ¬ R.precedes t t
+  trans : ∀ a b c, R.precedes a b → R.precedes b c → R.precedes a c
 
 /-- Target shared formulation of C4: the same incarnate Christ died/was buried
 and truly rose bodily from the dead in personal and bodily continuity. -/
@@ -38,6 +46,8 @@ structure ResurrectionConfession {O : Ontology.{v}}
   distinctStates : R.deadBuriedState ≠ R.bodilyRisenState
   deadAt : SM.stateAt C.christ tDead R.deadBuriedState
   risenAt : SM.stateAt C.christ tRisen R.bodilyRisenState
+  chronology : StrictChronology R
+  thirdDay : R.onThirdDay tDead tRisen
   precedes : R.precedes tDead tRisen
   bodilyRisen : R.isBodilyState R.bodilyRisenState
   bodilyContinuity : R.sameBodyAcross C.christ tDead tRisen
@@ -54,9 +64,11 @@ structure ResurrectionBridge
   diedBuriedToDeadState :
     B.diedAndBuried B.christ →
       SM.stateAt C.christ tDead R.deadBuriedState
+  chronology : StrictChronology R
   roseThirdDayToRisenAndPrecedes :
     B.roseThirdDay B.christ →
-      SM.stateAt C.christ tRisen R.bodilyRisenState ∧ R.precedes tDead tRisen
+      SM.stateAt C.christ tRisen R.bodilyRisenState ∧ R.precedes tDead tRisen ∧
+        R.onThirdDay tDead tRisen
   fleshAndBonesToBodily :
     B.fleshAndBonesRisen B.christ →
       R.isBodilyState R.bodilyRisenState
@@ -82,7 +94,9 @@ theorem resurrection_confession_of_scripture
     distinctStates := hDistinctStates
     deadAt := hBridge.diedBuriedToDeadState hPremises.firstCor1534DiedBuriedRose.1
     risenAt := hRisen.1
-    precedes := hRisen.2
+    chronology := hBridge.chronology
+    thirdDay := hRisen.2.2
+    precedes := hRisen.2.1
     bodilyRisen := hBridge.fleshAndBonesToBodily hPremises.luke2439FleshAndBones
     bodilyContinuity := hBridge.marksToBodilyContinuity hPremises.john2027CrucifixionMarks }
 

@@ -17,7 +17,7 @@ import TheoLib.Profiles.Comparison.OriginalSin
 #check TheoLib.Profiles.BFM.bfm_distinguishes_incapable_infant_from_moral_transgressor
 #check TheoLib.Profiles.Comparison.westminster_and_wesleyan_incompatible_on_unregenerate_prevenient_grace
 #check TheoLib.Profiles.Comparison.augsburg_and_bfm_incompatible_on_unreborn_incapable_infant
-#check TheoLib.Profiles.Comparison.anglican_and_bfm_incompatible_on_unreborn_incapable_infant
+#check TheoLib.Profiles.Comparison.anglican_and_bfm_distinguish_desert_from_status
 #check TheoLib.Profiles.Comparison.westminster_and_anglican_incompatible_on_unregenerate_prevenient_grace
 
 /-- error: Unknown identifier `TheoLib.TheologyProper.DivineKnowledgeSoundness` -/

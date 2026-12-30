@@ -24,10 +24,10 @@ structure WesleyanOriginalSinProfile {O : Ontology.{u}}
   sharedCore : SharedOriginalSinCore M
   unableWithoutGrace :
     ∀ p, NonExemptPostFallHuman M p → ¬ D.hasPrevenientEnablingGrace p →
-      ¬ D.canExerciseFreeWillForGood p
+      ¬ D.canWillSpiritualGood p
   prevenientGraceRestoresResponsibleFreedom :
     ∀ p, NonExemptPostFallHuman M p → D.hasPrevenientEnablingGrace p →
-      D.canExerciseFreeWillForGood p
+      D.canWillSpiritualGood p
 
 /-- Under prevenient enabling grace, a non-exempt post-Fall human can exercise
 free will for good while remaining corrupted/inclined and dependent on grace (R6). -/
@@ -36,7 +36,7 @@ theorem wesleyan_prevenient_grace_enables_free_will_for_good
     (hProf : WesleyanOriginalSinProfile M D)
     (p : O.Person) (hP : NonExemptPostFallHuman M p)
     (hGrace : D.hasPrevenientEnablingGrace p) :
-    D.canExerciseFreeWillForGood p ∧
+    D.canWillSpiritualGood p ∧
       M.corruptedOrInclinedToSin p ∧
       M.needsDivineGrace p :=
   ⟨hProf.prevenientGraceRestoresResponsibleFreedom p hP hGrace,

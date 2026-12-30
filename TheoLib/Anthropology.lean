@@ -4,6 +4,7 @@ import TheoLib.Anthropology.ImagoDeiPostFall
 import TheoLib.Anthropology.BiblicalImagoDeiPostFall
 import TheoLib.Anthropology.ImagoDeiEthics
 import TheoLib.Anthropology.BiblicalImagoDeiEthics
+import TheoLib.Anthropology.ImagoDeiPostFallEthics
 import TheoLib.Anthropology.OriginalSin
 import TheoLib.Anthropology.BiblicalOriginalSin
 

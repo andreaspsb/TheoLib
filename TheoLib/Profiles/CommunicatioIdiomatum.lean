@@ -26,6 +26,8 @@ structure PropertyModel (O : Ontology.{v}) where
   essentialToNature : O.Nature → Property → Prop
   attributedToPerson : O.Person → Property → Prop
   communicatedToHumanByUnion : Property → Prop
+  /-- Selected divine prerogatives at issue in Epitome VIII, e.g. presence by union.
+  Excludes essential conversion and the timing of exercise. -/
   isDivineMajestic : Property → Prop
 
 /-- Neither nature's essential properties become essential properties of the

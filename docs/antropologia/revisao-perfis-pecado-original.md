@@ -124,4 +124,4 @@ Em **25 de dezembro de 2026**, o usuário aprovou o **Portão 1** com a **Opçã
 [UMC1]: https://www.umc.org/en/content/articles-of-religion
 [UMC2]: https://www.umc.org/en/content/confession-of-faith
 [BFM]: https://bfm.sbc.net/bfm2000/
-[AG25]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=11
+[AG25]: https://cdn1.acdn.io/sites/agorg/Constitution_Bylaws/2025/2025_AG_Constitution_and_Bylaws.pdf#page=13

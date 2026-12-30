@@ -22,12 +22,12 @@ structure ArticlesIXToXProfile {O : Ontology.{u}}
     (M : OriginalSinModel.{u} O) (D : OriginalSinProfileData.{u} O) : Prop where
   sharedCore : SharedOriginalSinCore M
   birthSinDeservesCondemnation :
-    ∀ p, NonExemptPostFallHuman M p → ¬ D.isBaptizedAndReborn p → D.underCondemnation p
+    ∀ p, NonExemptPostFallHuman M p → D.deservesCondemnation p
   concupiscenceSinInRegenerate :
     ∀ p, NonExemptPostFallHuman M p → D.isRegenerate p → D.concupiscenceIsProperlySin p
   prevenientGraceEnablesGoodWill :
     ∀ p, NonExemptPostFallHuman M p → D.hasPrevenientEnablingGrace p →
-      D.canExerciseFreeWillForGood p
+      D.canWillSpiritualGood p
 
 /-- A regenerate non-exempt post-Fall human under prevenient grace retains
 concupiscence as having the nature of sin while enabled to exercise a good will (R5). -/
@@ -36,7 +36,7 @@ theorem anglican_combines_concupiscence_sin_and_prevenient_grace
     (hProf : ArticlesIXToXProfile M D)
     (p : O.Person) (hP : NonExemptPostFallHuman M p)
     (hReg : D.isRegenerate p) (hGrace : D.hasPrevenientEnablingGrace p) :
-    D.concupiscenceIsProperlySin p ∧ D.canExerciseFreeWillForGood p :=
+    D.concupiscenceIsProperlySin p ∧ D.canWillSpiritualGood p :=
   ⟨hProf.concupiscenceSinInRegenerate p hP hReg,
    hProf.prevenientGraceEnablesGoodWill p hP hGrace⟩
 

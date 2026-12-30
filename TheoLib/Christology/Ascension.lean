@@ -42,6 +42,10 @@ structure AscensionConfession {O : Ontology.{v}}
   ascendedAt : SM.stateAt C.christ tAscended A.ascendedExaltedState
   precedesAfterResurrection : R.precedes tRisen tAscended
   bodilyAscended : R.isBodilyState A.ascendedExaltedState
+  composeContinuity :
+    R.sameBodyAcross C.christ tDead tRisen →
+    R.sameBodyAcross C.christ tRisen tAscended →
+    R.sameBodyAcross C.christ tDead tAscended
   bodilyContinuityFromResurrection : R.sameBodyAcross C.christ tRisen tAscended
   ascendedToHeaven : A.isAscendedToHeaven A.ascendedExaltedState
   exaltedAtRightHand : A.isExaltedAtRightHand A.ascendedExaltedState
@@ -55,10 +59,14 @@ structure AscensionBridge
     {O : Ontology.{v}} (C : ChristologyContext O)
     (TM : TemporalModel.{v, w} O) (SM : StateModel.{v, w, z} TM)
     (R : ResurrectionModel TM SM) (A : AscensionModel TM SM)
-    (tRisen tAscended : TM.Moment) : Prop where
+    (tDead tRisen tAscended : TM.Moment) : Prop where
   liftedUpToAscendedStateAndPrecedes :
     B.liftedUpToHeaven B.christ →
       SM.stateAt C.christ tAscended A.ascendedExaltedState ∧ R.precedes tRisen tAscended
+  composeContinuity :
+    R.sameBodyAcross C.christ tDead tRisen →
+    R.sameBodyAcross C.christ tRisen tAscended →
+    R.sameBodyAcross C.christ tDead tAscended
   visiblyTakenUpToBodilyContinuity :
     B.visiblyTakenUpToHeaven B.christ →
       R.isBodilyState A.ascendedExaltedState ∧ R.sameBodyAcross C.christ tRisen tAscended
@@ -84,7 +92,7 @@ theorem ascension_confession_of_scripture
     (R : ResurrectionModel TM SM) (A : AscensionModel TM SM)
     (tDead tRisen tAscended : TM.Moment)
     (hPremises : TheoLib.Scripture.Ascension.AscensionPremises B)
-    (hBridge : AscensionBridge B C TM SM R A tRisen tAscended)
+    (hBridge : AscensionBridge B C TM SM R A tDead tRisen tAscended)
     (hRes : ResurrectionConfession M T C TM SM R tDead tRisen)
     (hDistinctDead : R.deadBuriedState ≠ A.ascendedExaltedState)
     (hDistinctRisen : R.bodilyRisenState ≠ A.ascendedExaltedState) :
@@ -97,6 +105,7 @@ theorem ascension_confession_of_scripture
     ascendedAt := hLifted.1
     precedesAfterResurrection := hLifted.2
     bodilyAscended := hVisible.1
+    composeContinuity := hBridge.composeContinuity
     bodilyContinuityFromResurrection := hVisible.2
     ascendedToHeaven :=
       hBridge.goneToHeavenToAscendedPredicate
@@ -160,5 +169,23 @@ theorem son_exists_at_death_resurrection_and_ascension
   let hDR := son_exists_at_death_and_resurrection hAsc.resurrection hRespects
   let hSonAsc := son_ascended_and_exalted_bodily hAsc
   ⟨hDR.1, hDR.2, hRespects T.son tAscended A.ascendedExaltedState hSonAsc.1⟩
+
+/-- The whole sequence, without assuming exclusivity of unrelated states. -/
+theorem ascension_chronology_and_body
+    {O : Ontology.{v}} {M : IncarnationModel O} {T : TrinityContext O} {C : ChristologyContext O}
+    {TM : TemporalModel.{v, w} O} {SM : StateModel.{v, w, z} TM}
+    {R : ResurrectionModel TM SM} {A : AscensionModel TM SM}
+    {d r a : TM.Moment} (h : AscensionConfession M T C TM SM R A d r a) :
+    d ≠ r ∧ r ≠ a ∧ d ≠ a ∧ R.precedes d a ∧ R.onThirdDay d r ∧
+      R.sameBodyAcross C.christ d a := by
+  have order := h.resurrection.chronology
+  have before := order.trans d r a h.resurrection.precedes h.precedesAfterResurrection
+  have ne : ∀ x y, R.precedes x y → x ≠ y := by
+    intro x y hxy heq
+    subst y
+    exact order.irrefl x hxy
+  exact ⟨ne d r h.resurrection.precedes, ne r a h.precedesAfterResurrection,
+    ne d a before, before, h.resurrection.thirdDay,
+    h.composeContinuity h.resurrection.bodilyContinuity h.bodilyContinuityFromResurrection⟩
 
 end TheoLib.Christology
