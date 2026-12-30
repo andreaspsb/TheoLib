@@ -17,6 +17,13 @@ Orientação aprovada pelo usuário em 11/12/2026: reduzir trabalho redundante e
 - Preservar o critério de apoio positivo nas seis famílias para formulações comuns. Silêncio não conta como assentimento ou negação; não escolher uma fonte para representar todo um tema.
 - Manter separadas evidência documental, ponte interpretativa, aprovação do usuário e verificação formal. Aprovar uma formulação não aprova automaticamente seu contrato, todas as teses da fonte ou sua aplicação a qualquer modelo.
 
+### Critérios de fechamento dos recortes
+
+Aplicar estes critérios aos próximos recortes do TheoLib em todas as ferramentas, incluindo Codex e Antigravity. Registrar a verificação de cada critério aplicável na ficha `*-resultados.md`.
+
+- **Continuidade entre recortes.** Quando um tema der sequência a outro, exigir antes do fechamento uma prova em Lean que use resultados dos dois recortes para demonstrar a conclusão que os liga. Explicitar as premissas necessárias à passagem de um recorte ao outro.
+- **Comparação confessional.** Formular a pergunta comparativa antes de fixar o resultado esperado. Aceitar como resultados igualmente legítimos demonstrar a coexistência dos perfis, identificar a premissa adicional que produz a divergência ou provar a incompatibilidade. Registrar as hipóteses e o alcance da conclusão.
+
 ### Agentes auxiliares
 
 - Trabalhar com um único agente por padrão. Não acionar uma segunda leitura de rotina para cada documento.
