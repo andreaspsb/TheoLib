@@ -52,5 +52,9 @@ import TheoLib.Profiles.AssembliesOfGod.RegenerationIndwelling
 import TheoLib.Profiles.Bfm2000.RegenerationIndwelling
 import TheoLib.Profiles.Comparison.RegenerationIndwelling
 import TheoLib.Profiles.RegenerationIndwelling
+import TheoLib.Profiles.AssembliesOfGod.SpiritBaptismTongues
+import TheoLib.Profiles.Bfm2000.SpiritBaptismTongues
+import TheoLib.Profiles.Comparison.SpiritBaptismTongues
+import TheoLib.Profiles.SpiritBaptismTongues
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

@@ -236,5 +236,14 @@ jobs:
           lake env lean -DwarningAsError=true tests/RegenerationIndwellingComparison.lean
           lake env lean -DwarningAsError=true tests/RegenerationIndwellingImports.lean
           lake env lean -DwarningAsError=true tests/RegenerationIndwellingScriptureImports.lean
+      - name: Check Spirit baptism, tongues and worship
+        run: |
+          lake env lean -DwarningAsError=true tests/AssembliesOfGodSpiritBaptismTonguesImports.lean
+          lake env lean -DwarningAsError=true tests/Bfm2000SpiritBaptismTonguesImports.lean
+          lake env lean -DwarningAsError=true tests/SpiritBaptismTongues.lean
+          lake env lean -DwarningAsError=true tests/SpiritBaptismTonguesComparisonImports.lean
+          lake env lean -DwarningAsError=true tests/SpiritBaptismTonguesComparison.lean
+          lake env lean -DwarningAsError=true tests/SpiritBaptismTonguesImports.lean
+          lake env lean -DwarningAsError=true tests/SpiritBaptismTonguesScriptureImports.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

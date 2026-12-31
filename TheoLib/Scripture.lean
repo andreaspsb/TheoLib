@@ -16,5 +16,6 @@ import TheoLib.Scripture.Perseverance
 import TheoLib.Scripture.Ascension
 import TheoLib.Scripture.OriginalSin
 import TheoLib.Scripture.RegenerationIndwelling
+import TheoLib.Scripture.SpiritBaptismTongues
 
 /-! Interpreted biblical premises and explicit bridges to theological models. -/
