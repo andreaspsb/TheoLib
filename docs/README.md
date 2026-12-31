@@ -65,6 +65,7 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Expiação | [Revisão](soteriologia/revisao-expiacao.md) e [contrato](specs/expiacao/spec.md) | [Continuidade com C4 e validação](soteriologia/expiacao-resultados.md) |
 | Justificação | [Revisão](soteriologia/revisao-justificacao.md) e [contrato](specs/justificacao/spec.md) | [Aplicação da Expiação e validação](soteriologia/justificacao-resultados.md) |
 | Santificação | [Revisão](soteriologia/revisao-santificacao.md) e [contrato](specs/santificacao/spec.md) | [Continuidade e comparação validadas](soteriologia/santificacao-resultados.md) |
+| Glorificação | [Revisão](soteriologia/revisao-glorificacao.md) e [contrato](specs/glorificacao/spec.md) | [Continuidade e comparação validadas](soteriologia/glorificacao-resultados.md) |
 | Fé e imputação | [Revisão](soteriologia/revisao-imputacao.md) e [contrato](specs/imputacao/spec.md) | [Augsburgo IV e Westminster XI.1–2](soteriologia/imputacao-resultados.md) |
 
 ## Perfis confessionais

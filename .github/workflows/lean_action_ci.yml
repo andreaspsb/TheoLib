@@ -207,5 +207,12 @@ jobs:
           lake env lean -DwarningAsError=true tests/Sanctification.lean
           lake env lean -DwarningAsError=true tests/SanctificationComparisonImports.lean
           lake env lean -DwarningAsError=true tests/SanctificationComparison.lean
+      - name: Check glorification, continuity and confessional comparison
+        run: |
+          lake env lean -DwarningAsError=true tests/GlorificationScriptureImports.lean
+          lake env lean -DwarningAsError=true tests/GlorificationImports.lean
+          lake env lean -DwarningAsError=true tests/Glorification.lean
+          lake env lean -DwarningAsError=true tests/GlorificationComparisonImports.lean
+          lake env lean -DwarningAsError=true tests/GlorificationComparison.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib
