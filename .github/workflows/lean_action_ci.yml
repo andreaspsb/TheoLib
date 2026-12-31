@@ -227,5 +227,14 @@ jobs:
           lake env lean -DwarningAsError=true tests/Bfm2000PerseveranceImports.lean
           lake env lean -DwarningAsError=true tests/WesleyanPerseveranceImports.lean
           lake env lean -DwarningAsError=true tests/WestminsterPerseveranceImports.lean
+      - name: Check regeneration, indwelling and confessional readings
+        run: |
+          lake env lean -DwarningAsError=true tests/AssembliesOfGodRegenerationIndwellingImports.lean
+          lake env lean -DwarningAsError=true tests/Bfm2000RegenerationIndwellingImports.lean
+          lake env lean -DwarningAsError=true tests/RegenerationIndwelling.lean
+          lake env lean -DwarningAsError=true tests/RegenerationIndwellingComparisonImports.lean
+          lake env lean -DwarningAsError=true tests/RegenerationIndwellingComparison.lean
+          lake env lean -DwarningAsError=true tests/RegenerationIndwellingImports.lean
+          lake env lean -DwarningAsError=true tests/RegenerationIndwellingScriptureImports.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

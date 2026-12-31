@@ -15,5 +15,6 @@ import TheoLib.Scripture.Glorification
 import TheoLib.Scripture.Perseverance
 import TheoLib.Scripture.Ascension
 import TheoLib.Scripture.OriginalSin
+import TheoLib.Scripture.RegenerationIndwelling
 
 /-! Interpreted biblical premises and explicit bridges to theological models. -/

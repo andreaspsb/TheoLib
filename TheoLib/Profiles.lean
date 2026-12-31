@@ -48,5 +48,9 @@ import TheoLib.Profiles.Bfm2000.Perseverance
 import TheoLib.Profiles.Wesleyan.Perseverance
 import TheoLib.Profiles.Westminster.Perseverance
 import TheoLib.Profiles.Comparison.Perseverance
+import TheoLib.Profiles.AssembliesOfGod.RegenerationIndwelling
+import TheoLib.Profiles.Bfm2000.RegenerationIndwelling
+import TheoLib.Profiles.Comparison.RegenerationIndwelling
+import TheoLib.Profiles.RegenerationIndwelling
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

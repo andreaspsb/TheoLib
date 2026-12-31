@@ -69,6 +69,12 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Perseverança e afastamento da graça | [Revisão bíblica e confessional](soteriologia/revisao-perseveranca.md) e [contrato](specs/perseveranca/spec.md) | [Continuidade e seis perfis validados](soteriologia/perseveranca-resultados.md) |
 | Fé e imputação | [Revisão](soteriologia/revisao-imputacao.md) e [contrato](specs/imputacao/spec.md) | [Augsburgo IV e Westminster XI.1–2](soteriologia/imputacao-resultados.md) |
 
+## Pneumatologia
+
+| Tema | Estudo | Situação |
+|---|---|---|
+| Regeneração e habitação do Espírito Santo | [Revisão bíblica e confessional](pneumatologia/revisao-regeneracao-habitacao.md) e [contrato](specs/regeneracao-habitacao/spec.md) e [Resultados e validação no WSL](pneumatologia/regeneracao-habitacao-resultados.md) | Implementada e validada no WSL |
+
 ## Perfis confessionais
 
 ### Batismo

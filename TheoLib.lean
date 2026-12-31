@@ -6,6 +6,7 @@ import TheoLib.Scripture
 import TheoLib.Anthropology
 import TheoLib.Christology
 import TheoLib.Soteriology
+import TheoLib.Pneumatology
 
 /-!
 # TheoLib
