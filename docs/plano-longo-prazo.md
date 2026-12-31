@@ -204,9 +204,12 @@ Depois de consolidar os módulos atuais, avançar para:
 
 - [Santificação](soteriologia/revisao-santificacao.md) com formulação, limites e [contrato](specs/santificacao/spec.md) aprovados em 30/12/2026. [Implementação validada no WSL](soteriologia/santificacao-resultados.md), com continuidade desde a Justificação e comparação de Westminster XIII e Confissão metodista XI sob hipóteses explícitas.
 - [Glorificação](soteriologia/revisao-glorificacao.md) com síntese bíblica, limites e [contrato](specs/glorificacao/spec.md) aprovados. [Implementação validada no WSL](soteriologia/glorificacao-resultados.md), com continuidade desde Santificação e Ressurreição de Cristo, pertencimento explícito na vinda e comparação de XI e XXXII.
-- Pneumatologia.
-- Eclesiologia e sacramentos.
-- Escatologia.
+### Ordem aprovada para a continuidade
+
+1. [Perseverança e afastamento da graça](soteriologia/revisao-perseveranca.md). Formulação comum, limites, complementos assembleianos e [contrato Lean](specs/perseveranca/spec.md) aprovados. [Implementação validada no WSL](soteriologia/perseveranca-resultados.md). A ligação com a Glorificação usa fé no termo ou garantia de perfil aplicável aos falecidos e vivos. A comparação das seis famílias explicita as condições de conflito.
+2. Pneumatologia, começando pela ação do Espírito na regeneração e na habitação do crente. Retomar depois a pendência sobre batismo no Espírito e línguas da [matriz](fundamentos/matriz-confessional.md#outros-pontos-que-precisam-de-perfis-ou-investigação-própria).
+3. Eclesiologia e sacramentos.
+4. Escatologia.
 
 Cada expansão começará por um levantamento das fontes, dos pontos compartilhados e das diferenças confessionais. Um módulo poderá possuir uma base comum pequena e desenvolvimentos confessionais mais extensos.
 

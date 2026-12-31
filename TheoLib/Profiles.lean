@@ -40,4 +40,13 @@ import TheoLib.Profiles.Wesleyan.Glorification
 import TheoLib.Profiles.Comparison.Sanctification
 import TheoLib.Profiles.Comparison.Glorification
 
+import TheoLib.Profiles.Perseverance
+import TheoLib.Profiles.Anglican.Perseverance
+import TheoLib.Profiles.AssembliesOfGod.Perseverance
+import TheoLib.Profiles.Augsburg.Perseverance
+import TheoLib.Profiles.Bfm2000.Perseverance
+import TheoLib.Profiles.Wesleyan.Perseverance
+import TheoLib.Profiles.Westminster.Perseverance
+import TheoLib.Profiles.Comparison.Perseverance
+
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

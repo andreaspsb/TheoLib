@@ -214,5 +214,18 @@ jobs:
           lake env lean -DwarningAsError=true tests/Glorification.lean
           lake env lean -DwarningAsError=true tests/GlorificationComparisonImports.lean
           lake env lean -DwarningAsError=true tests/GlorificationComparison.lean
+      - name: Check perseverance, temporal cases and six confessional profiles
+        run: |
+          lake env lean -DwarningAsError=true tests/PerseveranceScriptureImports.lean
+          lake env lean -DwarningAsError=true tests/PerseveranceImports.lean
+          lake env lean -DwarningAsError=true tests/Perseverance.lean
+          lake env lean -DwarningAsError=true tests/PerseveranceComparisonImports.lean
+          lake env lean -DwarningAsError=true tests/PerseveranceComparison.lean
+          lake env lean -DwarningAsError=true tests/AnglicanPerseveranceImports.lean
+          lake env lean -DwarningAsError=true tests/AssembliesOfGodPerseveranceImports.lean
+          lake env lean -DwarningAsError=true tests/AugsburgPerseveranceImports.lean
+          lake env lean -DwarningAsError=true tests/Bfm2000PerseveranceImports.lean
+          lake env lean -DwarningAsError=true tests/WesleyanPerseveranceImports.lean
+          lake env lean -DwarningAsError=true tests/WestminsterPerseveranceImports.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib
