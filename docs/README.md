@@ -76,6 +76,12 @@ O [plano de longo prazo](plano-longo-prazo.md) acompanha a sequência de desenvo
 | Regeneração e habitação do Espírito Santo | [Revisão bíblica e confessional](pneumatologia/revisao-regeneracao-habitacao.md) e [contrato](specs/regeneracao-habitacao/spec.md) e [Resultados e validação no WSL](pneumatologia/regeneracao-habitacao-resultados.md) | Implementada e validada no WSL |
 | Batismo no Espírito Santo e línguas | [Revisão bíblica e confessional](pneumatologia/revisao-batismo-espirito-linguas.md) e [Resultados e validação no WSL](pneumatologia/batismo-espirito-linguas-resultados.md) | Implementado e validado no WSL |
 
+## Eclesiologia
+
+| Tema | Estudo | Situação |
+|---|---|---|
+| A Igreja como corpo de Cristo e a reunião local para edificação mútua | [Revisão bíblica e confessional](eclesiologia/revisao-igreja-corpo-reuniao-local.md), [contrato Lean](specs/igreja-corpo-reuniao-local/spec.md) e [Resultados e validação no WSL](eclesiologia/igreja-corpo-reuniao-local-resultados.md) | Implementado e validado no WSL |
+
 ## Perfis confessionais
 
 ### Batismo

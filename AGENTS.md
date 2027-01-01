@@ -10,6 +10,12 @@ Orientação aprovada pelo usuário em 11/12/2026: reduzir trabalho redundante e
 - Ler apenas os trechos de fontes, contratos e código necessários à tarefa. Usar buscas direcionadas e agrupar leituras independentes; evitar saídas extensas ou repetidas.
 - Considerar o checkout e as aprovações registradas no repositório como referência para o estado atual. Distinguir registros históricos de decisões vigentes.
 
+### Economia na implementação Lean
+
+- Antes de escrever provas, conferir no checkout as assinaturas Lean, os argumentos implícitos e as projeções que serão usados.
+- Reaproveitar modelos e testemunhas de teste por referência ou extensão. Evitar copiar blocos extensos de recortes anteriores para fazer pequenas adaptações.
+- Agrupar verificações dirigidas independentes no WSL. Preservar a validação integral aprovada. Se houver falha, reexecutar os controles afetados pela correção, ampliando o alcance quando uma dependência compartilhada exigir.
+
 ### Fontes e interpretação
 
 - Reaproveitar conferências já documentadas, com fonte, edição, localizador, data, interpretação e limites identificáveis. Não apresentar evidência reaproveitada como nova consulta direta.

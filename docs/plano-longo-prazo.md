@@ -211,6 +211,18 @@ Depois de consolidar os módulos atuais, avançar para:
 3. Eclesiologia e sacramentos.
 4. Escatologia.
 
+### Ordem aprovada para Eclesiologia e sacramentos
+
+**A Igreja como corpo de Cristo e a reunião local para edificação mútua.** Os dois recortes previstos de Pneumatologia foram implementados e validados. Os [resultados sobre batismo no Espírito e línguas](pneumatologia/batismo-espirito-linguas-resultados.md) já distinguem incorporação, capacitação, exercício de dons e mensagem dirigida a uma reunião. A [camada comum](../TheoLib/Pneumatology/SpiritBaptismTongues.lean) tem um corpo de referência e assembleias.
+
+O usuário aprovou a sequência em três recortes.
+
+1. [A Igreja como corpo de Cristo e a reunião local para edificação mútua](eclesiologia/revisao-igreja-corpo-reuniao-local.md). A revisão bíblica e confessional das seis famílias está concluída. O usuário aprovou a formulação comum, a aplicação ao encorajamento mútuo, os quatro limites e os três complementos temáticos no Portão 1. O [contrato Lean](specs/igreja-corpo-reuniao-local/spec.md) foi aprovado no Portão 2. [Resultados e validação no WSL](eclesiologia/igreja-corpo-reuniao-local-resultados.md). A prova aplica a participação no corpo e a capacidade de servir ao dever local de encorajar. A comparação preserva as distinções de alcance das seis famílias.
+2. **Batismo em água.** A [comparação de destinatários](../TheoLib/Profiles/Comparison/BaptismRecipients.lean) já confronta Westminster e BFM sob condições locais. Retomar esse resultado e investigar os demais perfis, separando destinatários, modo e eficácia.
+3. **Ceia do Senhor.** Investigar presença, recepção e memorial a partir da [matriz](fundamentos/matriz-confessional.md).
+
+Governo, ministérios, disciplina e condições de admissão exigem decisões próprias. Permanecem abertas também santificação inteira, cessação e continuidade dos dons e as demais pendências registradas na matriz.
+
 Cada expansão começará por um levantamento das fontes, dos pontos compartilhados e das diferenças confessionais. Um módulo poderá possuir uma base comum pequena e desenvolvimentos confessionais mais extensos.
 
 **Entrega:** cobertura progressiva da teologia sistemática.

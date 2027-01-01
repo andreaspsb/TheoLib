@@ -56,5 +56,13 @@ import TheoLib.Profiles.AssembliesOfGod.SpiritBaptismTongues
 import TheoLib.Profiles.Bfm2000.SpiritBaptismTongues
 import TheoLib.Profiles.Comparison.SpiritBaptismTongues
 import TheoLib.Profiles.SpiritBaptismTongues
+import TheoLib.Profiles.AssembliesOfGod.ChurchAndLocalAssembly
+import TheoLib.Profiles.Augsburg.ChurchAndLocalAssembly
+import TheoLib.Profiles.Bfm2000.ChurchAndLocalAssembly
+import TheoLib.Profiles.ChurchAndLocalAssembly
+import TheoLib.Profiles.Comparison.ChurchAndLocalAssembly
+import TheoLib.Profiles.ThirtyNineArticles.ChurchAndLocalAssembly
+import TheoLib.Profiles.Wesleyan.ChurchAndLocalAssembly
+import TheoLib.Profiles.Westminster.ChurchAndLocalAssembly
 
 /-! Partial confessional profile contracts and conditional results, without default instances. -/

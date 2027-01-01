@@ -245,5 +245,18 @@ jobs:
           lake env lean -DwarningAsError=true tests/SpiritBaptismTonguesComparison.lean
           lake env lean -DwarningAsError=true tests/SpiritBaptismTonguesImports.lean
           lake env lean -DwarningAsError=true tests/SpiritBaptismTonguesScriptureImports.lean
+      - name: Check church, local assembly and six confessional profiles
+        run: |
+          lake env lean -DwarningAsError=true tests/AssembliesOfGodChurchAndLocalAssemblyImports.lean
+          lake env lean -DwarningAsError=true tests/AugsburgChurchAndLocalAssemblyImports.lean
+          lake env lean -DwarningAsError=true tests/Bfm2000ChurchAndLocalAssemblyImports.lean
+          lake env lean -DwarningAsError=true tests/ChurchAndLocalAssembly.lean
+          lake env lean -DwarningAsError=true tests/ChurchAndLocalAssemblyComparison.lean
+          lake env lean -DwarningAsError=true tests/ChurchAndLocalAssemblyComparisonImports.lean
+          lake env lean -DwarningAsError=true tests/ChurchAndLocalAssemblyImports.lean
+          lake env lean -DwarningAsError=true tests/ChurchAndLocalAssemblyScriptureImports.lean
+          lake env lean -DwarningAsError=true tests/ThirtyNineArticlesChurchAndLocalAssemblyImports.lean
+          lake env lean -DwarningAsError=true tests/WesleyanChurchAndLocalAssemblyImports.lean
+          lake env lean -DwarningAsError=true tests/WestminsterChurchAndLocalAssemblyImports.lean
       - name: Run demonstration
         run: ./.lake/build/bin/theolib

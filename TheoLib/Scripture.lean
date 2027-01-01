@@ -17,5 +17,6 @@ import TheoLib.Scripture.Ascension
 import TheoLib.Scripture.OriginalSin
 import TheoLib.Scripture.RegenerationIndwelling
 import TheoLib.Scripture.SpiritBaptismTongues
+import TheoLib.Scripture.ChurchAndLocalAssembly
 
 /-! Interpreted biblical premises and explicit bridges to theological models. -/
